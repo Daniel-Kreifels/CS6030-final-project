@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Experiment outputs (kept locally, not committed)
+results/*
+!results/.gitkeep
