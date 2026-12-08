@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import ast
 import csv
+import hashlib
 import json
 import os
 import re
@@ -172,6 +173,55 @@ def read_parse_time(csv_path: Path) -> float | None:
     except (OSError, ValueError, csv.Error):
         return None
     return None
+
+
+def create_logcluster_templates_csv(structured_path: Path) -> Path:
+    """Reconstruct LogCluster's templates CSV from its structured CSV."""
+    templates = {}
+
+    with structured_path.open(
+        "r", newline="", encoding="utf-8-sig"
+    ) as source:
+        reader = csv.DictReader(source)
+
+        if not reader.fieldnames or "EventTemplate" not in reader.fieldnames:
+            raise RuntimeError(
+                f"LogCluster structured CSV has no EventTemplate column: "
+                f"{structured_path}"
+            )
+
+        for row in reader:
+            template = row["EventTemplate"]
+
+            if template not in templates:
+                event_id = hashlib.md5(
+                    template.encode("utf-8")
+                ).hexdigest()[:8]
+
+                templates[template] = {
+                    "EventId": event_id,
+                    "EventTemplate": template,
+                    "Occurrences": 0,
+                }
+
+            templates[template]["Occurrences"] += 1
+
+    templates_path = structured_path.with_name(
+        structured_path.name.removesuffix("_structured.csv")
+        + "_templates.csv"
+    )
+
+    with templates_path.open(
+        "w", newline="", encoding="utf-8"
+    ) as destination:
+        writer = csv.DictWriter(
+            destination,
+            fieldnames=["EventId", "EventTemplate", "Occurrences"],
+        )
+        writer.writeheader()
+        writer.writerows(templates.values())
+
+    return templates_path
 
 
 def backfill_existing_parse_times(index: dict[str, Any]) -> None:
@@ -361,10 +411,14 @@ def run_combination(parser: str, dataset: str, dataset_type: str,
                 first_evaluation_wall_seconds = wall_seconds
                 parser_runtime_seconds = read_parse_time(destination)
                 structured = list(working_dir.glob("*_structured.csv"))
+
                 if not structured or not any(p.stat().st_size > 0 for p in structured):
                     raise RuntimeError(
                         f"{parser}/{dataset}: no non-empty parsed output was produced."
                     )
+
+                if parser == "LogCluster":
+                    create_logcluster_templates_csv(structured[0])
 
         template_files = list(working_dir.glob("*_templates.csv"))
         if template_files:
