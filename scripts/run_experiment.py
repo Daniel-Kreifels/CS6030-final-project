@@ -137,25 +137,15 @@ def supported_datasets(parser: str, dataset_type: str) -> list[str]:
 
 
 def experiment_scope(config: dict[str, Any]) -> tuple[list[str], list[str], int]:
-    """Use master.json as the persistent campaign scope for split configs."""
+    """Return the combinations requested by this configuration."""
     parsers = list(config["parsers"])
     datasets = list(config["datasets"])
-    master_path = PROJECT_ROOT / "configs" / "master.json"
-
-    if master_path.is_file():
-        master = read_json(master_path, {})
-        if (
-            master.get("dataset_type") == config["dataset_type"]
-            and set(config["parsers"]).issubset(set(master.get("parsers", [])))
-            and set(config["datasets"]).issubset(set(master.get("datasets", [])))
-        ):
-            parsers = list(master["parsers"])
-            datasets = list(master["datasets"])
 
     total = 0
     for parser in parsers:
         available = set(supported_datasets(parser, config["dataset_type"]))
         total += sum(1 for dataset in datasets if dataset in available)
+
     return parsers, datasets, total
 
 
