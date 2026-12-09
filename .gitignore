@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 .venv/
 .env
+SELF_NOTES.md
 
 # Experiment outputs (kept locally, not committed)
 results/*
