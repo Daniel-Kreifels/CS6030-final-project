@@ -1,0 +1,87 @@
+{
+  "run_id": "run_0007",
+  "created_at": "2026-12-08T01:33:45+00:00",
+  "config_file": "/home/danie/projects/CS6030-final-project/configs/master.json",
+  "config": {
+    "parsers": [
+      "AEL",
+      "Drain",
+      "IPLoM",
+      "LenMa",
+      "LFA",
+      "LogCluster",
+      "LogLSHD",
+      "LogMine",
+      "Logram",
+      "LogSig",
+      "MoLFI",
+      "SHISO",
+      "SLCT",
+      "Spell"
+    ],
+    "datasets": [
+      "Proxifier",
+      "Linux",
+      "Apache",
+      "Zookeeper",
+      "Hadoop",
+      "HealthApp",
+      "OpenStack",
+      "HPC",
+      "Mac",
+      "OpenSSH",
+      "Spark",
+      "Thunderbird",
+      "BGL",
+      "HDFS"
+    ],
+    "dataset_type": "full"
+  },
+  "rpr_path": "$LOGHUB_RPR",
+  "python_executable": "<Python executable used for this run>",
+  "requested_combinations": [
+    "full::LogCluster::Proxifier",
+    "full::LogCluster::Linux",
+    "full::LogCluster::Apache",
+    "full::LogCluster::Zookeeper",
+    "full::LenMa::Hadoop"
+  ],
+  "failures": [
+    {
+      "parser": "LogCluster",
+      "dataset": "Proxifier",
+      "dataset_type": "full",
+      "status": "failed",
+      "error": "LogCluster/Proxifier: parser did not produce a templates CSV.",
+      "failed_at": "2026-12-08T01:33:49+00:00",
+      "run_id": "run_0007"
+    },
+    {
+      "parser": "LogCluster",
+      "dataset": "Linux",
+      "dataset_type": "full",
+      "status": "failed",
+      "error": "LogCluster/Linux: parser did not produce a templates CSV.",
+      "failed_at": "2026-12-08T01:33:55+00:00",
+      "run_id": "run_0007"
+    },
+    {
+      "parser": "LogCluster",
+      "dataset": "Apache",
+      "dataset_type": "full",
+      "status": "failed",
+      "error": "LogCluster/Apache: parser did not produce a templates CSV.",
+      "failed_at": "2026-12-08T01:34:03+00:00",
+      "run_id": "run_0007"
+    },
+    {
+      "parser": "LogCluster",
+      "dataset": "Zookeeper",
+      "dataset_type": "full",
+      "status": "failed",
+      "error": "LogCluster/Zookeeper: parser did not produce a templates CSV.",
+      "failed_at": "2026-12-08T01:34:10+00:00",
+      "run_id": "run_0007"
+    }
+  ]
+}

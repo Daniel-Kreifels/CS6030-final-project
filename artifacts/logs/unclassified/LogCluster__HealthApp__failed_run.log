@@ -1,0 +1,16 @@
+parseing result exist.
+
+=== Evaluation on HealthApp ===
+parsing time:  -1
+Evaluate on complex mode:  3
+length of filter templates:  4
+Start compute grouping accuracy
+  0%|          | 0/75 [00:00<?, ?it/s]100%|██████████| 75/75 [00:00<00:00, 3123.95it/s]
+Grouping_Accuracy (GA): 0.9528, FGA: 0.1429,
+Grouping Accuracy calculation done. [Time taken: 0.029]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.002]
+  0%|          | 0/705 [00:00<?, ?it/s]100%|██████████| 705/705 [00:00<00:00, 45262.27it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 10, Groundtruth : 4
+Template-level accuracy calculation done. [Time taken: 0.020]

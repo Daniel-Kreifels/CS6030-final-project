@@ -1,0 +1,16 @@
+parseing result exist.
+
+=== Evaluation on Thunderbird ===
+parsing time:  -1
+Evaluate on complex mode:  3
+length of filter templates:  10
+Start compute grouping accuracy
+  0%|          | 0/149 [00:00<?, ?it/s]100%|██████████| 149/149 [00:00<00:00, 3579.31it/s]
+Grouping_Accuracy (GA): 0.1163, FGA: 0.2000,
+Grouping Accuracy calculation done. [Time taken: 0.047]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.002]
+  0%|          | 0/300 [00:00<?, ?it/s]100%|██████████| 300/300 [00:00<00:00, 48282.54it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 40, Groundtruth : 10
+Template-level accuracy calculation done. [Time taken: 0.009]

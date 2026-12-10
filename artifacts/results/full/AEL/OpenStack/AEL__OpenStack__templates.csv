@@ -1,0 +1,38 @@
+EventId,EventTemplate,Occurrences
+bd2f529c,"<*> ""GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>",90475
+fa3bf38c,[instance: <*> <*> <*>,4133
+046cebb5,[instance: <*> VM <*> (Lifecycle Event),10331
+7d8b6b51,"While synchronizing instance power states, found <*> instances in the database and <*> instances on the hypervisor.",45
+a44f2c0c,[instance: <*> During sync_power_state the instance has a pending task (spawning). Skip.,4049
+8970be39,image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking,12043
+d7d096ad,"image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage",12043
+46279cb0,<*> base <*> /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,18153
+16f9f039,Creating event <*> for instance <*>,2065
+e7c5c93a,"<*> ""POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>",6194
+edb74594,[instance: <*> Instance <*> successfully.,4130
+f1dd54b5,[instance: <*> Took <*>.<*> seconds to <*> the instance on the hypervisor.,4130
+3c620fac,[instance: <*> Took <*>.<*> seconds to build instance.,2066
+b07a374b,"<*> ""DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>",2064
+b81be278,[instance: <*> Deleting instance files <*>,2064
+1a1ec7ca,[instance: <*> Deletion of <*>complete,2064
+db9ce054,[instance: <*> Took <*>.<*> seconds to deallocate network for instance.,2065
+66acd71e,HTTP exception thrown: No instances found for any event,2064
+f5f5f70f,Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,2064
+60c42758,"[instance: <*> Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU",2065
+48368d46,[instance: <*> Total <*> <*> <*> used: <*>.<*> <*>,6195
+6694ebbb,"[instance: <*> memory limit: <*>.<*> MB, free: <*>.<*> MB",2065
+445b5750,"[instance: <*> <*> limit not specified, defaulting to unlimited",4130
+304a219c,Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us,1739
+f436579e,"Total usable vcpus: <*>, total allocated vcpus: <*>",1739
+5935193a,Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[],1739
+9d6775a4,Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us,1739
+732653ea,Successfully synced instances from host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us'.,502
+fcc9fd98,[instance: <*> Terminating instance,2062
+41c623ba,The instance sync for host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us' did not match. Re-created its InstanceList.,364
+13866240,Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,995
+ed89184a,couldn't obtain the vcpu count from domain id: <*> exception: Requested operation is not valid: cpu affinity is not supported,12
+535d418b,Running instance usage audit for host cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us from <*>-<*>-<*> <*>:<*>:<*> to <*>-<*>-<*> <*>:<*>:<*>. <*> instances.,30
+f5c027b5,Error during ComputeManager._run_image_cache_manager_pass,8
+7ca28619,Bad response code while validating token: <*>,2
+e8fe07dd,"Identity response: <!DOCTYPE HTML PUBLIC ""-<*>HTML <*>.<*>//EN"">",2
+c28159fd,Unable to validate token: Failed to fetch token data from identity server,2

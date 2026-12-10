@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+BGL,0.69,79,120,0.573,0.198,0.302,0.152,0.100,0.121

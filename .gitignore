@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+SELF_NOTES.md
+
+# Local experiment outputs (submitted copies are in artifacts/)
+results/*
+!results/.gitkeep
+
+# Locally generated graphs (submitted copies are in artifacts/)
+analysis/graphs/*
+!analysis/graphs/.gitkeep

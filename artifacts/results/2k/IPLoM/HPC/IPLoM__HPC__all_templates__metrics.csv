@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+HPC,0.13,44,46,0.829,0.637,0.711,0.432,0.413,0.422

@@ -1,0 +1,64 @@
+,EventTemplate,Count
+9b47c2e17fccd27947b23c8a0330f292,"<*> ""GET <*>"" status: <*> len: <*> time: <*>",89541
+50e0ef3170d34e3b881cf3639764f100,[instance: <*>] Creating image,2066
+74098f89d8360c22f6bcc3666fd988b2,[instance: <*>] VM Stopped (Lifecycle Event),2067
+7d8b6b5181ff44f6a7628a79a2758298,"While synchronizing instance power states, found <*> instances in the database and <*> instances on the hypervisor.",45
+e62ddd64bb39a19320b27c550e94803b,[instance: <*>] VM Started (Lifecycle Event),2066
+3f57c2b3f5a3f00b67b93210f399d079,[instance: <*>] VM Paused (Lifecycle Event),2066
+fe9c123704a3e192128926ed5213f108,[instance: <*>] During sync_power_state the instance has a pending task (spawning). Skip.,4049
+00abeddd5aea40c733471dbfe19b40db,image <*> at <*>): checking,12043
+317eb39779f74fe2eb371cde783e380d,"image <*> at <*>): in use: on this node <*> local, <*> on other nodes sharing this instance storage",12043
+b36febb0c06cefa9e10b7ade2fc2c522,Active base files: <*>,12035
+16f9f039d59395018ca877f43f54ec23,Creating event <*> for instance <*>,2065
+7ac7655fe01dc70e20c659b1c53065fe,"<*> ""POST <*>"" status: <*> len: <*> time: <*>",4130
+16b764ff29d700160254fc223805a568,[instance: <*>] VM Resumed (Lifecycle Event),4132
+796fd834e50afb782f2de64f1860ddd4,[instance: <*>] Instance spawned successfully.,2066
+9f276c62fcd1ed1d81e26d5170b49f13,[instance: <*>] Took <*> seconds to spawn the instance on the hypervisor.,2066
+e51c49ab2e9e548573535a2130c6e753,[instance: <*>] Took <*> seconds to build instance.,2066
+bcb3de43113c6494eaa71f66a5cb1771,"<*> ""DELETE <*>"" status: <*> len: <*> time: <*>",2064
+064762220b1becbff404222bd79f6138,[instance: <*>] Terminating instance,2064
+5c27c8a1891d1409e50db002ef54acae,"<*> ""GET <*>"" status: 404 len: <*> time: <*>",581
+93995b30d3321c7d4245eef4c24fd62b,[instance: <*>] Instance destroyed successfully.,2064
+27286d97c38bc40304cb4e9fd2b4ca66,[instance: <*>] Deleting instance files <*>,2064
+822b21a7ef562a576688fb15607a3d0b,[instance: <*>] Deletion of <*> complete,2064
+a4ab0dee36722ae454997582e799c14b,[instance: <*>] Took <*> seconds to destroy the instance on the hypervisor.,2064
+652a820eb294cbd32381b3c171755f9d,[instance: <*>] Took <*> seconds to deallocate network for instance.,2065
+66acd71eeb89d5a14cbc2b25d7a0abee,HTTP exception thrown: No instances found for any event,2064
+6fd32cc58da330cc387fa64d891d8770,"<*> ""POST <*>"" status: 404 len: <*> time: <*>",2064
+51387d9b1c1ad43aad4f4028de0e4f04,Unknown base file: <*>,3059
+3964d7852f89e8a7683c47daf5d556e9,Removable base files: <*>,3059
+8087023c05ab48987b265b38c797108f,Removing base or swap file: <*>,2064
+649b93897103e98485fd5a67a3d2e76e,"[instance: <*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU",2065
+61f5f77a34c5f884fd725194ea5555c8,"[instance: <*>] Total memory: <*> MB, used: <*> MB",2065
+4274cf92763731ae6527a614e3ec2974,"[instance: <*>] memory limit: <*> MB, free: <*> MB",2065
+524d797683000d184aeffc4ef514a507,"[instance: <*>] Total disk: <*> GB, used: <*> GB",2065
+b6262c55e7b6e24f511ee705057519e1,"[instance: <*>] disk limit not specified, defaulting to unlimited",2065
+dae1599d915d1f31a59af29b72384049,"[instance: <*>] Total vcpu: <*> VCPU, used: <*> VCPU",2065
+1c72f1dd2db0f7b5473811382ba61a40,"[instance: <*>] vcpu limit not specified, defaulting to unlimited",2065
+ad03d9ef5faf6c66b143ddbc3bcd79ef,[instance: <*>] Claim successful,2065
+61a90d8b3ad905c40c426992a5a63a28,Auditing locally available compute resources for node <*>,1739
+f436579ec98d630b55fadeb7ac3cf1cb,"Total usable vcpus: <*>, total allocated vcpus: <*>",1739
+e37bc8b8fffc7196134bf502ea49b64e,Final resource view: name=<*> phys_ram=<*> used_ram=<*> phys_disk=<*> used_disk=<*> total_vcpus=<*> used_vcpus=<*> pci_stats=<*>,1739
+7d500875464a005263d7d6d64663705d,Compute_service record updated for <*>,1739
+45d153d6a876e59b333dda6e8a2a6c5e,Successfully synced instances from host '<*>'.,502
+220e55dadd4fef7eea933947c89fc36b,The instance sync for host <*> did not match. Re-created its InstanceList.,364
+648b179ee4a08300c03faf1adcc956f5,"<*> ""GET <*>all_tenants=<*>"" status: <*> len: <*> time: <*>",141
+b2cf2fc830e8cf1a9d09f63493c9b6f5,"<*> ""GET <*>all_tenants=<*>changes<*>&host=<*>"" status: <*> len: <*> time: <*>",34
+b7d6364d203797b2a0c276d76ffb1050,Base or swap file too young to remove: <*>,995
+738902ca75b30345eb95d99b7e0fae00,"couldn't obtain the <*>cpu count from domain id: <*>, exception: Requested operation is not valid: cpu affinity is not supported",6
+03010e29ba045d6b6ca0dd5fedf826f4,"<*> ""GET <*>all_tenants=<*>&<*>&host=<*>"" status: <*> len: <*> time: <*>",105
+d016213ea5d00c8f6f9f664b1536e070,Running instance usage audit for host <*> from <*> to <*> instances.,30
+efccf7c0e1fbd24373c14b07b8366fb0,"<*> ""GET <*>all_tenants=<*>&<*>=<*>&host=<*>"" status: <*> len: <*> time: <*>",13
+8a40404a6406403a9ea5101f25cb4f7e,"<*> ""GET <*>all<*>tenants=<*>"" status: <*> len: <*> time: <*>",12
+073ac9f864685f8125eee859f35e6cd7,"<*> ""GET <*>all<*>ants=<*>"" status: <*> len: <*> time: <*>",17
+f2eb1d9f2d8dbed4939d9e931a39e14c,"<*> ""GET <*>all_tenants=<*>&host=<*>"" status: <*> len: <*> time: <*>",18
+63e8226414a31d16900f0a660da29db9,"couldn't obtain the vcpu count from domain id: <*>, exception: Requested operation is not valid: cpu affinity is not supported",6
+d818ada376fc436212bf9a2aea6ae4dc,"<*> ""GET <*>all_tenants=<*>&changes<*>&host=<*>"" status: <*> len: <*> time: <*>",5
+4620d8c38079b71173467898d4f01baf,Error during Compute<*>,8
+7ca286194cdbef503d8fcd9da0255427,Bad response code while validating token: <*>,2
+1ce8d37f2622648001574ec70901c95c,"Identity response: <<*>CTYPE HTML PUBLIC <*>"">",2
+c28159fdcc24dac929e8061846da9420,Unable to validate token: Failed to fetch token data from identity server,2
+ea3ff72dd2140421218567256dbd5ff5,"<*> ""GET <*>all<*>tenants<*>"" status: <*> len: <*> time: <*>",1
+3f1a78b26413ad2d8dc10d61c50018b5,"<*> ""GET <*>all_<*>ants=<*>"" status: <*> len: <*> time: <*>",5
+4b049409f571fb2ca25c0fa894a69c1a,"<*> ""GET <*>all<*>ants<*>"" status: <*> len: <*> time: <*>",1
+c73186722b68177b353fb9d5ed96c2c4,"<*> ""GET <*>all_tenants=<*>&changes<*>=<*>&host=<*>"" status: <*> len: <*> time: <*>",1

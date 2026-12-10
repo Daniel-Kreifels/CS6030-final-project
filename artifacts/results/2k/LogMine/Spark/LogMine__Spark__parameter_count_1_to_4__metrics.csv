@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+Spark,-1.00,20,24,0.578,0.167,0.545,0.150,0.125,0.136

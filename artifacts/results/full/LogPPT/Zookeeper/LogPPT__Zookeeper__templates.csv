@@ -1,0 +1,96 @@
+,EventTemplate,Count
+0bfc14c684b453fb873f794a56127e74,Reading configuration from: <*>,36
+91491bf040a71fe1955584154c052cb6,Defaulting to majority quorums,36
+64d11f71936e6c45db7472fbccda3759,autopurge.<*>RetainCount set to <*>,36
+ac5237a5ff0803438233a7b86f3f43d5,<*>urge.purgeInterval set to <*>,36
+0f7cc5626f6578c2abda46b944444fe2,Purge task is not scheduled.,36
+d459c04c294fcd128d8224d8e9380761,Starting quorum peer,36
+176369f376539e00f3a4e939fe3de4c8,binding to port <*>,36
+5ccf70962af1c7b7ac50b394ce47cb28,tickTime set to <*>,36
+782ced487b1a8cc93b3f1dfd270c49ba,minSessionTimeout set to -<*>,36
+a90857617d720e7698caa591c203e68f,maxSessionTimeout set to <*>,36
+29a51a82f9693f5f1a888d1409472ad0,initLimit set to <*>,36
+f3a83fff19eeda9acfdbfd0ffeb3ed72,currentEpoch not found! Creating with a reasonable default of <*>. This should only happen when you are upgrading your installation,3
+70fdc8c0e10beff9a092f39447d2d42e,acceptedEpoch not found! Creating with a reasonable default of <*>. This should only happen when you are upgrading your installation,3
+fcea708ea422c290dc27341c2232dd01,My election bind port: <*>,36
+00078e14aba0c8332d734272a0860b29,LOOKING,49
+82ec1c50f9a4a703e538ef5e77378112,"New election. My id = <*>, proposed <*>",49
+cd9a2201e5015daa4b2240d0787577a5,"Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)",505
+1e7a3631f21f2a452e1024a009ca1b3d,Cannot open channel to <*> at election address <*>,2584
+286299e2bc59d95bb243621caf5e224c,Notification time out: <*>,1322
+9879a9ab89975e117c42ad7f3e6166d2,Received connection request <*>,10429
+c172d52647d4fd6f81a2c3110d150c6a,FOLLOWING,34
+4c226563f3312d1df77a84c0ec98b8b7,TCP NoDelay set to: true,39
+2a1511be2183222fa9b2574211f80e9b,"Server environment:zookeeper.version=<*>, built on <*> GMT",36
+639e367e9e3704e45bad0e8e5a14c31c,Server environment:host.name=<*>,36
+fd2ceb45246cc64e4f39dff10f758f1a,Server environment:java.version=<*>,36
+f8a2ba70a7045e3e80494b644dfd3b05,Server environment:java.vendor=<*>,36
+ad665c8f6401a4fd23c4210ec1a477e6,Server environment:java.home<*>,36
+48b29bb619e219136f67b79d0f23358e,Server environment:java.class.path<*>,36
+aa802b666e52ad0fb4889924f0d95e1d,Server environment:java.io.tmpdir<*>,36
+de22cbac3f16f3389005c1c58b0e2342,Server environment:java.compiler=<*>,36
+75c8d716a0f5572908a3d7f6fe14df9e,Server environment:os.name=<*>,36
+23a05d716a34d50bb070d5ec1e7c9717,Server environment:os.arch=<*>,36
+b6cfd694d2c542eb20e2e5f9bceddad2,Server environment:os.version=<*>,36
+17644875ccb60e8815872a3d5d50ff9e,Server environment:user.name=zookeeper,36
+79b522ccbb34691a6f057010389ec14d,Server environment:user.home<*>,36
+d44d40d2a510e1cb330af2487185bc03,Server environment:user.dir<*>,36
+5981a4b62c5b60ac4b37e09187f227eb,Created server with tickTime <*> minSessionTimeout <*> maxSessionTimeout <*>,49
+a123717112578270e3543136585fdd6c,FOLLOWING - LEADER ELECTION TOOK - <*>,34
+ac5f8762fb55cf4924b5203b3cd1397f,Getting a diff from the leader <*>,28
+dfd8b54546ed190185843f7779edf8cb,Snapshotting: <*> to <*>,65
+d91560a0f3df7d9342c3cc2858341eb6,"Connection broken for id <*>, my id = <*>, error =",10388
+273e53f27027b46b34b1d03e872cb2be,Interrupting SendWorker,10390
+45a3ec5dc709f110e4afdf68bebb7c84,Interrupted while waiting for message on queue,10386
+7a2ec7d07d45071f010571c6870b4267,Send worker leaving thread,10390
+d25d82a100e3fd29756356fc6ec2f121,Got zxid <*>,16
+e18fc585ed8f98ab117d566ee328672c,Creating new log file: log<*>,23
+abe76bf8b4d0e39fe9154f6d9837bfca,Accepted socket connection from <*>,2020
+1bc7bc65992602874bcfc247427c4c99,Connection request from old client <*>; will be dropped if server is in r-o mode,1861
+00a8e7f76602e59d070830579b89472a,Client attempting to establish new session at <*>,1790
+37ce0325e4d1eceb284b63bf722ce162,Established session <*> with negotiated timeout <*> for client <*>,1854
+ecefe136e0e87cbb95dd1fc4fcd0ebd0,caught end of stream exception,1670
+20d23992a34e194654637a44dd7bfe56,Closed socket connection for client <*> which had sessionid <*>,1749
+1caefedbe0a6d18b7587a4eef31fd976,Revalidating client: <*>,55
+236493d04477d0d2bb769448179fdaf9,Exception when using channel: for id <*> my id = <*> error = java.net.SocketException: Broken pipe,4
+63d9783eb94c381ac05279701fadf8fd,Unexpected Exception:,27
+b43d89e6e3d70650e174e206ae1aca22,Exception causing close of session <*> due to java.io.IOException: Connection reset by peer,8
+cec2484ca45374e07940e3a174d1be60,Reading snapshot <*>,60
+0d395a72a27a373897fab786bf7724a0,"Have smaller server identifier, so dropping the connection: (<*>, <*>)",20
+cea40c10a88ce8f70b16efe4105d2b19,Got zxid <*> expected <*>,12
+1b2985052a87f7c20ea2846d0b7982dd,Exception when following the leader,11
+feceb4c60fb42418f854ff3d0c8406ab,shutdown called,11
+6a7eb1082b0392ba684286d0a1108010,Shutting down,58
+68a7558d80e05ceb59f9e328c7e6870a,shutting down,13
+874472f8954e1605b55cb857a57a570d,FollowerRequestProcessor exited loop!,11
+c7ef5ae9d35628d6702dcf017c5b168d,shutdown of request processor complete,13
+9891c99caca113c86866fa53fbc77698,CommitProcessor exited loop!,13
+7f667bb27652501064724ebbc40d8527,SyncRequestProcessor exited!,13
+e5abeaab19e7553cd3fe90948dd2c2b4,"Unexpected exception, tries=<*>, connecting to <*>",8
+23719262641c7e78c2e890906bdd03ec,LEADING,15
+66c79aaa0809a514ae6b74c3dce24522,LEADING - LEADER ELECTION TOOK - <*>,15
+7c6c9afa6358bd990f3822955156b7b1,Follower sid: <*> : info : <*>,34
+ec43cc0ed0b56c225f488ff68abd5a93,Synchronizing with Follower sid: <*> maxCommittedLog<*> minCommittedLog<*> peerLast<*>,22
+9d86801d5222a9d0274962fbd1514a35,Sending DIFF,28
+c5851f5699d9c0e31e4b00a744ca09a2,Commiting zxid <*> from <*> not first!,15
+22ee3efbef4be55c54ad9f2bdd068717,First is <*>,15
+4d52daa2d7c423d61f37437db4cd02fb,Have quorum of supporters; starting up and setting last processed zxid: <*>,15
+0eb178bdcd6b37cf1f5855a34edf1e0c,Sending SNAP,6
+c74ac3687231dd76945eaa4114b4c762,Sending snapshot last zxid of peer is <*> zxid of leader is <*> zxid of db as <*>,6
+f8c6d06b170b117170b2029e9566ce05,Expiring session <*> timeout of <*> exceeded,1762
+61a003eaff8a8c8a0d687776cadd2cbc,Processed session termination for sessionid: <*>,1790
+0cf470644f8ed2d75788824c7e85789b,Unexpected exception causing shutdown while sock still open,590
+cd3f5986bb1af496abd3a9f266af75ff,******* GOODBYE <*>,365
+4e66438e17e367c98b4841a69f24b95a,Shutdown called,2
+46a7d957c7625db2c6f3e00488defbbb,exception while shutting down acceptor: java.net.SocketException: Socket closed,2
+85d5564e0999eb42c808d1d2cec0c039,PrepRequestProcessor exited loop!,2
+5b6c983c9445ef8293cffa81298c0db9,SessionTrackerImpl exited loop!,2
+4c5926a1b79520ef41a4ea04ea8d026f,Getting a snapshot from leader,6
+53abb0cad3a71764beb7728e301a8dd6,Established session <*> with negotiated timeout 10000 for client <*>,2
+4bdd61500f3bc2df631bec45f84e6d3a,Exception causing close of session <*> due to java.io.IOException: ZooKeeperServer not running,159
+bed3680dd43adc0af9af7c2f49c92491,Closed socket connection for client <*> (no session established for client),159
+b14d3471aadaa41fe190001aecd02730,<*>*** GOODBYE <*>,225
+85e1b98e16645563260435ab018b9a7d,Got user-level KeeperException when processing sessionid:<*> type:<*> cxid:<*> zxid:<*> txntype<*> reqpath:<*> Error Path<*> Error:KeeperErrorCode = <*> for <*>,19
+294f77b5db1bcf55dd01064e14311726,Synchronizing with Follower sid: <*> maxCommittedLog<*>CommittedLog<*> peerLast<*>,5
+5cdce00b75173e18acf7966bdbcc1cd2,Creating new log file: <*>,2
+50c198058203ceaf3f5b55246bcfaf26,Synchronizing with Follower sid: <*> maxCommittedLog<*> minCommittedLog<*> peerLast<*>id<*>,7

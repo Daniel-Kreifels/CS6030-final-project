@@ -1,0 +1,46 @@
+EventId,EventTemplate,Occurrences
+bd2f529c,"<*> ""GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>",90475
+50e0ef31,[instance: <*>] Creating image,2066
+74098f89,[instance: <*>] VM Stopped (Lifecycle Event),2067
+7d8b6b51,"While synchronizing instance power states, found <*> instances in the database and <*> instances on the hypervisor.",45
+e62ddd64,[instance: <*>] VM Started (Lifecycle Event),2066
+3f57c2b3,[instance: <*>] VM Paused (Lifecycle Event),2066
+a44f2c0c,[instance: <*> During sync_power_state the instance has a pending task (spawning). Skip.,4049
+8970be39,image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking,12043
+d7d096ad,"image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage",12043
+7bc5d64e,Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,12035
+3b70c34a,Creating event network-vif-plugged:<*> for instance <*>,2065
+e7c5c93a,"<*> ""POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>",6194
+704d0812,[instance: <*> VM Resumed (Lifecycle Event),4132
+796fd834,[instance: <*>] Instance spawned successfully.,2066
+f48a8d5e,[instance: <*>] Took <*>.<*> seconds to spawn the instance on the hypervisor.,2066
+9b22184f,[instance: <*>] Took <*>.<*> seconds to build instance.,2066
+b07a374b,"<*> ""DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>",2064
+06476222,[instance: <*>] Terminating instance,2064
+93995b30,[instance: <*>] Instance destroyed successfully.,2064
+fb3c7a48,[instance: <*>] Deleting instance files /var/lib/nova/instances/<*>_del,2064
+fe5baa10,[instance: <*>] Deletion of <*>complete,2064
+a7fe5e13,[instance: <*>] Took <*>.<*> seconds to destroy the instance on the hypervisor.,2064
+2ae03bfe,[instance: <*>] Took <*>.<*> seconds to deallocate network for instance.,2065
+66acd71e,HTTP exception thrown: No instances found for any event,2064
+a7a4ff84,Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,3059
+6a30fe6e,Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,3059
+f5f5f70f,Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,2064
+649b9389,"[instance: <*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU",2065
+7edc5291,"[instance: <*>] Total memory: <*> MB, used: <*>.<*> MB",2065
+7fb27280,"[instance: <*>] memory limit: <*>.<*> MB, free: <*>.<*> MB",2065
+8b6426f0,"[instance: <*>] Total disk: <*> GB, used: <*>.<*> GB",2065
+b6262c55,"[instance: <*>] disk limit not specified, defaulting to unlimited",2065
+91366665,"[instance: <*>] Total vcpu: <*> VCPU, used: <*>.<*> VCPU",2065
+1c72f1dd,"[instance: <*>] vcpu limit not specified, defaulting to unlimited",2065
+ad03d9ef,[instance: <*>] Claim successful,2065
+304a219c,Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us,1739
+f436579e,"Total usable vcpus: <*>, total allocated vcpus: <*>",1739
+5935193a,Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[],1739
+9d6775a4,Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us,1739
+732653ea,Successfully synced instances from host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us'.,502
+41c623ba,The instance sync for host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us' did not match. Re-created its InstanceList.,364
+13866240,Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,995
+8d7c0e6b,<*> <*> <*> <*> <*> <*> <*>,24
+535d418b,Running instance usage audit for host cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us from <*>-<*>-<*> <*>:<*>:<*> to <*>-<*>-<*> <*>:<*>:<*>. <*> instances.,30
+caebce7b,<*> <*> <*> <*> <*> to <*> <*>,2

@@ -1,0 +1,33 @@
+EventId,EventTemplate,Occurrences
+b5f0f002,<*> <*> <*> <*> <*> <*> <*> <*>.<*>,90475
+727f2220,[instance: <*> <*> <*>,6195
+f91e9178,[instance: <*> <*> <*> <*> <*>,12395
+b1d153d2,<*> <*> <*> <*> <*> found <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*>,45
+e0977a9a,[instance: <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*>,8179
+f5b5a24c,image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at <*>,12043
+5b655488,image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*>,12043
+f33fc9ba,<*> base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,15094
+3cf49fdb,<*> <*> <*> for <*> <*>,2065
+b1efea18,<*> <*> <*>HTTP<*>status: <*> len: <*> time: <*>.<*>,8258
+b46f0a49,[instance: <*> <*> <*> <*>,6194
+2f1e291a,[instance: <*> <*> <*> <*> <*> <*> <*>,2066
+1c71d7b2,[instance: <*> <*> <*> <*> <*> <*> <*> <*> <*>,2065
+8cd5c7f1,<*> <*> <*> <*> <*> found <*> <*> <*>,2064
+98cd07ae,<*> base <*> /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,3059
+9607d763,<*> base <*> <*> <*> <*>,2064
+5f939386,[instance: <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*>,2065
+be230762,<*> <*> <*> <*> <*> <*> <*> <*>.<*> <*>,8260
+86f0cc5f,[instance: <*> <*> <*> <*> <*> <*> <*> <*>,4130
+10e88810,Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us,1739
+5d1bf6d9,"Total usable vcpus: <*>, total allocated vcpus: <*>",1739
+290ea70e,Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[],1739
+e3f1040c,<*> <*> <*> for <*>,1739
+de89bd84,<*> <*> <*> <*> host <*>,502
+1af81650,<*> <*> <*> for <*> <*> <*> <*> <*> <*> <*> <*>,364
+2d813545,Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,995
+1e132bd6,couldn't obtain the vcpu count from domain id: <*> exception: Requested operation is not valid: cpu affinity is not supported,12
+df59981d,<*> instance <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*>,30
+57d24834,Error during ComputeManager._run_image_cache_manager_pass,8
+e1f8898e,Bad response code while validating token: <*>,2
+ca105236,"Identity response: <!DOCTYPE HTML PUBLIC ""-<*>HTML <*>.<*>//EN"">",2
+5179d794,<*> <*> <*> <*> <*> to <*> <*> <*> <*> <*> <*>,2

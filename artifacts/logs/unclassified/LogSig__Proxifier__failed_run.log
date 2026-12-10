@@ -1,0 +1,22 @@
+
+=== Evaluation on Proxifier ===
+start parsing.
+Parsing file: ../../2k_dataset/Proxifier/Proxifier_2k.log
+Loading logs...
+Generating term pairs...
+Log message partitioning...
+Log message signature construction...
+signature constructed.
+Parsing done. [Time taken: 0:00:00.631850]
+end parsing.
+parsing time:  0.6377816200256348
+Start compute grouping accuracy
+  0%|          | 0/8 [00:00<?, ?it/s]100%|██████████| 8/8 [00:00<00:00, 2667.71it/s]
+Grouping_Accuracy (GA): 0.4935, FGA: 0.4000,
+Grouping Accuracy calculation done. [Time taken: 0.007]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.001]
+  0%|          | 0/7 [00:00<?, ?it/s]100%|██████████| 7/7 [00:00<00:00, 14972.02it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 7, Groundtruth : 8
+Template-level accuracy calculation done. [Time taken: 0.002]

@@ -1,0 +1,42 @@
+EventId,EventTemplate,Occurrences
+74882d1d,reverse mapping checking getaddrinfo for <*> [<*>] failed - POSSIBLE BREAK-IN ATTEMPT!,18909
+d5187f42,Invalid user <*> from <*>,14232
+a4e40b07,<*> <*> <*> <*> [preauth],83547
+fdf0898e,pam_unix(sshd:auth): <*> <*> <*> <*>,19852
+e31059cb,Failed password for <*> <*> <*> <*> <*> <*> <*> <*>,19848
+de01ef49,<*> <*> <*> <*> <*> <*> <*> [preauth],46596
+bd2fd442,pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= <*> user=root,3
+210d55e2,Failed password for root from <*> port <*> ssh2,139818
+a03a6c72,message repeated 5 times: [ Failed password for root from <*> port <*> ssh2],36443
+101d7d34,<*> <*> <*> authentication <*> <*> <*> [preauth],37247
+7bbf2a75,PAM <*> <*> authentication <*> <*> <*> <*> <*> <*> <*> <*>,36966
+69cc3bc1,PAM <*> <*> <*> <*> <*> <*> <*>,37172
+c630ea45,pam_unix(sshd:auth): <*> <*> <*> <*> <*> <*> <*> <*> <*>,139751
+557637ae,<*> <*> <*> identification <*> from <*>,838
+185e2ff6,<*> <*> <*> from <*> <*> <*> <*> <*> <*>,176
+db87f6fb,pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=<*> <*>,947
+af19cd09,Failed password for <*> from <*> port <*> ssh2,950
+de4a1685,Received disconnect from <*>: 11: <*> <*> <*> <*> <*> <*>,595
+d95aef96,PAM service(sshd) ignoring max retries; <*> > 3,791
+b05cdce9,<*> <*> <*> from <*> <*> <*> <*> <*> <*> <*> <*> <*>,932
+64f4093a,<*> <*> <*> from <*>,349
+99a0c45e,<*> password for <*> from <*> port <*> ssh2,182
+c8627377,<*> <*> <*> <*> user <*> <*> <*>,182
+82e3e795,Received disconnect from <*>: 11: <*> <*> <*>,34
+5f04a6b2,<*> <*> <*> <*> user <*>,182
+54acc6e2,<*> <*> from <*> <*> <*> <*> <*> <*> <*>,952
+ee9185db,Disconnecting: Too many authentication failures for <*> [preauth],51
+f6b379bc,Disconnecting: <*> <*> <*>,1
+58fcaf46,Address <*> maps to <*> but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!,497
+c5bc0006,Received disconnect from <*>: 11: <*>,108
+7bb69c86,<*> <*> <*> identification <*> from <*> <*> <*>,14
+f23e95cd,<*> <*> <*> identification <*> <*> <*> <*> <*> <*> <*>,8
+9f2bffc1,message repeated <*> times: [ Failed password for root from <*> port <*> ssh2],523
+1c749c0c,Received disconnect from <*>: 11: <*> <*> <*> <*>,81
+6705b418,<*> <*> <*> from <*> <*> <*> <*> <*> <*> <*> <*> <*> <*>,3
+090ef02a,Failed password for <*> <*> <*> <*> <*> <*> <*>,4
+8a87e6c3,error: <*> <*> <*> <*> <*>,6
+fc3dd8f6,Received disconnect from <*>: 11: <*> <*>,60
+b812d12c,message repeated <*> times: [ Failed password for <*> from <*> port <*> ssh2],1
+c954ba11,<*> <*> <*> from <*> <*> <*> <*> <*> <*> <*>,4
+c0bfb013,Received disconnect from <*>: 11: <*> <*> <*> <*> <*> <*> <*>,92

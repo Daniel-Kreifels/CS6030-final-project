@@ -1,0 +1,47 @@
+EventId,EventTemplate,Occurrences
+4cc0529a,Failed password for invalid user from port <*> ssh2,4
+59c9bf63,pam_unix(sshd auth) authentication failure; logname uid 0 euid 0 tty ssh ruser rhost user <*>,140698
+22800a41,Invalid user <*> from,14581
+b385a62f,error connect_to port 22 failed.,6
+f9422447,pam_unix(sshd auth) check pass; user unknown,19852
+dfe1333b,Did not receive identification string from,838
+36ffb9c5,Received disconnect from 11 disconnect [preauth],60
+9ab8a4ef,pam_unix(sshd session) session closed for user <*>,182
+25409be7,<*> password for <*> from port <*> ssh2,140950
+dbea380c,Disconnecting Too many authentication failures for <*> [preauth],37298
+00a684b8,PAM service(sshd) ignoring max retries; <*> > 3,37963
+2140c989,error Received disconnect from 3 Auth fail [preauth],176
+e55c6b89,fatal Write failed Connection reset by peer [preauth],3
+5005138f,Bad protocol version identification <*> from port <*>,14
+9e89eb1b,Received disconnect from 11 Client disconnecting normally [preauth],81
+5252a6a1,Failed password for invalid user <*> from port <*> ssh2,19848
+16c1d291,pam_unix(sshd session) session opened for user <*> by (uid 0),182
+883a1e6b,error Received disconnect from 13 Authentication cancelled by user. [preauth],4
+b5ddfe21,reverse mapping checking getaddrinfo for [] failed - POSSIBLE BREAK-IN ATTEMPT!,2789
+13beb341,reverse mapping checking getaddrinfo for <*> [] failed - POSSIBLE BREAK-IN ATTEMPT!,16120
+264871ff,Address maps to but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!,475
+44ab1c45,PAM 5 more authentication failures; logname uid 0 euid 0 tty ssh ruser rhost . user root,2
+5f77816b,Address maps to <*> but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!,22
+99bb7eb2,message repeated 5 times [ Failed password for root from port <*> ssh2],36443
+373d79bb,message repeated 2 times [ Failed password for <*> from port <*> ssh2],141
+5df123c0,message repeated 3 times [ Failed password for root from port <*> ssh2],18
+dcbbc988,message repeated 4 times [ Failed password for root from port <*> ssh2],365
+b7d18025,Connection closed by [preauth],68958
+65657eca,Disconnecting Packet corrupt [preauth],1
+7f975a55,input_userauth_request invalid user <*> [preauth],14581
+83d1a06f,Bad packet length 1819045217. [preauth],1
+4e98a7ed,Received disconnect from 11 [preauth],108
+b2ffaa7b,fatal no hostkey alg [preauth],6
+142422c8,Corrupted MAC on input. [preauth],1
+3bb56feb,Received disconnect from 11 Bye Bye [preauth],46593
+a27a8cd5,Received disconnect from 11 disconnected by user,34
+95975803,Received disconnect from 11 Closed due to user request. [preauth],592
+7d3737f0,fatal Read from socket failed Connection reset by peer [preauth],952
+721039b3,Received disconnect from 11 Disconnect requested by Windows SSH Client.,3
+6a5d6726,Bad protocol version identification <*> <*> <*> from port <*>,8
+17a9af9a,error Received disconnect from 3 User authentication canceled by user [preauth],2
+3eca3d86,Received disconnect from 11 Normal Shutdown Thank you for playing [preauth],92
+4bc6a3e8,error Received disconnect from 14 No more user authentication methods available. [preauth],930
+325891bd,error Received disconnect from 3 timeout in waiting for rekeying process. [preauth],3
+e2d94e50,pam_unix(sshd auth) authentication failure; logname uid 0 euid 0 tty ssh ruser rhost . user root,3
+83f2acec,PAM <*> more authentication failures; logname uid 0 euid 0 tty ssh ruser rhost user <*>,36964

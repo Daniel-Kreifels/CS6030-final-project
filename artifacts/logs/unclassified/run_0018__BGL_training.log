@@ -1,0 +1,193 @@
+12/08/2026 22:21:06 - INFO - __main__ - Distributed environment: NO
+Num processes: 1
+Process index: 0
+Local process index: 0
+Device: cuda
+
+Mixed precision type: no
+
+loading configuration file /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base/config.json
+Model config RobertaConfig {
+  "_name_or_path": "/home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base",
+  "architectures": [
+    "RobertaForMaskedLM"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": 0,
+  "classifier_dropout": null,
+  "eos_token_id": 2,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "layer_norm_eps": 1e-05,
+  "max_position_embeddings": 514,
+  "model_type": "roberta",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "position_embedding_type": "absolute",
+  "transformers_version": "4.46.3",
+  "type_vocab_size": 1,
+  "use_cache": true,
+  "vocab_size": 50265
+}
+
+Could not locate the tokenizer configuration file, will try to use the model config instead.
+loading configuration file /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base/config.json
+Model config RobertaConfig {
+  "_name_or_path": "/home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base",
+  "architectures": [
+    "RobertaForMaskedLM"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": 0,
+  "classifier_dropout": null,
+  "eos_token_id": 2,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "layer_norm_eps": 1e-05,
+  "max_position_embeddings": 514,
+  "model_type": "roberta",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "position_embedding_type": "absolute",
+  "transformers_version": "4.46.3",
+  "type_vocab_size": 1,
+  "use_cache": true,
+  "vocab_size": 50265
+}
+
+loading file vocab.json
+loading file merges.txt
+loading file tokenizer.json
+loading file added_tokens.json
+loading file special_tokens_map.json
+loading file tokenizer_config.json
+loading configuration file /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base/config.json
+Model config RobertaConfig {
+  "_name_or_path": "/home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base",
+  "architectures": [
+    "RobertaForMaskedLM"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": 0,
+  "classifier_dropout": null,
+  "eos_token_id": 2,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "layer_norm_eps": 1e-05,
+  "max_position_embeddings": 514,
+  "model_type": "roberta",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "position_embedding_type": "absolute",
+  "transformers_version": "4.46.3",
+  "type_vocab_size": 1,
+  "use_cache": true,
+  "vocab_size": 50265
+}
+
+loading configuration file /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base/config.json
+Model config RobertaConfig {
+  "architectures": [
+    "RobertaForMaskedLM"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": 0,
+  "classifier_dropout": null,
+  "eos_token_id": 2,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "layer_norm_eps": 1e-05,
+  "max_position_embeddings": 514,
+  "model_type": "roberta",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "position_embedding_type": "absolute",
+  "transformers_version": "4.46.3",
+  "type_vocab_size": 1,
+  "use_cache": true,
+  "vocab_size": 50265
+}
+
+loading weights file /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base/pytorch_model.bin
+Some weights of the model checkpoint at /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base were not used when initializing RobertaForMaskedLM: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+- This IS expected if you are initializing RobertaForMaskedLM from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaForMaskedLM from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+All the weights of RobertaForMaskedLM were initialized from the model checkpoint at /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use RobertaForMaskedLM for predictions without further training.
+ori label: {'i-val': []}
+label to id: {'o': 0, 'i-val': 1}
+id to label: {0: 'o', 1: 'i-val'}
+label token map: {'i-val': 'i-val'}
+label token to id: {'i-val': 50265}
+label token id to label: {50265: 'i-val'}
+
+Running tokenizer on dataset:   0%|          | 0/2000 [00:00<?, ? examples/s]
+Running tokenizer on dataset:  50%|█████     | 1000/2000 [00:00<00:00, 1802.62 examples/s]
+Running tokenizer on dataset: 100%|██████████| 2000/2000 [00:01<00:00, 1223.12 examples/s]
+Running tokenizer on dataset: 100%|██████████| 2000/2000 [00:01<00:00, 1267.70 examples/s]
+You're using a RobertaTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You are resizing the embedding layer without providing a `pad_to_multiple_of` parameter. This means that the new embedding dimension will be 50266. This might induce some performance reduction as *Tensor Cores* will not be available. For more details about this, or help on choosing the correct value for resizing, refer to this guide: https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html#requirements-tc
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+/home/danie/projects/CS6030-final-project/scripts/logppt_train.py:270: FutureWarning: load_metric is deprecated and will be removed in the next major version of datasets. Use 'evaluate.load' instead, from the new library 🤗 Evaluate: https://huggingface.co/docs/evaluate
+  metric = load_metric("logppt/evaluation/seqeval_metric.py", trust_remote_code=True)
+12/08/2026 22:23:15 - INFO - __main__ - ***** Running training *****
+12/08/2026 22:23:15 - INFO - __main__ -   Num examples = 32
+12/08/2026 22:23:15 - INFO - __main__ -   Num Epochs = 50
+12/08/2026 22:23:15 - INFO - __main__ -   Instantaneous batch size per device = 8
+12/08/2026 22:23:15 - INFO - __main__ -   Total train batch size (w. parallel, distributed & accumulation) = 8
+12/08/2026 22:23:15 - INFO - __main__ -   Gradient Accumulation steps = 1
+12/08/2026 22:23:15 - INFO - __main__ -   Total optimization steps = 200
+{'train': Dataset({
+    features: ['input_ids', 'attention_mask', 'labels', 'ori_labels'],
+    num_rows: 32
+}), 'validation': Dataset({
+    features: ['input_ids', 'attention_mask', 'labels', 'ori_labels'],
+    num_rows: 2000
+})}
+['005', 'apps', '245', 'home', '116', 'Ġ172', '247', '150']
+['005', 'apps', '245', 'home', '116', 'Ġ172', '247', '150']
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+  0%|          | 1/200 [00:20<1:09:18, 20.90s/it]
+Loss: 9.609024047851562:   0%|          | 1/200 [00:20<1:09:18, 20.90s/it]
+Loss: 9.609024047851562:   1%|          | 2/200 [00:21<28:52,  8.75s/it]  
+Loss: 11.272445678710938:   1%|          | 2/200 [00:21<28:52,  8.75s/it]
+Loss: 11.272445678710938:   2%|▏         | 3/200 [00:28<26:05,  7.95s/it]
+Loss: 12.982275009155273:   2%|▏         | 3/200 [00:37<26:05,  7.95s/it]
+Loss: 12.982275009155273:   2%|▏         | 4/200 [00:38<28:42,  8.79s/it]
+Loss: 14.210678100585938:   2%|▏         | 4/200 [00:50<28:42,  8.79s/it]
+Loss: 14.210678100585938:   2%|▎         | 5/200 [01:00<44:44, 13.77s/it]
+Loss: 12.255850791931152:   2%|▎         | 5/200 [01:00<44:44, 13.77s/it]
+Loss: 12.255850791931152:   3%|▎         | 6/200 [01:00<29:32,  9.14s/it]
+Loss: 7.456315040588379:   3%|▎         | 6/200 [01:01<29:32,  9.14s/it] 
+Loss: 7.456315040588379:   4%|▎         | 7/200 [01:01<19:56,  6.20s/it]
+Loss: 8.899779319763184:   4%|▎         | 7/200 [01:01<19:56,  6.20s/it]
+Loss: 8.899779319763184:   4%|▍         | 8/200 [01:01<13:45,  4.30s/it]
+Loss: 6.264288425445557:   4%|▍         | 8/200 [01:01<13:45,  4.30s/it]
+Loss: 6.264288425445557:   4%|▍         | 9/200 [01:01<09:32,  3.00s/it]
+Loss: 5.925644874572754:   4%|▍         | 9/200 [01:10<09:32,  3.00s/it]
+Loss: 5.925644874572754:   5%|▌         | 10/200 [01:11<16:09,  5.11s/it]
+Loss: 5.177389621734619:   5%|▌         | 10/200 [01:11<16:09,  5.11s/it]
+Loss: 5.177389621734619:   6%|▌         | 11/200 [01:11<11:19,  3.59s/it]
+Loss: 5.161597728729248:   6%|▌         | 11/200 [01:11<11:19,  3.59s/it]
+Loss: 5.161597728729248:   6%|▌         | 12/200 [01:11<08:01,  2.56s/it]
+Loss: 5.00425910949707:   6%|▌         | 12/200 [01:11<08:01,  2.56s/it] 
+Loss: 5.00425910949707:   6%|▋         | 13/200 [01:11<05:44,  1.84s/it]
+Loss: 4.968410491943359:   6%|▋         | 13/200 [01:23<05:44,  1.84s/it]
+Loss: 4.968410491943359:   7%|▋         | 14/200 [01:24<16:10,  5.22s/it]

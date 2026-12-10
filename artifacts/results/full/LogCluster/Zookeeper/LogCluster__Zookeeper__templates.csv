@@ -1,0 +1,1045 @@
+EventId,EventTemplate,Occurrences
+ff86b16f,Reading configuration from: /etc/zookeeper/conf/zoo.cfg,36
+91491bf0,Defaulting to majority quorums,36
+8c716832,autopurge.snapRetainCount set to 3,36
+3204f3ff,autopurge.purgeInterval set to 0,36
+0f7cc562,Purge task is not scheduled.,36
+d459c04c,Starting quorum peer,36
+d0d1fa9e,binding to port 0.0.0.0/0.0.0.0:2181,36
+da7d60d2,tickTime set to 2000,36
+5bd1f197,minSessionTimeout set to -1,36
+689b0f5e,maxSessionTimeout set to -1,36
+dbac73df,initLimit set to 10,36
+36a6e508,currentEpoch not found! Creating with a reasonable default of 0. This should only happen when you are upgrading your installation,3
+05afa652,acceptedEpoch not found! Creating with a reasonable default of 0. This should only happen when you are upgrading your installation,3
+48c11924,My election bind port: 0.0.0.0/0.0.0.0:3888,36
+00078e14,LOOKING,49
+374a0164,"New election. My id =  1, proposed zxid=0x0",1
+25df0ef2,"Notification: 1 (n.leader), 0x0 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x0 (n.peerEPoch), LOOKING (my state)",2
+b5b887d6,Cannot open channel to 2 at election address,1276
+07f22027,Cannot open channel to 3 at election address,1289
+23071c32,Notification time out: 400,23
+d060c58c,Notification time out: 800,20
+3ea5bf52,Notification time out: 1600,18
+92fc9948,Notification time out: 3200,16
+d124129b,Notification time out: 6400,13
+82aa668f,Notification time out: 12800,12
+db241859,Notification time out: 25600,12
+663a6d5a,Received connection request,10429
+41ad6b00,"Notification: 2 (n.leader), 0x0 (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x0 (n.peerEPoch), LOOKING (my state)",4
+cf106191,"Notification: 2 (n.leader), 0x0 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x0 (n.peerEPoch), LOOKING (my state)",3
+c172d526,FOLLOWING,34
+4c226563,TCP NoDelay set to: true,39
+ae80a1f9,"Server environment:zookeeper.version=3.4.5--1, built on 06/10/2013 17:26 GMT",36
+005e759f,"Server *{1,2}",468
+72f21490,Created server with tickTime 2000 minSessionTimeout 4000 maxSessionTimeout 40000 datadir /var/lib/zookeeper/version-2 snapdir /var/lib/zookeeper/version-2,49
+6fd3f8a6,FOLLOWING - LEADER ELECTION TOOK - 46837,1
+666ceeb3,Getting a diff from the leader 0x0,1
+746ee5b3,Snapshotting: 0x0 to /var/lib/zookeeper/version-2/snapshot.0,3
+c56c6354,"Notification: 3 (n.leader), 0x0 (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x0 (n.peerEPoch), FOLLOWING (my state)",11
+47e3543a,"Connection broken for id 188978561024, my id = 1, error =",3492
+273e53f2,Interrupting SendWorker,10390
+45a3ec5d,Interrupted while waiting for message on queue,10386
+7a2ec7d0,Send worker leaving thread,10390
+5b8cd897,Got zxid 0x100000001 expected 0x1,2
+d12168ba,Creating new log file: log.100000001,3
+d6afa32e,Accepted socket connection from,2020
+31bdce23,Connection request from old client ; will be dropped if server is in r-o mode,1861
+1849cbeb,Client attempting to establish new session at,1790
+d4fe8cd5,"Established session *{1,1} with negotiated timeout 10000 for client",1696
+ecefe136,caught end of stream exception,1670
+1304c0d5,"Closed socket connection for client which had sessionid *{1,1}",1749
+e9d32952,Revalidating client: 0x34ed9348509000b,1
+f3388a87,Revalidating client: 0x34ed93485090007,1
+20c8afe4,Revalidating client: 0x34ed93485090005,1
+04d922fd,"Notification: 3 (n.leader), 0x10000006b (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0x1 (n.peerEPoch), FOLLOWING (my state)",2
+187c77af,"Connection broken for id 3, my id = 1, error =",6
+32e54022,Exception when using channel: for id 3 my id = 1 error = java.net.SocketException: Broken pipe,1
+41c96dc4,Revalidating client: 0x24ed93119420016,1
+63d9783e,Unexpected Exception:,27
+b8dd9a4b,Exception causing close of session 0x24ed93119420016 due to java.io.IOException: Connection reset by peer,2
+fce05b38,Exception causing close of session 0x14ed93111f20010 due to java.io.IOException: Connection reset by peer,1
+cf23edd7,Exception causing close of session 0x14ed93111f20012 due to java.io.IOException: Connection reset by peer,2
+8dfd43da,Established session 0x14ed93111f20019 with negotiated timeout 20000 for client /10.10.34.11:48187,1
+b6b4640a,Established session 0x14ed93111f20065 with negotiated timeout 20000 for client /10.10.34.11:45242,1
+ae75aa2e,Established session 0x14ed93111f20067 with negotiated timeout 20000 for client /10.10.34.11:47284,1
+25889ad8,Established session 0x14ed93111f20068 with negotiated timeout 20000 for client /10.10.34.11:47285,1
+76bb95ba,Established session 0x14ed93111f20069 with negotiated timeout 20000 for client /10.10.34.11:47486,1
+eb5de9ad,Established session 0x14ed93111f2006a with negotiated timeout 20000 for client /10.10.34.11:47687,1
+0339ac11,Established session 0x14ed93111f2006b with negotiated timeout 20000 for client /10.10.34.11:47688,1
+f4a5bfb5,Established session 0x14ed93111f2006d with negotiated timeout 20000 for client /10.10.34.11:47778,1
+b9ca48d8,Established session 0x14ed93111f2006e with negotiated timeout 20000 for client /10.10.34.11:47779,1
+f59fadc9,Established session 0x14ed93111f20070 with negotiated timeout 20000 for client /10.10.34.11:48508,1
+0a712a83,Established session 0x14ed93111f20071 with negotiated timeout 20000 for client /10.10.34.11:48509,1
+4f0f9c97,Established session 0x14ed93111f20074 with negotiated timeout 20000 for client /10.10.34.11:48975,1
+7ef57070,Established session 0x14ed93111f20076 with negotiated timeout 20000 for client /10.10.34.11:49149,1
+b41b464c,Established session 0x14ed93111f20077 with negotiated timeout 20000 for client /10.10.34.11:49345,1
+95fca9dc,Established session 0x14ed93111f20078 with negotiated timeout 20000 for client /10.10.34.11:49346,1
+fe3ddfab,Established session 0x14ed93111f20079 with negotiated timeout 20000 for client /10.10.34.11:49800,1
+9f09e8ea,Established session 0x14ed93111f2007a with negotiated timeout 20000 for client /10.10.34.11:49801,1
+8abf0e6e,Established session 0x14ed93111f20080 with negotiated timeout 20000 for client /10.10.34.11:50286,1
+6bde8302,Established session 0x14ed93111f20081 with negotiated timeout 20000 for client /10.10.34.11:50299,1
+cbd09898,Established session 0x14ed93111f20086 with negotiated timeout 20000 for client /10.10.34.11:50396,1
+259b3828,Established session 0x14ed93111f20099 with negotiated timeout 20000 for client /10.10.34.11:50940,1
+285dfc36,Established session 0x14ed93111f2009b with negotiated timeout 20000 for client /10.10.34.11:52893,1
+4d9bdfb0,Established session 0x14ed93111f2009c with negotiated timeout 20000 for client /10.10.34.11:52894,1
+97bd0635,Established session 0x14ed93111f200ac with negotiated timeout 20000 for client /10.10.34.11:53167,1
+e61b1082,Established session 0x14ed93111f200ad with negotiated timeout 20000 for client /10.10.34.11:53168,1
+d3914ee7,Established session 0x14ed93111f200ae with negotiated timeout 20000 for client /10.10.34.11:53629,1
+3f50050a,Established session 0x14ed93111f200c0 with negotiated timeout 20000 for client /10.10.34.11:54015,1
+9a2d676d,Established session 0x14ed93111f200ce with negotiated timeout 20000 for client /10.10.34.11:54411,1
+e0621b43,Established session 0x14ed93111f200d4 with negotiated timeout 20000 for client /10.10.34.11:54497,1
+700b5c7b,Established session 0x14ed93111f200e5 with negotiated timeout 20000 for client /10.10.34.11:54724,1
+8ffdbe47,Established session 0x14ed93111f200e6 with negotiated timeout 20000 for client /10.10.34.11:54738,1
+f5fff331,Established session 0x14ed93111f200ed with negotiated timeout 20000 for client /10.10.34.11:54922,1
+585ea506,Established session 0x14ed93111f200ee with negotiated timeout 20000 for client /10.10.34.11:54962,1
+1f0a015e,Established session 0x14ed93111f200ef with negotiated timeout 20000 for client /10.10.34.11:54963,1
+2dd8aab2,Established session 0x14ed93111f200f0 with negotiated timeout 20000 for client /10.10.34.11:54983,1
+8a320a93,Established session 0x14ed93111f200f1 with negotiated timeout 20000 for client /10.10.34.11:54984,1
+47ad118a,Reading snapshot /var/lib/zookeeper/version-2/snapshot.0,2
+7a8bab6b,"New election. My id =  1, proposed zxid=0x100001546",1
+0763b130,"Notification: 1 (n.leader), 0x100001546 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x1 (n.peerEPoch), LOOKING (my state)",1
+ed297523,"Have smaller server identifier, so dropping the connection: (2, 1)",9
+87640558,"Have smaller server identifier, so dropping the connection: (3, 1)",7
+ffa5af0a,"Notification: 2 (n.leader), 0x0 (n.zxid), 0x1 (n.round), LEADING (n.state), 2 (n.sid), 0x0 (n.peerEPoch), LOOKING (my state)",4
+d34f7782,"Notification: 3 (n.leader), 0x10000006b (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0x1 (n.peerEPoch), LOOKING (my state)",13
+6bc62eba,"Notification: 2 (n.leader), 0x0 (n.zxid), 0x1 (n.round), FOLLOWING (n.state), 3 (n.sid), 0x0 (n.peerEPoch), LOOKING (my state)",1
+26c526ba,"Notification: 1 (n.leader), 0x100001546 (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0x1 (n.peerEPoch), LOOKING (my state)",1
+6341afd7,"Notification: 1 (n.leader), 0x100001546 (n.zxid), 0x1 (n.round), FOLLOWING (n.state), 1 (n.sid), 0x1 (n.peerEPoch), FOLLOWING (my state)",1
+25a5f9f8,"Notification: 2 (n.leader), 0x0 (n.zxid), 0x1 (n.round), LEADING (n.state), 2 (n.sid), 0x0 (n.peerEPoch), FOLLOWING (my state)",3
+c6eb7bcb,"Notification: 2 (n.leader), 0x0 (n.zxid), 0x1 (n.round), FOLLOWING (n.state), 3 (n.sid), 0x0 (n.peerEPoch), FOLLOWING (my state)",2
+7ed12498,FOLLOWING - LEADER ELECTION TOOK - 51,1
+6aff79a5,Getting a diff from the leader 0x100001546,1
+8baf584a,Snapshotting: 0x100001546 to /var/lib/zookeeper/version-2/snapshot.100001546,1
+59a2a9af,Got zxid 0x100001547 expected 0x1,1
+b64e5c06,Creating new log file: log.100001547,1
+1b298505,Exception when following the leader,11
+a8175c06,"Connection broken for id 2, my id = 1, error =",6
+feceb4c6,shutdown called,11
+6a7eb108,Shutting down,58
+68a7558d,shutting down,13
+874472f8,FollowerRequestProcessor exited loop!,11
+c7ef5ae9,shutdown of request processor complete,13
+9891c99c,CommitProcessor exited loop!,13
+7f667bb2,SyncRequestProcessor exited!,13
+7ccaeb96,Reading snapshot /var/lib/zookeeper/version-2/snapshot.100001546,1
+3f0c9bd1,"New election. My id =  1, proposed zxid=0x100001564",2
+14b490df,"Notification: 1 (n.leader), 0x100001564 (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0x1 (n.peerEPoch), LOOKING (my state)",2
+27f6defb,"Notification: 3 (n.leader), 0x100001564 (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0x1 (n.peerEPoch), LOOKING (my state)",2
+6123f409,"Notification: 3 (n.leader), 0x100001564 (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0x1 (n.peerEPoch), LOOKING (my state)",2
+4cb839e0,FOLLOWING - LEADER ELECTION TOOK - 518,1
+a9b82c28,"Unexpected exception, tries=0, connecting to /10.10.34.13:2888",5
+4e4f4eab,Getting a diff from the leader 0x100001564,2
+c7667044,Snapshotting: 0x100001564 to /var/lib/zookeeper/version-2/snapshot.100001564,6
+fe9d4fe8,Reading snapshot /var/lib/zookeeper/version-2/snapshot.100001564,5
+cbde4559,"Notification: 1 (n.leader), 0x100001564 (n.zxid), 0x3 (n.round), LOOKING (n.state), 1 (n.sid), 0x2 (n.peerEPoch), LOOKING (my state)",8
+88349c46,"Notification: 2 (n.leader), 0x100001564 (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x1 (n.peerEPoch), LOOKING (my state)",2
+5518aaba,"Notification: 1 (n.leader), 0x100001564 (n.zxid), 0x3 (n.round), LOOKING (n.state), 2 (n.sid), 0x2 (n.peerEPoch), LOOKING (my state)",3
+23719262,LEADING,15
+023ecf18,LEADING - LEADER ELECTION TOOK - 67069,1
+1fd29582,Follower sid: 2 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@9317ccb,1
+60d9a63d,Synchronizing with Follower sid: 2 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0x100001564,1
+9d86801d,Sending DIFF,28
+349f6628,Commiting zxid 0x300000000 from /10.10.34.11:2888 not first!,1
+9cb3def4,First is 0x0,15
+87e49b49,Have quorum of supporters; starting up and setting last processed zxid: 0x300000000,1
+64ae83eb,"Notification: 1 (n.leader), 0x100001564 (n.zxid), 0x3 (n.round), LOOKING (n.state), 2 (n.sid), 0x2 (n.peerEPoch), LEADING (my state)",3
+c6af37b6,"Notification: 3 (n.leader), 0x100001564 (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x2 (n.peerEPoch), LEADING (my state)",1
+8afb78be,"Notification: 3 (n.leader), 0x100001564 (n.zxid), 0x3 (n.round), LOOKING (n.state), 3 (n.sid), 0x2 (n.peerEPoch), LEADING (my state)",1
+a3afb7a6,Follower sid: 3 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@3b27402d,1
+05067030,Synchronizing with Follower sid: 3 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0x100001564,1
+0eb178bd,Sending SNAP,6
+8f8e2699,Sending snapshot last zxid of peer is 0x100001564  zxid of leader is 0x300000000sent zxid of db as 0x300000000,1
+37caad95,Established session 0x14ede63a5a70006 with negotiated timeout 20000 for client /10.10.34.11:37769,1
+7add7caf,"Expiring session *{1,1} timeout of 10000ms exceeded",1602
+d60531a5,"Processed session termination for sessionid: *{1,1}",1790
+9249b099,"Expiring session 0x14ede63a5a70006, timeout of 20000ms exceeded",1
+523de192,"Expiring session 0x24ede63a01b0004, timeout of 20000ms exceeded",1
+cd5d0f4c,Established session 0x14ede63a5a70007 with negotiated timeout 20000 for client /10.10.34.11:38018,1
+6fa3cb76,"Expiring session 0x14ede63a5a70007, timeout of 20000ms exceeded",1
+2f1ea2c6,"Expiring session 0x34ede65503f0004, timeout of 20000ms exceeded",1
+b6e70e6f,Established session 0x14ede63a5a70008 with negotiated timeout 20000 for client /10.10.34.11:38032,1
+fe2a0226,"Expiring session 0x34ede65503f0005, timeout of 20000ms exceeded",1
+b116b0c5,"Expiring session 0x14ede63a5a70008, timeout of 20000ms exceeded",1
+f0a0c832,"Expiring session 0x24ede63a01b0021, timeout of 20000ms exceeded",1
+c77748c6,"Expiring session 0x34ede65503f0015, timeout of 20000ms exceeded",1
+25931bd0,Established session 0x14ede63a5a70018 with negotiated timeout 20000 for client /10.10.34.11:38327,1
+39500e14,"Expiring session 0x14ede63a5a70018, timeout of 20000ms exceeded",1
+27eefb01,"Expiring session 0x34ede65503f0016, timeout of 20000ms exceeded",1
+1c09fb4d,"Expiring session 0x24ede63a01b002a, timeout of 20000ms exceeded",1
+9aaec94c,"Expiring session 0x24ede63a01b0029, timeout of 20000ms exceeded",1
+f6192deb,"Expiring session 0x34ede65503f0024, timeout of 20000ms exceeded",1
+3c36d954,"Expiring session 0x24ede63a01b002f, timeout of 20000ms exceeded",1
+4f0b1164,Established session 0x14ede63a5a70025 with negotiated timeout 20000 for client /10.10.34.11:39438,1
+5394deae,Established session 0x14ede63a5a70026 with negotiated timeout 20000 for client /10.10.34.11:39439,1
+633c108d,"Expiring session 0x14ede63a5a70025, timeout of 20000ms exceeded",1
+58b4d54e,"Expiring session 0x14ede63a5a70026, timeout of 20000ms exceeded",1
+04c0e362,"Expiring session 0x34ede65503f002d, timeout of 20000ms exceeded",1
+5db69f65,"Expiring session 0x24ede63a01b003a, timeout of 20000ms exceeded",1
+4bdd36fe,Established session 0x14ede63a5a7002f with negotiated timeout 20000 for client /10.10.34.11:39578,1
+b69dc7d6,"Expiring session 0x34ede65503f0034, timeout of 20000ms exceeded",1
+b08153b4,"Expiring session 0x14ede63a5a7002f, timeout of 20000ms exceeded",1
+61344645,"Expiring session 0x34ede65503f003c, timeout of 20000ms exceeded",1
+17a553c5,"Expiring session 0x24ede63a01b0044, timeout of 20000ms exceeded",1
+fc058408,Established session 0x14ede63a5a70032 with negotiated timeout 20000 for client /10.10.34.11:39791,1
+113490fb,"Expiring session 0x24ede63a01b0046, timeout of 20000ms exceeded",1
+691b3320,"Expiring session 0x14ede63a5a70032, timeout of 20000ms exceeded",1
+1ef0fcc6,Established session 0x14ede63a5a70037 with negotiated timeout 20000 for client /10.10.34.11:39868,1
+f40cd904,"Expiring session 0x34ede65503f0042, timeout of 20000ms exceeded",1
+3507b9a1,"Expiring session 0x14ede63a5a70037, timeout of 20000ms exceeded",1
+237f6178,Established session 0x14ede63a5a70044 with negotiated timeout 20000 for client /10.10.34.11:40075,1
+e1a46f1d,"Expiring session 0x14ede63a5a70044, timeout of 20000ms exceeded",1
+f883397c,"Expiring session 0x24ede63a01b0059, timeout of 20000ms exceeded",1
+333630ba,"Expiring session 0x34ede65503f0058, timeout of 20000ms exceeded",1
+5817d036,"Expiring session 0x24ede63a01b005f, timeout of 20000ms exceeded",1
+857fd498,"Expiring session 0x34ede65503f0066, timeout of 20000ms exceeded",1
+e43de0bc,"Expiring session 0x24ede63a01b006e, timeout of 20000ms exceeded",1
+0cf47064,Unexpected exception causing shutdown while sock still open,590
+e9225b3a,******* GOODBYE ********,590
+4e66438e,Shutdown called,2
+46a7d957,exception while shutting down acceptor: java.net.SocketException: Socket closed,2
+85d5564e,PrepRequestProcessor exited loop!,2
+d834140e,"New election. My id =  1, proposed zxid=0x300000dcd",2
+e912bb5e,"Notification: 1 (n.leader), 0x300000dcd (n.zxid), 0x4 (n.round), LOOKING (n.state), 1 (n.sid), 0x3 (n.peerEPoch), LOOKING (my state)",7
+5b6c983c,SessionTrackerImpl exited loop!,2
+06e735c5,Notification time out: 51200,10
+f3baff5c,Notification time out: 60000,1198
+5cc5cd94,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x3 (n.peerEPoch), LOOKING (my state)",3
+d471266c,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x4 (n.round), LOOKING (n.state), 3 (n.sid), 0x3 (n.peerEPoch), LOOKING (my state)",12
+e88c4cd8,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x4 (n.round), LOOKING (n.state), 1 (n.sid), 0x3 (n.peerEPoch), LOOKING (my state)",5
+cf9ec633,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x3 (n.peerEPoch), LOOKING (my state)",4
+a95bb5ae,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x3 (n.peerEPoch), LOOKING (my state)",3
+0ef9c923,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x4 (n.round), LOOKING (n.state), 2 (n.sid), 0x3 (n.peerEPoch), LOOKING (my state)",4
+492fc3a4,FOLLOWING - LEADER ELECTION TOOK - 186782,1
+d1eaffcc,Getting a diff from the leader 0x300000dcd,3
+390a1b37,Snapshotting: 0x300000dcd to /var/lib/zookeeper/version-2/snapshot.300000dcd,7
+9aa25577,Reading snapshot /var/lib/zookeeper/version-2/snapshot.300000dcd,7
+b3055d52,"Notification: 1 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), LOOKING (n.state), 1 (n.sid), 0x4 (n.peerEPoch), LOOKING (my state)",3
+644f3be1,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x4 (n.peerEPoch), LOOKING (my state)",2
+fbc45ed5,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), LOOKING (n.state), 2 (n.sid), 0x4 (n.peerEPoch), LOOKING (my state)",3
+a44ad0f8,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), LOOKING (n.state), 1 (n.sid), 0x4 (n.peerEPoch), LOOKING (my state)",3
+2d86e971,FOLLOWING - LEADER ELECTION TOOK - 190671,1
+a037411c,"Unexpected exception, tries=0, connecting to /10.10.34.12:2888",3
+e73b18da,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), LOOKING (n.state), 2 (n.sid), 0x4 (n.peerEPoch), FOLLOWING (my state)",3
+6318695f,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x4 (n.peerEPoch), FOLLOWING (my state)",1
+abc6c7af,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), LOOKING (n.state), 3 (n.sid), 0x4 (n.peerEPoch), FOLLOWING (my state)",2
+b21b28c2,Got zxid 0x500000001 expected 0x1,2
+ce1d1cdf,Established session 0x14edfaa86f60030 with negotiated timeout 20000 for client /10.10.34.11:44350,1
+81a6f709,Established session 0x14edfaa86f6003d with negotiated timeout 20000 for client /10.10.34.11:50320,1
+f562bc9e,Established session 0x14edfaa86f6004c with negotiated timeout 20000 for client /10.10.34.11:50925,1
+b1039138,"New election. My id =  1, proposed zxid=0x50000062e",4
+8fa871f9,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x5 (n.peerEPoch), LOOKING (my state)",3
+10408d17,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), LOOKING (n.state), 3 (n.sid), 0x4 (n.peerEPoch), LOOKING (my state)",1
+6cfcc8bf,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x5 (n.round), LOOKING (n.state), 1 (n.sid), 0x5 (n.peerEPoch), LOOKING (my state)",1
+7df10526,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), LEADING (n.state), 2 (n.sid), 0x4 (n.peerEPoch), LOOKING (my state)",3
+b852dda2,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), FOLLOWING (n.state), 3 (n.sid), 0x4 (n.peerEPoch), LOOKING (my state)",2
+6ae76fe3,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), LEADING (n.state), 2 (n.sid), 0x4 (n.peerEPoch), FOLLOWING (my state)",2
+641d1fc1,FOLLOWING - LEADER ELECTION TOOK - 53,1
+063b147b,Getting a diff from the leader 0x50000062e,4
+6a9a6831,Snapshotting: 0x50000062e to /var/lib/zookeeper/version-2/snapshot.50000062e,8
+34c90edd,Reading snapshot /var/lib/zookeeper/version-2/snapshot.50000062e,7
+dc8077e5,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x5 (n.peerEPoch), LOOKING (my state)",3
+5b412e5e,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x5 (n.peerEPoch), LOOKING (my state)",7
+799c8f82,FOLLOWING - LEADER ELECTION TOOK - 1252,1
+0844b67a,"Notification: 3 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x5 (n.peerEPoch), FOLLOWING (my state)",1
+c0d83e8e,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0x6 (n.peerEPoch), LOOKING (my state)",3
+7bb492e6,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x6 (n.peerEPoch), LOOKING (my state)",2
+79f5b59c,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), LOOKING (n.state), 2 (n.sid), 0x6 (n.peerEPoch), LOOKING (my state)",4
+0716f816,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0x6 (n.peerEPoch), LOOKING (my state)",3
+7c22478c,FOLLOWING - LEADER ELECTION TOOK - 189045,1
+e97856ee,"Notification: 3 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x6 (n.peerEPoch), FOLLOWING (my state)",1
+1a69940f,"Notification: 3 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0x6 (n.peerEPoch), FOLLOWING (my state)",1
+b1bc9406,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), LOOKING (my state)",1
+2de84c71,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), LOOKING (my state)",1
+bc71c064,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), LEADING (n.state), 2 (n.sid), 0x6 (n.peerEPoch), LOOKING (my state)",7
+96294699,"Notification: 3 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0x6 (n.peerEPoch), LOOKING (my state)",2
+24e1214f,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), FOLLOWING (n.state), 3 (n.sid), 0x6 (n.peerEPoch), LOOKING (my state)",4
+db4d6ab0,FOLLOWING - LEADER ELECTION TOOK - 39,2
+4c5926a1,Getting a snapshot from leader,6
+8f703f1f,Snapshotting: 0x700000000 to /var/lib/zookeeper/version-2/snapshot.700000000,4
+fed0d902,Reading snapshot /var/lib/zookeeper/version-2/snapshot.700000000,5
+a7b1386b,"New election. My id =  1, proposed zxid=0x700000000",2
+4b470a40,"Notification: 1 (n.leader), 0x700000000 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), LOOKING (my state)",2
+d3b29fbb,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), FOLLOWING (n.state), 3 (n.sid), 0x6 (n.peerEPoch), FOLLOWING (my state)",1
+b3ab57a6,FOLLOWING - LEADER ELECTION TOOK - 41,1
+903e4402,Getting a diff from the leader 0x700000000,2
+0b9b358a,FOLLOWING - LEADER ELECTION TOOK - 49,1
+ebd7736f,Got zxid 0x700000001 expected 0x1,2
+0b63b587,Creating new log file: log.700000001,3
+fa27d30a,Established session 0x14ee3e057ed0025 with negotiated timeout 20000 for client /10.10.34.11:40274,1
+cdef8e4d,Established session 0x14ee3e057ed0031 with negotiated timeout 20000 for client /10.10.34.11:40467,1
+918614f2,"New election. My id =  1, proposed zxid=0x700000197",1
+8f7190ae,"Notification: 1 (n.leader), 0x700000197 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), LOOKING (my state)",1
+ad2cd9f8,"Notification: 3 (n.leader), 0x700000197 (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x7 (n.peerEPoch), LOOKING (my state)",3
+a3dab7ab,"Notification: 3 (n.leader), 0x700000197 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), LOOKING (my state)",1
+b7fe2613,"Notification: 3 (n.leader), 0x700000197 (n.zxid), 0x1 (n.round), FOLLOWING (n.state), 2 (n.sid), 0x7 (n.peerEPoch), LOOKING (my state)",2
+433ca4da,"Notification: 3 (n.leader), 0x700000197 (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x7 (n.peerEPoch), LOOKING (my state)",3
+59ab32a6,"Notification: 3 (n.leader), 0x700000197 (n.zxid), 0x1 (n.round), LEADING (n.state), 3 (n.sid), 0x7 (n.peerEPoch), LOOKING (my state)",2
+00045122,FOLLOWING - LEADER ELECTION TOOK - 238,1
+2f31cdf0,Getting a diff from the leader 0x700000197,2
+f1edf5da,Snapshotting: 0x700000197 to /var/lib/zookeeper/version-2/snapshot.700000197,4
+2d0ce3a4,Got zxid 0x800000001 expected 0x1,2
+7b9982ea,Creating new log file: log.800000001,3
+d694d1e6,Established session 0x14f05578bd80012 with negotiated timeout 20000 for client /10.10.34.11:38238,1
+77d1ca0d,Established session 0x14f05578bd8001f with negotiated timeout 20000 for client /10.10.34.11:38388,1
+7833c985,Reading snapshot /var/lib/zookeeper/version-2/snapshot.700000197,4
+d78d30fa,"New election. My id =  1, proposed zxid=0x8000000bc",1
+77375e75,"Notification: 1 (n.leader), 0x8000000bc (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x8 (n.peerEPoch), LOOKING (my state)",2
+1f92aa86,"Notification: 3 (n.leader), 0x8000000bc (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x8 (n.peerEPoch), LOOKING (my state)",3
+fbbd826c,"Notification: 3 (n.leader), 0x8000000bc (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x8 (n.peerEPoch), LOOKING (my state)",3
+4804b037,"Notification: 2 (n.leader), 0x8000000bc (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x8 (n.peerEPoch), LOOKING (my state)",3
+10a5c31a,"Notification: 3 (n.leader), 0x8000000bc (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x8 (n.peerEPoch), LOOKING (my state)",3
+a04b1351,FOLLOWING - LEADER ELECTION TOOK - 345,1
+ba7115c8,Getting a diff from the leader 0x8000000bc,2
+d3178185,Snapshotting: 0x8000000bc to /var/lib/zookeeper/version-2/snapshot.8000000bc,5
+35b0f8b7,Revalidating client: 0x14f05578bd80014,2
+67643f46,Revalidating client: 0x14f05578bd80016,2
+6d9106dc,Revalidating client: 0x14f05578bd80013,2
+8ba9aa31,Revalidating client: 0x14f05578bd80017,2
+bee84f84,Revalidating client: 0x14f05578bd80018,2
+3b5c22dc,Revalidating client: 0x14f05578bd80015,2
+10e7cd94,Revalidating client: 0x14f05578bd8001c,2
+2d6ce489,Revalidating client: 0x14f05578bd8001b,2
+44035146,Revalidating client: 0x14f05578bd8001a,2
+79996086,Revalidating client: 0x14f05578bd80019,2
+4ed269d2,Revalidating client: 0x14f05578bd8001d,2
+bb358a13,Revalidating client: 0x14f05578bd8001e,2
+a5237bae,Got zxid 0x900000001 expected 0x1,2
+6a8c4684,Creating new log file: log.900000001,3
+6a93299e,Established session 0x14f172340630000 with negotiated timeout 20000 for client /10.10.34.11:38535,1
+9fd6c97c,Established session 0x14f172340630001 with negotiated timeout 20000 for client /10.10.34.11:38536,1
+ddb6d626,Reading snapshot /var/lib/zookeeper/version-2/snapshot.8000000bc,4
+690018f0,"New election. My id =  1, proposed zxid=0x900000007",1
+a34f4477,"Notification: 1 (n.leader), 0x900000007 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x9 (n.peerEPoch), LOOKING (my state)",3
+c1a74352,"Notification: 3 (n.leader), 0x900000007 (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x9 (n.peerEPoch), LOOKING (my state)",3
+599f2bd7,"Notification: 3 (n.leader), 0x900000007 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x9 (n.peerEPoch), LOOKING (my state)",3
+eba03373,"Notification: 3 (n.leader), 0x900000007 (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x9 (n.peerEPoch), LOOKING (my state)",3
+bbc1f8f0,FOLLOWING - LEADER ELECTION TOOK - 243,1
+8bb86d9d,Getting a diff from the leader 0x900000007,2
+550175d0,Snapshotting: 0x900000007 to /var/lib/zookeeper/version-2/snapshot.900000007,4
+14bff097,Got zxid 0xa00000001 expected 0x1,2
+93422266,Creating new log file: log.a00000001,3
+4eb0e160,Established session 0x14f1724a6e80008 with negotiated timeout 20000 for client /10.10.34.11:38720,1
+c822c379,Established session 0x14f1724a6e80014 with negotiated timeout 20000 for client /10.10.34.11:38888,1
+9fb25d49,Established session 0x14f1724a6e80015 with negotiated timeout 20000 for client /10.10.34.11:38889,1
+779d8220,Reading snapshot /var/lib/zookeeper/version-2/snapshot.900000007,4
+9a680f96,"New election. My id =  1, proposed zxid=0xa0000009a",1
+a4cd0627,"Notification: 1 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0xa (n.peerEPoch), LOOKING (my state)",2
+f4748d38,"Notification: 2 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0xa (n.peerEPoch), LOOKING (my state)",3
+bd862230,"Notification: 2 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0xa (n.peerEPoch), LOOKING (my state)",3
+60e9317b,FOLLOWING - LEADER ELECTION TOOK - 2474,1
+b4548dcd,Getting a diff from the leader 0xa0000009a,2
+d298defa,Snapshotting: 0xa0000009a to /var/lib/zookeeper/version-2/snapshot.a0000009a,4
+9f097ca2,"Notification: 2 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0xa (n.peerEPoch), FOLLOWING (my state)",3
+50593ddc,"Notification: 3 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0xa (n.peerEPoch), FOLLOWING (my state)",1
+6ed0a0af,Got zxid 0xb00000001 expected 0x1,2
+d3e7e849,Creating new log file: log.b00000001,3
+2dee0fb1,Revalidating client: 0x34f3fdb1f230008,1
+ab34f234,Reading snapshot /var/lib/zookeeper/version-2/snapshot.a0000009a,4
+bbf700ad,"New election. My id =  1, proposed zxid=0xb0000007b",1
+dc8bc31f,"Notification: 1 (n.leader), 0xb0000007b (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0xb (n.peerEPoch), LOOKING (my state)",21
+ecf6827a,Exception causing close of session 0x0 due to java.io.IOException: ZooKeeperServer not running,159
+f918b62b,Closed socket connection for client /10.10.34.11:56471 (no session established for client),1
+ed019a9f,Closed socket connection for client /10.10.34.16:33000 (no session established for client),1
+1efeb269,Closed socket connection for client /10.10.34.18:36927 (no session established for client),1
+1451b37f,Closed socket connection for client /10.10.34.14:46119 (no session established for client),1
+f70b6ee7,Closed socket connection for client /10.10.34.26:49508 (no session established for client),1
+07d2fe59,Closed socket connection for client /10.10.34.13:49803 (no session established for client),1
+3d37ba6a,Closed socket connection for client /10.10.34.13:49804 (no session established for client),1
+5ffd3818,"Notification: 2 (n.leader), 0xb00000084 (n.zxid), 0x2 (n.round), LOOKING (n.state), 2 (n.sid), 0xb (n.peerEPoch), LOOKING (my state)",30
+1effd706,"Notification: 2 (n.leader), 0xb00000084 (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0xb (n.peerEPoch), LOOKING (my state)",1
+aa821b5b,"Notification: 2 (n.leader), 0xb00000084 (n.zxid), 0x2 (n.round), LEADING (n.state), 2 (n.sid), 0xb (n.peerEPoch), LOOKING (my state)",10
+82412784,FOLLOWING - LEADER ELECTION TOOK - 106301,1
+a8833480,Getting a diff from the leader 0xc00000001,1
+032624b8,Got zxid 0xb0000007c expected 0x1,2
+1e74d82f,Got zxid 0xb0000007c expected 0xb00000085,2
+fb86e5b0,Got zxid 0xc00000001 expected 0xb00000085,1
+8a502d39,Snapshotting: 0xc00000001 to /var/lib/zookeeper/version-2/snapshot.c00000001,1
+7a875294,Got zxid 0xc00000002 expected 0x1,1
+61e692b9,"Notification: 3 (n.leader), 0xb0000007b (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0xb (n.peerEPoch), FOLLOWING (my state)",10
+6d823971,"Notification: 2 (n.leader), 0xb00000084 (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0xb (n.peerEPoch), FOLLOWING (my state)",1
+7c34331b,"Notification: 2 (n.leader), 0xb00000084 (n.zxid), 0x2 (n.round), FOLLOWING (n.state), 3 (n.sid), 0xb (n.peerEPoch), FOLLOWING (my state)",1
+df657eb9,Established session 0x14f4a6318b80027 with negotiated timeout 20000 for client /10.10.34.11:57984,1
+ea23f5ee,Established session 0x14f4a6318b80029 with negotiated timeout 20000 for client /10.10.34.11:58053,1
+29a7291a,Established session 0x14f4a6318b8002a with negotiated timeout 20000 for client /10.10.34.11:58054,1
+63745ffb,Established session 0x14f4a6318b8002c with negotiated timeout 20000 for client /10.10.34.11:58168,1
+c85ae676,Reading snapshot /var/lib/zookeeper/version-2/snapshot.c00000001,1
+10f628c2,"New election. My id =  1, proposed zxid=0xc0000018f",1
+e1e25232,"Notification: 1 (n.leader), 0xc0000018f (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0xc (n.peerEPoch), LOOKING (my state)",2
+4cf9b428,"Notification: 2 (n.leader), 0xc0000018f (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0xc (n.peerEPoch), LOOKING (my state)",3
+ee0ceac0,"Notification: 2 (n.leader), 0xc0000018f (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0xc (n.peerEPoch), LOOKING (my state)",3
+a32ece6a,FOLLOWING - LEADER ELECTION TOOK - 71276526,1
+647cd3cb,Getting a diff from the leader 0xc0000018f,1
+947d5b87,Snapshotting: 0xc0000018f to /var/lib/zookeeper/version-2/snapshot.c0000018f,3
+464c0192,Got zxid 0xd00000001 expected 0x1,2
+561aa83c,Creating new log file: log.d00000001,2
+385cd1d5,"Notification: 3 (n.leader), 0xc0000018f (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0xc (n.peerEPoch), FOLLOWING (my state)",1
+97c3fc39,Reading snapshot /var/lib/zookeeper/version-2/snapshot.c0000018f,2
+4ca503e9,"New election. My id =  1, proposed zxid=0xd0000001b",2
+f8f54131,"Notification: 1 (n.leader), 0xd0000001b (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0xd (n.peerEPoch), LOOKING (my state)",2
+031ba62f,"Notification: 3 (n.leader), 0xd0000001b (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0xd (n.peerEPoch), LOOKING (my state)",2
+d1ea8457,"Notification: 3 (n.leader), 0xd0000001b (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0xd (n.peerEPoch), LOOKING (my state)",2
+66c143f9,FOLLOWING - LEADER ELECTION TOOK - 253,2
+97ff929a,Getting a diff from the leader 0xd0000001b,3
+5375ff26,Snapshotting: 0xd0000001b to /var/lib/zookeeper/version-2/snapshot.d0000001b,7
+95ea5b17,Reading snapshot /var/lib/zookeeper/version-2/snapshot.d0000001b,5
+1b39f4f2,"Notification: 1 (n.leader), 0xd0000001b (n.zxid), 0x3 (n.round), LOOKING (n.state), 1 (n.sid), 0xe (n.peerEPoch), LOOKING (my state)",7
+72e581b1,"Notification: 3 (n.leader), 0xd0000001b (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0xe (n.peerEPoch), LOOKING (my state)",2
+5fe22b1f,"Notification: 3 (n.leader), 0xd0000001b (n.zxid), 0x3 (n.round), LOOKING (n.state), 3 (n.sid), 0xe (n.peerEPoch), LOOKING (my state)",3
+b6b1b888,"Notification: 3 (n.leader), 0xd0000001b (n.zxid), 0x3 (n.round), LOOKING (n.state), 1 (n.sid), 0xe (n.peerEPoch), LOOKING (my state)",3
+91d9a095,FOLLOWING - LEADER ELECTION TOOK - 223897,1
+5c65517b,"Notification: 2 (n.leader), 0xd0000001b (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0xd (n.peerEPoch), FOLLOWING (my state)",1
+e406b995,"Notification: 3 (n.leader), 0xd0000001b (n.zxid), 0x3 (n.round), LOOKING (n.state), 2 (n.sid), 0xe (n.peerEPoch), FOLLOWING (my state)",1
+d12048cd,"New election. My id =  2, proposed zxid=0x0",1
+18e9503e,LEADING - LEADER ELECTION TOOK - 253,2
+6dec7ea2,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@19b4ac28,2
+e1891a57,Synchronizing with Follower sid: 1 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0x0,1
+22dbba53,Commiting zxid 0x100000000 from /10.10.34.12:2888 not first!,1
+c3cdd568,Have quorum of supporters; starting up and setting last processed zxid: 0x100000000,1
+a3c4020c,"Notification: 3 (n.leader), 0x0 (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x0 (n.peerEPoch), LEADING (my state)",1
+73ac16e1,Follower sid: 3 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@4916f944,2
+8f0268ae,Synchronizing with Follower sid: 3 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0x0,1
+9fba009b,Sending snapshot last zxid of peer is 0x0  zxid of leader is 0x100000000sent zxid of db as 0x100000000,1
+23c131b7,"Connection broken for id 188978561024, my id = 2, error =",3432
+7a5b7ecc,Got user-level KeeperException when processing sessionid:0x24ed93119420001 type:create cxid:0x55b8baff zxid:0x100000006 txntype:-1 reqpath:n/a Error Path:/home Error:KeeperErrorCode = NodeExists for /home,1
+91d5253e,Got user-level KeeperException when processing sessionid:0x34ed93485090000 type:create cxid:0x55b8bb06 zxid:0x100000007 txntype:-1 reqpath:n/a Error Path:/home Error:KeeperErrorCode = NodeExists for /home,1
+3888c108,Got user-level KeeperException when processing sessionid:0x34ed93485090001 type:create cxid:0x55b8bb07 zxid:0x100000008 txntype:-1 reqpath:n/a Error Path:/home Error:KeeperErrorCode = NodeExists for /home,1
+a9c16b48,Got user-level KeeperException when processing sessionid:0x24ed93119420001 type:create cxid:0x55b8bb09 zxid:0x10000000a txntype:-1 reqpath:n/a Error Path:/home/curi Error:KeeperErrorCode = NodeExists for /home/curi,1
+c867c269,Got user-level KeeperException when processing sessionid:0x34ed93485090000 type:create cxid:0x55b8bb0a zxid:0x10000000b txntype:-1 reqpath:n/a Error Path:/home/curi Error:KeeperErrorCode = NodeExists for /home/curi,1
+f2300c24,Got user-level KeeperException when processing sessionid:0x34ed93485090001 type:create cxid:0x55b8bb0b zxid:0x10000000c txntype:-1 reqpath:n/a Error Path:/home/curi Error:KeeperErrorCode = NodeExists for /home/curi,1
+dcb0fcb2,Got user-level KeeperException when processing sessionid:0x24ed93119420001 type:create cxid:0x55b8bb0d zxid:0x10000000e txntype:-1 reqpath:n/a Error Path:/home/curi/.zookeeper Error:KeeperErrorCode = NodeExists for /home/curi/.zookeeper,1
+557845df,Got user-level KeeperException when processing sessionid:0x34ed93485090000 type:create cxid:0x55b8bb0e zxid:0x10000000f txntype:-1 reqpath:n/a Error Path:/home/curi/.zookeeper Error:KeeperErrorCode = NodeExists for /home/curi/.zookeeper,1
+2a7add7e,Got user-level KeeperException when processing sessionid:0x34ed93485090001 type:create cxid:0x55b8bb0f zxid:0x100000010 txntype:-1 reqpath:n/a Error Path:/home/curi/.zookeeper Error:KeeperErrorCode = NodeExists for /home/curi/.zookeeper,1
+14304fe3,Got user-level KeeperException when processing sessionid:0x34ed93485090001 type:create cxid:0x55b8bb13 zxid:0x100000013 txntype:-1 reqpath:n/a Error Path:/home/curi/.zookeeper/log_replicas Error:KeeperErrorCode = NodeExists for /home/curi/.zookeeper/log_replicas,1
+f55a4b57,Exception causing close of session 0x24ed9311942000e due to java.io.IOException: Connection reset by peer,1
+b3e581e0,Exception causing close of session 0x24ed93119420010 due to java.io.IOException: Connection reset by peer,1
+c5f7f4b1,"Notification: 3 (n.leader), 0x10000006b (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0x1 (n.peerEPoch), LEADING (my state)",4
+bf584791,"Connection broken for id 3, my id = 2, error =",3
+347f11d7,Exception when using channel: for id 3 my id = 2 error = java.net.SocketException: Broken pipe,3
+5f78f816,Exception causing close of session 0x14ed93111f20011 due to java.io.IOException: Connection reset by peer,1
+78e6de8e,Synchronizing with Follower sid: 3 maxCommittedLog=0x100000082 minCommittedLog=0x100000001 peerLastZxid=0x10000006b,1
+739ff0c3,Established session 0x24ed93119420017 with negotiated timeout 20000 for client /10.10.34.11:50926,1
+329832f9,"Expiring session 0x24ed93119420017, timeout of 20000ms exceeded",1
+818d23bc,"Expiring session 0x34ed9ac1c1e0000, timeout of 20000ms exceeded",1
+77920bd7,Established session 0x24ed93119420018 with negotiated timeout 20000 for client /10.10.34.11:51140,1
+12971d41,Established session 0x24ed93119420019 with negotiated timeout 20000 for client /10.10.34.11:51167,1
+6858ba44,Established session 0x24ed9311942001a with negotiated timeout 20000 for client /10.10.34.11:51168,1
+fd5bd444,"Expiring session 0x24ed93119420018, timeout of 20000ms exceeded",1
+79a40b9f,"Expiring session 0x34ed9ac1c1e0001, timeout of 20000ms exceeded",1
+99dde19e,"Expiring session 0x24ed93119420019, timeout of 20000ms exceeded",1
+4ff42ba1,"Expiring session 0x24ed9311942001a, timeout of 20000ms exceeded",1
+567cd0c8,"Expiring session 0x34ed9ac1c1e0003, timeout of 20000ms exceeded",1
+195c81f7,"Expiring session 0x14ed93111f20019, timeout of 20000ms exceeded",1
+ffedce00,Got user-level KeeperException when processing sessionid:0x24ed9311942005f type:create cxid:0x55b8f6af zxid:0x10000023b txntype:-1 reqpath:n/a Error Path:/home/curi/zookeeper/log_replicas Error:KeeperErrorCode = NodeExists for /home/curi/zookeeper/log_replicas,1
+73785684,Established session 0x24ed9311942006f with negotiated timeout 20000 for client /10.10.34.11:48701,1
+69b865a3,"Expiring session 0x24ed9311942006f, timeout of 20000ms exceeded",1
+be0a5603,"Expiring session 0x14ed93111f20065, timeout of 20000ms exceeded",1
+d6c86872,Established session 0x24ed93119420070 with negotiated timeout 20000 for client /10.10.34.11:49455,1
+9335c256,"Expiring session 0x24ed93119420070, timeout of 20000ms exceeded",1
+54f61aba,"Expiring session 0x34ed9ac1c1e004c, timeout of 20000ms exceeded",1
+d7c7d6a4,"Expiring session 0x34ed9ac1c1e004d, timeout of 20000ms exceeded",1
+b53d3534,"Expiring session 0x34ed9ac1c1e004e, timeout of 20000ms exceeded",1
+d669941d,"Expiring session 0x14ed93111f20067, timeout of 20000ms exceeded",1
+8e8b2e59,"Expiring session 0x14ed93111f20068, timeout of 20000ms exceeded",1
+67e301ac,"Expiring session 0x34ed9ac1c1e0051, timeout of 20000ms exceeded",1
+72c53fc8,"Expiring session 0x14ed93111f20069, timeout of 20000ms exceeded",1
+604af488,"Expiring session 0x14ed93111f2006a, timeout of 20000ms exceeded",1
+feeb6b5d,"Expiring session 0x14ed93111f2006b, timeout of 20000ms exceeded",1
+ef4a646e,"Expiring session 0x14ed93111f2006d, timeout of 20000ms exceeded",1
+edf37923,"Expiring session 0x14ed93111f2006e, timeout of 20000ms exceeded",1
+abc5c121,"Expiring session 0x14ed93111f20070, timeout of 20000ms exceeded",1
+a35e8547,"Expiring session 0x14ed93111f20071, timeout of 20000ms exceeded",1
+f8466b08,Established session 0x24ed93119420072 with negotiated timeout 20000 for client /10.10.34.11:52325,1
+10e222cb,"Expiring session 0x24ed93119420072, timeout of 20000ms exceeded",1
+5de2a96c,"Expiring session 0x34ed9ac1c1e0052, timeout of 20000ms exceeded",1
+2c0ad3c1,Established session 0x24ed93119420073 with negotiated timeout 20000 for client /10.10.34.11:52436,1
+7b3e6cd5,"Expiring session 0x24ed93119420073, timeout of 20000ms exceeded",1
+df217d9f,"Expiring session 0x14ed93111f20074, timeout of 20000ms exceeded",1
+1f486f52,Established session 0x24ed93119420074 with negotiated timeout 20000 for client /10.10.34.11:52608,1
+57c43e2f,Got user-level KeeperException when processing sessionid:0x24ed93119420074 type:create cxid:0x55b9c6f1 zxid:0x1000002ba txntype:-1 reqpath:n/a Error Path:/hdfs-mesos Error:KeeperErrorCode = NodeExists for /hdfs-mesos,1
+ab25edcf,Got user-level KeeperException when processing sessionid:0x24ed93119420074 type:create cxid:0x55b9c6f2 zxid:0x1000002bb txntype:-1 reqpath:n/a Error Path:/hdfs-mesos/hdfs Error:KeeperErrorCode = NodeExists for /hdfs-mesos/hdfs,1
+ecc2ff59,Got user-level KeeperException when processing sessionid:0x24ed93119420074 type:create cxid:0x55b9c6f7 zxid:0x1000002bd txntype:-1 reqpath:n/a Error Path:/hdfs-mesos Error:KeeperErrorCode = NodeExists for /hdfs-mesos,1
+6b9aca1f,Got user-level KeeperException when processing sessionid:0x24ed93119420074 type:create cxid:0x55b9c6f8 zxid:0x1000002be txntype:-1 reqpath:n/a Error Path:/hdfs-mesos/hdfs Error:KeeperErrorCode = NodeExists for /hdfs-mesos/hdfs,1
+ff7542ca,"Expiring session 0x24ed93119420074, timeout of 20000ms exceeded",1
+b93dce1e,"Expiring session 0x14ed93111f20076, timeout of 20000ms exceeded",1
+e1f683a0,"Expiring session 0x14ed93111f20077, timeout of 20000ms exceeded",1
+008d473b,"Expiring session 0x14ed93111f20078, timeout of 20000ms exceeded",1
+f727166a,"Expiring session 0x14ed93111f2007a, timeout of 20000ms exceeded",1
+874bb3a2,"Expiring session 0x14ed93111f20079, timeout of 20000ms exceeded",1
+3614cdda,Established session 0x24ed93119420076 with negotiated timeout 20000 for client /10.10.34.11:53651,1
+707813e1,"Expiring session 0x24ed93119420076, timeout of 20000ms exceeded",1
+45243b99,"Expiring session 0x34ed9ac1c1e0056, timeout of 20000ms exceeded",1
+55c258ea,"Expiring session 0x34ed9ac1c1e005c, timeout of 20000ms exceeded",1
+9e5b46a7,"Expiring session 0x14ed93111f20080, timeout of 20000ms exceeded",1
+f6422921,"Expiring session 0x34ed9ac1c1e005d, timeout of 20000ms exceeded",1
+bdd2458a,"Expiring session 0x14ed93111f20081, timeout of 20000ms exceeded",1
+fc298a5c,"Expiring session 0x34ed9ac1c1e0065, timeout of 20000ms exceeded",1
+ea8b36b7,"Expiring session 0x34ed9ac1c1e0066, timeout of 20000ms exceeded",1
+79d1f6ef,Established session 0x24ed93119420082 with negotiated timeout 20000 for client /10.10.34.11:53857,1
+4c470f2d,"Expiring session 0x24ed93119420082, timeout of 20000ms exceeded",1
+62627786,"Expiring session 0x14ed93111f20086, timeout of 20000ms exceeded",1
+f52d14a4,"Expiring session 0x34ed9ac1c1e0073, timeout of 20000ms exceeded",1
+5e074bfa,"Expiring session 0x34ed9ac1c1e0074, timeout of 20000ms exceeded",1
+a5369a8d,Established session 0x24ed93119420093 with negotiated timeout 20000 for client /10.10.34.11:54134,1
+5e1e13fc,Established session 0x24ed93119420094 with negotiated timeout 20000 for client /10.10.34.11:54135,1
+d7bc23ff,Established session 0x24ed93119420095 with negotiated timeout 20000 for client /10.10.34.11:54401,1
+699932e9,"Expiring session 0x24ed93119420093, timeout of 20000ms exceeded",1
+76939a61,"Expiring session 0x24ed93119420094, timeout of 20000ms exceeded",1
+cba4661e,"Expiring session 0x24ed93119420095, timeout of 20000ms exceeded",1
+263833ba,"Expiring session 0x14ed93111f20099, timeout of 20000ms exceeded",1
+c601865e,Established session 0x24ed93119420097 with negotiated timeout 20000 for client /10.10.34.11:56298,1
+45bdf72e,"Expiring session 0x34ed9ac1c1e0080, timeout of 20000ms exceeded",1
+95699bf0,"Expiring session 0x24ed93119420097, timeout of 20000ms exceeded",1
+9705da77,"Expiring session 0x14ed93111f2009c, timeout of 20000ms exceeded",1
+0637fd55,"Expiring session 0x14ed93111f2009b, timeout of 20000ms exceeded",1
+ee2517aa,"Expiring session 0x14ed93111f200ac, timeout of 20000ms exceeded",1
+052d153a,"Expiring session 0x14ed93111f200ad, timeout of 20000ms exceeded",1
+1a2ff05a,Established session 0x24ed931194200aa with negotiated timeout 20000 for client /10.10.34.11:57088,1
+20f85c4c,"Expiring session 0x14ed93111f200ae, timeout of 20000ms exceeded",1
+d567d784,"Expiring session 0x24ed931194200aa, timeout of 20000ms exceeded",1
+3acd1db9,Established session 0x24ed931194200b5 with negotiated timeout 20000 for client /10.10.34.11:57474,1
+2b35c630,"Expiring session 0x14ed93111f200c0, timeout of 20000ms exceeded",1
+3e8eeb01,"Expiring session 0x24ed931194200b5, timeout of 20000ms exceeded",1
+465af707,Established session 0x24ed931194200ba with negotiated timeout 20000 for client /10.10.34.11:57769,1
+06ee0605,"Expiring session 0x24ed931194200ba, timeout of 20000ms exceeded",1
+e91c5e5a,"Expiring session 0x34ed9ac1c1e00a3, timeout of 20000ms exceeded",1
+de02a182,Established session 0x24ed931194200bf with negotiated timeout 20000 for client /10.10.34.11:57872,1
+f59880ca,"Expiring session 0x14ed93111f200ce, timeout of 20000ms exceeded",1
+63370c2d,"Expiring session 0x24ed931194200bf, timeout of 20000ms exceeded",1
+ab60ca89,"Expiring session 0x14ed93111f200d4, timeout of 20000ms exceeded",1
+f620df8e,"Expiring session 0x34ed9ac1c1e00b2, timeout of 20000ms exceeded",1
+2b546418,"Expiring session 0x34ed9ac1c1e00b8, timeout of 20000ms exceeded",1
+e3ea6d8b,"Expiring session 0x34ed9ac1c1e00b9, timeout of 20000ms exceeded",1
+70c3613a,Established session 0x24ed931194200c8 with negotiated timeout 20000 for client /10.10.34.11:58104,1
+a9dad3fd,"Expiring session 0x24ed931194200c8, timeout of 20000ms exceeded",1
+c6503640,"Expiring session 0x34ed9ac1c1e00bf, timeout of 20000ms exceeded",1
+a84e450e,"Expiring session 0x14ed93111f200e5, timeout of 20000ms exceeded",1
+90cedfac,"Expiring session 0x34ed9ac1c1e00c5, timeout of 20000ms exceeded",1
+14c2194c,Established session 0x24ed931194200cf with negotiated timeout 20000 for client /10.10.34.11:58199,1
+85fb6c0f,"Expiring session 0x24ed931194200cf, timeout of 20000ms exceeded",1
+9e98934d,"Expiring session 0x14ed93111f200e6, timeout of 20000ms exceeded",1
+6119a02c,Established session 0x24ed931194200d0 with negotiated timeout 20000 for client /10.10.34.11:58228,1
+74d2a5ba,"Expiring session 0x34ed9ac1c1e00c7, timeout of 20000ms exceeded",1
+be716e9a,"Expiring session 0x24ed931194200d0, timeout of 20000ms exceeded",1
+5306681f,Established session 0x24ed931194200d6 with negotiated timeout 20000 for client /10.10.34.11:58353,1
+e08f9126,"Expiring session 0x24ed931194200d6, timeout of 20000ms exceeded",1
+9ae8f076,"Expiring session 0x34ed9ac1c1e00cc, timeout of 20000ms exceeded",1
+207ff993,Established session 0x24ed931194200d8 with negotiated timeout 20000 for client /10.10.34.11:58383,1
+fa983c90,"Expiring session 0x24ed931194200d8, timeout of 20000ms exceeded",1
+78cf5170,"Expiring session 0x14ed93111f200ed, timeout of 20000ms exceeded",1
+4a893517,"Expiring session 0x14ed93111f200ee, timeout of 20000ms exceeded",1
+d0db9e57,"Expiring session 0x14ed93111f200ef, timeout of 20000ms exceeded",1
+03c9e4cc,"Expiring session 0x14ed93111f200f1, timeout of 20000ms exceeded",1
+97dfb3d5,"Expiring session 0x14ed93111f200f0, timeout of 20000ms exceeded",1
+9bc81e15,"Connection broken for id 1, my id = 2, error =",6
+bae2cdfd,"Notification: 1 (n.leader), 0x100001546 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x1 (n.peerEPoch), LEADING (my state)",1
+dbc1f693,"Notification: 1 (n.leader), 0x100001546 (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0x1 (n.peerEPoch), LEADING (my state)",1
+e24cc607,Synchronizing with Follower sid: 1 maxCommittedLog=0x100001546 minCommittedLog=0x100001352 peerLastZxid=0x100001546,1
+94863f60,"New election. My id =  2, proposed zxid=0x100001564",1
+b8d86a3a,FOLLOWING - LEADER ELECTION TOOK - 4174,1
+d348c8a5,"Notification: 1 (n.leader), 0x100001564 (n.zxid), 0x3 (n.round), LOOKING (n.state), 2 (n.sid), 0x2 (n.peerEPoch), FOLLOWING (my state)",3
+c0322479,"Notification: 1 (n.leader), 0x100001564 (n.zxid), 0x3 (n.round), LEADING (n.state), 1 (n.sid), 0x2 (n.peerEPoch), FOLLOWING (my state)",4
+52ab7dab,"Notification: 1 (n.leader), 0x100001564 (n.zxid), 0x3 (n.round), FOLLOWING (n.state), 2 (n.sid), 0x2 (n.peerEPoch), FOLLOWING (my state)",4
+009cb8a8,"Notification: 3 (n.leader), 0x100001564 (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x2 (n.peerEPoch), FOLLOWING (my state)",1
+3fc4fc56,"Notification: 3 (n.leader), 0x100001564 (n.zxid), 0x3 (n.round), LOOKING (n.state), 3 (n.sid), 0x2 (n.peerEPoch), FOLLOWING (my state)",2
+880571df,Got zxid 0x300000001 expected 0x1,2
+4c218c72,Creating new log file: log.300000001,2
+05070691,Established session 0x24ede63a01b0004 with negotiated timeout 20000 for client /10.10.34.11:52909,1
+37d4d904,Established session 0x24ede63a01b0021 with negotiated timeout 20000 for client /10.10.34.11:53435,1
+b83e3ae6,Established session 0x24ede63a01b0029 with negotiated timeout 20000 for client /10.10.34.11:54337,1
+88642de3,Established session 0x24ede63a01b002a with negotiated timeout 20000 for client /10.10.34.11:54338,1
+6c63c35b,Established session 0x24ede63a01b002f with negotiated timeout 20000 for client /10.10.34.11:54459,1
+e1e6ebf0,Established session 0x24ede63a01b003a with negotiated timeout 20000 for client /10.10.34.11:54651,1
+6f90c501,Established session 0x24ede63a01b0044 with negotiated timeout 20000 for client /10.10.34.11:54895,1
+3225d6c8,Established session 0x24ede63a01b0046 with negotiated timeout 20000 for client /10.10.34.11:54931,1
+18662417,Established session 0x24ede63a01b0059 with negotiated timeout 20000 for client /10.10.34.11:55215,1
+941e167d,Established session 0x24ede63a01b005f with negotiated timeout 20000 for client /10.10.34.11:55577,1
+a52a1177,Established session 0x24ede63a01b006e with negotiated timeout 20000 for client /10.10.34.11:55691,1
+7d066872,"New election. My id =  2, proposed zxid=0x300000dcd",2
+c545cc9e,FOLLOWING - LEADER ELECTION TOOK - 3228,1
+3281832b,Cannot open channel to 1 at election address /10.10.34.11:3888,19
+a3aca544,LEADING - LEADER ELECTION TOOK - 6255,1
+b24b7290,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@c0f0c01,2
+28169e71,Synchronizing with Follower sid: 1 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0x300000dcd,1
+dcc7d78b,Commiting zxid 0x500000000 from /10.10.34.12:2888 not first!,1
+90282603,Have quorum of supporters; starting up and setting last processed zxid: 0x500000000,1
+c61443a8,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), LOOKING (n.state), 2 (n.sid), 0x4 (n.peerEPoch), LEADING (my state)",3
+52542441,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), FOLLOWING (n.state), 1 (n.sid), 0x4 (n.peerEPoch), LEADING (my state)",3
+03bc19f0,"Have smaller server identifier, so dropping the connection: (3, 2)",4
+c24dc7d6,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), LEADING (n.state), 2 (n.sid), 0x4 (n.peerEPoch), LEADING (my state)",3
+d94b3ffb,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x4 (n.peerEPoch), LEADING (my state)",2
+a3710bcb,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), LOOKING (n.state), 3 (n.sid), 0x4 (n.peerEPoch), LEADING (my state)",1
+fcc1d12e,Follower sid: 3 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@1fdb5fac,1
+26dfaa49,Synchronizing with Follower sid: 3 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0x300000dcd,1
+ee79e112,Sending snapshot last zxid of peer is 0x300000dcd  zxid of leader is 0x500000000sent zxid of db as 0x500000000,1
+d79bc732,Creating new log file: log.500000001,2
+4d303917,"Expiring session 0x34edfaa9c220012, timeout of 20000ms exceeded",1
+c9ff2d89,"Expiring session 0x34edfaa9c220011, timeout of 20000ms exceeded",1
+0f0ee518,Established session 0x24edfaa87170030 with negotiated timeout 20000 for client /10.10.34.11:58074,1
+c2374ec1,Established session 0x24edfaa87170031 with negotiated timeout 20000 for client /10.10.34.11:58077,1
+251e00d6,"Expiring session 0x24edfaa87170030, timeout of 20000ms exceeded",1
+7bfc01eb,"Expiring session 0x24edfaa87170031, timeout of 20000ms exceeded",1
+84f20f6d,"Expiring session 0x14edfaa86f60030, timeout of 20000ms exceeded",1
+313076f5,"Expiring session 0x34edfaa9c220028, timeout of 20000ms exceeded",1
+282f9fe3,Established session 0x24edfaa87170046 with negotiated timeout 20000 for client /10.10.34.11:37229,1
+0fdf2e0f,"Expiring session 0x14edfaa86f6003d, timeout of 20000ms exceeded",1
+56e8a8df,"Expiring session 0x24edfaa87170046, timeout of 20000ms exceeded",1
+0c12f1e9,Established session 0x24edfaa87170053 with negotiated timeout 20000 for client /10.10.34.11:37834,1
+02ee8a96,"Expiring session 0x24edfaa87170053, timeout of 20000ms exceeded",1
+41d90f6f,"Expiring session 0x14edfaa86f6004c, timeout of 20000ms exceeded",1
+ffbd9c97,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x5 (n.peerEPoch), LEADING (my state)",1
+ebdf5ce2,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x5 (n.round), LOOKING (n.state), 1 (n.sid), 0x5 (n.peerEPoch), LEADING (my state)",1
+8d5d21a5,Synchronizing with Follower sid: 1 maxCommittedLog=0x50000062e minCommittedLog=0x50000043a peerLastZxid=0x50000062e,2
+7b68dd71,"New election. My id =  2, proposed zxid=0x50000062e",2
+7e93ee7a,LEADING - LEADER ELECTION TOOK - 26532,1
+1e93e74f,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@52450ebf,1
+5c7216f3,Commiting zxid 0x600000000 from /10.10.34.12:2888 not first!,1
+c327e3e5,Have quorum of supporters; starting up and setting last processed zxid: 0x600000000,1
+fda2e485,"Notification: 3 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x5 (n.peerEPoch), LEADING (my state)",1
+e390c8a8,Follower sid: 3 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@3104b646,1
+f4f1246d,Synchronizing with Follower sid: 3 maxCommittedLog=0x50000062e minCommittedLog=0x50000043a peerLastZxid=0x50000062e,1
+2ac3fb6f,LEADING - LEADER ELECTION TOOK - 2556,1
+76bb0f13,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@188ce6aa,4
+8488548e,Synchronizing with Follower sid: 1 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0x50000062e,2
+ab37d79d,Commiting zxid 0x700000000 from /10.10.34.12:2888 not first!,1
+71cada33,Have quorum of supporters; starting up and setting last processed zxid: 0x700000000,1
+a989a257,"Notification: 3 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x6 (n.peerEPoch), LEADING (my state)",1
+00f8c53c,"Notification: 3 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0x6 (n.peerEPoch), LEADING (my state)",1
+5e51912e,Follower sid: 3 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@33557fe4,1
+0b6a75d7,Synchronizing with Follower sid: 3 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0x50000062e,1
+e962dec5,Sending snapshot last zxid of peer is 0x50000062e  zxid of leader is 0x700000000sent zxid of db as 0x700000000,2
+68e4f0f3,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), LEADING (my state)",1
+d809e2d0,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), LEADING (my state)",1
+0dfff285,"Notification: 1 (n.leader), 0x700000000 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), LEADING (my state)",2
+bf2966a9,Synchronizing with Follower sid: 1 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0x700000000,2
+9ecce841,"Expiring session 0x34ee30a5c53000c, timeout of 20000ms exceeded",1
+916c78a3,"Expiring session 0x34ee30a5c53000b, timeout of 20000ms exceeded",1
+81cc030d,"Expiring session 0x14ee3e057ed0025, timeout of 20000ms exceeded",1
+44f3ca95,"Expiring session 0x34ee30a5c530018, timeout of 20000ms exceeded",1
+7bf39d8c,Established session 0x24ee30a54f5001e with negotiated timeout 20000 for client /10.10.34.11:45101,1
+a26cffe0,"Expiring session 0x34ee30a5c53001a, timeout of 20000ms exceeded",1
+49ba2a80,"Expiring session 0x24ee30a54f5001e, timeout of 20000ms exceeded",1
+a313e2b5,Got user-level KeeperException when processing sessionid:0x34ee30a5c53002d type:create cxid:0x55bb791f zxid:0x70000010f txntype:-1 reqpath:n/a Error Path:/hdfs-mesos Error:KeeperErrorCode = NodeExists for /hdfs-mesos,1
+ae5c1ce7,Got user-level KeeperException when processing sessionid:0x34ee30a5c53002d type:create cxid:0x55bb7920 zxid:0x700000110 txntype:-1 reqpath:n/a Error Path:/hdfs-mesos/hdfs Error:KeeperErrorCode = NodeExists for /hdfs-mesos/hdfs,1
+3d97407d,Got user-level KeeperException when processing sessionid:0x34ee30a5c53002d type:create cxid:0x55bb7925 zxid:0x700000112 txntype:-1 reqpath:n/a Error Path:/hdfs-mesos Error:KeeperErrorCode = NodeExists for /hdfs-mesos,1
+3eb94bca,Got user-level KeeperException when processing sessionid:0x34ee30a5c53002d type:create cxid:0x55bb7926 zxid:0x700000113 txntype:-1 reqpath:n/a Error Path:/hdfs-mesos/hdfs Error:KeeperErrorCode = NodeExists for /hdfs-mesos/hdfs,1
+b39ee769,"Expiring session 0x14ee3e057ed0031, timeout of 20000ms exceeded",1
+a54941fb,"Expiring session 0x34ee30a5c53002d, timeout of 20000ms exceeded",1
+e1b58629,"New election. My id =  2, proposed zxid=0x700000197",1
+9fed245e,"Notification: 2 (n.leader), 0x700000197 (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x7 (n.peerEPoch), LOOKING (my state)",2
+57bded04,FOLLOWING - LEADER ELECTION TOOK - 17228,1
+d4d14783,"Notification: 1 (n.leader), 0x700000197 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), FOLLOWING (my state)",1
+c50f8031,"Notification: 3 (n.leader), 0x700000197 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), FOLLOWING (my state)",1
+b593f71f,Established session 0x24f0557806a0014 with negotiated timeout 20000 for client /10.10.34.11:50763,1
+bc0f2a18,Established session 0x24f0557806a0015 with negotiated timeout 20000 for client /10.10.34.11:50764,1
+e32db10d,Established session 0x24f0557806a0017 with negotiated timeout 20000 for client /10.10.34.11:50907,1
+cf953c7d,"New election. My id =  2, proposed zxid=0x8000000bc",1
+a5707f92,FOLLOWING - LEADER ELECTION TOOK - 221,1
+77b5966d,Revalidating client: 0x24f0557806a001a,2
+2b973252,Revalidating client: 0x24f0557806a001d,2
+caa1d5a6,Revalidating client: 0x24f0557806a0021,2
+52cdbeff,Revalidating client: 0x24f0557806a001f,2
+c25efffb,Revalidating client: 0x24f0557806a0018,2
+434ed1b1,Revalidating client: 0x24f0557806a0019,2
+edc49b11,Revalidating client: 0x24f0557806a001b,2
+18863e3d,Revalidating client: 0x24f0557806a001c,2
+88b4a68c,Revalidating client: 0x24f0557806a0022,2
+0ef261d3,Revalidating client: 0x24f0557806a0020,2
+e0cff68b,Revalidating client: 0x24f0557806a0023,2
+89edee35,"New election. My id =  2, proposed zxid=0x900000007",1
+678e643b,"Notification: 2 (n.leader), 0x900000007 (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0x9 (n.peerEPoch), LOOKING (my state)",2
+4b121804,FOLLOWING - LEADER ELECTION TOOK - 404,1
+47cc2cba,Established session 0x24f1724b8af000b with negotiated timeout 20000 for client /10.10.34.11:51389,1
+d906d806,Established session 0x24f1724b8af0017 with negotiated timeout 20000 for client /10.10.34.11:51551,1
+245f68c1,Established session 0x24f1724b8af0019 with negotiated timeout 20000 for client /10.10.34.11:51562,1
+a2bbbaca,"New election. My id =  2, proposed zxid=0xa0000009a",1
+446bf934,LEADING - LEADER ELECTION TOOK - 1824,1
+d7aebca4,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@119e7782,2
+ce2825ed,Synchronizing with Follower sid: 1 maxCommittedLog=0xa0000009a minCommittedLog=0xa00000001 peerLastZxid=0xa0000009a,1
+3f2ee4e1,Commiting zxid 0xb00000000 from /10.10.34.12:2888 not first!,1
+a3e8a36b,Have quorum of supporters; starting up and setting last processed zxid: 0xb00000000,1
+d149cc94,"Notification: 2 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0xa (n.peerEPoch), LEADING (my state)",3
+e2607a74,"Notification: 2 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), FOLLOWING (n.state), 1 (n.sid), 0xa (n.peerEPoch), LEADING (my state)",3
+253a0b1d,"Notification: 2 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), LEADING (n.state), 2 (n.sid), 0xa (n.peerEPoch), LEADING (my state)",3
+8f0b6c4f,"Notification: 3 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0xa (n.peerEPoch), LEADING (my state)",1
+7b62a453,Follower sid: 3 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@3e1502ff,2
+5d0079be,Synchronizing with Follower sid: 3 maxCommittedLog=0xa0000009a minCommittedLog=0xa00000001 peerLastZxid=0xa0000009a,1
+5db49c9d,"New election. My id =  2, proposed zxid=0xb00000084",1
+187bc8fe,Closed socket connection for client /10.10.34.12:36352 (no session established for client),1
+7ca2c2a1,Closed socket connection for client /10.10.34.12:36354 (no session established for client),1
+2e99212d,Closed socket connection for client /10.10.34.12:36356 (no session established for client),1
+c5405f9d,Closed socket connection for client /10.10.34.12:36358 (no session established for client),1
+f8d0ced2,Closed socket connection for client /10.10.34.12:36359 (no session established for client),1
+b7465817,Closed socket connection for client /10.10.34.12:36367 (no session established for client),1
+e80fb25f,Closed socket connection for client /10.10.34.12:36369 (no session established for client),1
+0af53595,Closed socket connection for client /10.10.34.12:36371 (no session established for client),1
+30e8fb32,Closed socket connection for client /10.10.34.12:36373 (no session established for client),1
+156b22d7,Closed socket connection for client /10.10.34.12:36374 (no session established for client),1
+67b27f59,Closed socket connection for client /10.10.34.12:36382 (no session established for client),1
+9b878b16,Closed socket connection for client /10.10.34.12:36384 (no session established for client),1
+faeee214,Closed socket connection for client /10.10.34.12:36385 (no session established for client),1
+4ba23b95,Closed socket connection for client /10.10.34.12:36387 (no session established for client),1
+8e4fbd10,Closed socket connection for client /10.10.34.12:36388 (no session established for client),1
+5af3dd74,Closed socket connection for client /10.10.34.12:36398 (no session established for client),1
+4fc1679c,Closed socket connection for client /10.10.34.12:36400 (no session established for client),1
+93bff92b,Closed socket connection for client /10.10.34.12:36401 (no session established for client),1
+27476ec3,Closed socket connection for client /10.10.34.12:36403 (no session established for client),1
+8054f59a,Closed socket connection for client /10.10.34.12:36404 (no session established for client),1
+627ed88a,Closed socket connection for client /10.10.34.12:36411 (no session established for client),1
+88d76777,Closed socket connection for client /10.10.34.12:36415 (no session established for client),1
+96392481,Closed socket connection for client /10.10.34.12:36416 (no session established for client),1
+c7119833,Closed socket connection for client /10.10.34.12:36417 (no session established for client),1
+b22b900e,Closed socket connection for client /10.10.34.12:36418 (no session established for client),1
+36985b94,Closed socket connection for client /10.10.34.12:36425 (no session established for client),1
+05b2f595,Closed socket connection for client /10.10.34.12:36430 (no session established for client),1
+4116d261,Closed socket connection for client /10.10.34.12:36431 (no session established for client),1
+d246082b,Closed socket connection for client /10.10.34.12:36432 (no session established for client),1
+da20f41b,Closed socket connection for client /10.10.34.12:36433 (no session established for client),1
+af8395c3,Closed socket connection for client /10.10.34.12:36439 (no session established for client),1
+ef11fd7e,Closed socket connection for client /10.10.34.12:36445 (no session established for client),1
+678e8b8d,Closed socket connection for client /10.10.34.12:36446 (no session established for client),1
+c4860d76,Closed socket connection for client /10.10.34.12:36447 (no session established for client),1
+e1ad6a1f,Closed socket connection for client /10.10.34.12:36449 (no session established for client),1
+612f09cc,Closed socket connection for client /10.10.34.12:36455 (no session established for client),1
+c075b60f,Closed socket connection for client /10.10.34.12:36460 (no session established for client),1
+f0b169ea,Closed socket connection for client /10.10.34.12:36461 (no session established for client),1
+d3bf94b1,Closed socket connection for client /10.10.34.12:36462 (no session established for client),1
+1e5bb3cb,Closed socket connection for client /10.10.34.12:36463 (no session established for client),1
+bfe31617,Closed socket connection for client /10.10.34.12:36469 (no session established for client),1
+bd2c996f,Closed socket connection for client /10.10.34.12:36475 (no session established for client),1
+702b0613,Closed socket connection for client /10.10.34.12:36476 (no session established for client),1
+5f4a79cd,Closed socket connection for client /10.10.34.12:36477 (no session established for client),1
+4aab4544,Closed socket connection for client /10.10.34.12:36478 (no session established for client),1
+c3b7d782,"Notification: 3 (n.leader), 0xb0000007b (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0xb (n.peerEPoch), LOOKING (my state)",20
+71466850,Closed socket connection for client /10.10.34.13:53581 (no session established for client),1
+7d2f6b75,Closed socket connection for client /10.10.34.13:53582 (no session established for client),1
+e1788b89,Closed socket connection for client /10.10.34.13:53583 (no session established for client),1
+bc0d712d,Closed socket connection for client /10.10.34.16:53676 (no session established for client),1
+dc995c91,Closed socket connection for client /10.10.34.26:52348 (no session established for client),1
+43fbc1fa,Closed socket connection for client /10.10.34.18:58523 (no session established for client),1
+f08b525e,Closed socket connection for client /10.10.34.14:49567 (no session established for client),1
+5e63d0b5,Closed socket connection for client /10.10.34.13:53587 (no session established for client),1
+96b9eeda,Closed socket connection for client /10.10.34.13:53588 (no session established for client),1
+0f95bdb6,"Notification: 2 (n.leader), 0xb00000084 (n.zxid), 0x2 (n.round), LOOKING (n.state), 3 (n.sid), 0xb (n.peerEPoch), LOOKING (my state)",2
+2d2067d8,LEADING - LEADER ELECTION TOOK - 104757,1
+5a52434e,Snapshotting: 0xb00000084 to /var/lib/zookeeper/version-2/snapshot.b00000084,3
+e9d434f6,Synchronizing with Follower sid: 3 maxCommittedLog=0xb00000084 minCommittedLog=0xb00000001 peerLastZxid=0xb0000007b,1
+1505dfc3,Commiting zxid 0xc00000000 from /10.10.34.12:2888 not first!,1
+75aef58e,Have quorum of supporters; starting up and setting last processed zxid: 0xc00000000,1
+a428a4ba,"Notification: 1 (n.leader), 0xb0000007b (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0xb (n.peerEPoch), LEADING (my state)",9
+f98ab4b5,"Notification: 2 (n.leader), 0xb00000084 (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0xb (n.peerEPoch), LEADING (my state)",1
+aabc1192,Synchronizing with Follower sid: 1 maxCommittedLog=0xc00000001 minCommittedLog=0xb00000001 peerLastZxid=0xb0000007b,1
+7ddd0a4f,Closed socket connection for client /10.10.34.17:50295 (no session established for client),1
+08344de7,"Expiring session 0x14f4a6318b80027, timeout of 20000ms exceeded",1
+bf3a956a,"Expiring session 0x34f4a63146b0039, timeout of 20000ms exceeded",1
+f62dc6c7,"Expiring session 0x14f4a6318b80029, timeout of 20000ms exceeded",1
+566bbce6,"Expiring session 0x14f4a6318b8002a, timeout of 20000ms exceeded",1
+11bb9e1d,Established session 0x24f4a631df90026 with negotiated timeout 20000 for client /10.10.34.11:36122,1
+251dbcd0,"Expiring session 0x34f4a63146b003a, timeout of 20000ms exceeded",1
+6e7612a2,"Expiring session 0x14f4a6318b8002c, timeout of 20000ms exceeded",1
+0231c9ce,"Expiring session 0x24f4a631df90026, timeout of 20000ms exceeded",1
+2820807d,"Expiring session 0x34f4a63146b003b, timeout of 20000ms exceeded",1
+a9459b27,Reading snapshot /var/lib/zookeeper/version-2/snapshot.b00000084,3
+ce63f9e2,"New election. My id =  2, proposed zxid=0xc0000018f",1
+a7761274,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@9736e99,1
+ca58758f,Synchronizing with Follower sid: 1 maxCommittedLog=0xc0000018f minCommittedLog=0xc0000012a peerLastZxid=0xc0000018f,1
+2289c7c5,Commiting zxid 0xd00000000 from /10.10.34.12:2888 not first!,1
+d050cdf1,Have quorum of supporters; starting up and setting last processed zxid: 0xd00000000,1
+7d0a6197,"Notification: 3 (n.leader), 0xc0000018f (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0xc (n.peerEPoch), LEADING (my state)",1
+da9f4c2f,Follower sid: 3 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@23edbbb9,1
+679616ad,Synchronizing with Follower sid: 3 maxCommittedLog=0xd0000001b minCommittedLog=0xc00000145 peerLastZxid=0xc0000018f,1
+e786b13f,"New election. My id =  2, proposed zxid=0xd0000001b",1
+542c98e9,"Notification: 2 (n.leader), 0xd0000001b (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0xd (n.peerEPoch), LOOKING (my state)",1
+ae69633e,"Notification: 3 (n.leader), 0xd0000001b (n.zxid), 0x3 (n.round), FOLLOWING (n.state), 1 (n.sid), 0xe (n.peerEPoch), LOOKING (my state)",2
+529ae3a1,"Notification: 3 (n.leader), 0xd0000001b (n.zxid), 0x3 (n.round), LOOKING (n.state), 2 (n.sid), 0xe (n.peerEPoch), LOOKING (my state)",1
+df8fb8c6,"Notification: 3 (n.leader), 0xd0000001b (n.zxid), 0x3 (n.round), LEADING (n.state), 3 (n.sid), 0xe (n.peerEPoch), LOOKING (my state)",2
+16a3d15d,Snapshotting: 0xf00000000 to /var/lib/zookeeper/version-2/snapshot.f00000000,1
+549f4ca3,"New election. My id =  3, proposed zxid=0x0",1
+80416025,"Notification: 2 (n.leader), 0x0 (n.zxid), 0x1 (n.round), FOLLOWING (n.state), 1 (n.sid), 0x0 (n.peerEPoch), LOOKING (my state)",12
+a9101546,"Notification: 3 (n.leader), 0x0 (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x0 (n.peerEPoch), LOOKING (my state)",11
+92eeb02b,FOLLOWING - LEADER ELECTION TOOK - 206139,1
+8e39962d,Snapshotting: 0x100000000 to /var/lib/zookeeper/version-2/snapshot.100000000,1
+09fa2d17,"Connection broken for id 188978561024, my id = 3, error =",3432
+65e27e3b,Revalidating client: 0x24ed9311942000f,1
+54fc9909,Reading snapshot /var/lib/zookeeper/version-2/snapshot.100000000,1
+aad8432a,"New election. My id =  3, proposed zxid=0x10000006b",1
+af195bad,Closed socket connection for client /10.10.34.13:54225 (no session established for client),1
+200e55db,Closed socket connection for client /10.10.34.13:54226 (no session established for client),1
+1a699c44,Closed socket connection for client /10.10.34.13:54235 (no session established for client),1
+ddb729eb,Closed socket connection for client /10.10.34.13:54237 (no session established for client),1
+57d5c59d,Closed socket connection for client /10.10.34.13:54238 (no session established for client),1
+5420125f,Closed socket connection for client /10.10.34.13:54246 (no session established for client),1
+bc0f342c,Closed socket connection for client /10.10.34.13:54247 (no session established for client),1
+03c42c80,Closed socket connection for client /10.10.34.13:54250 (no session established for client),1
+502df224,Closed socket connection for client /10.10.34.13:54252 (no session established for client),1
+f0a6b6fe,Closed socket connection for client /10.10.34.13:54253 (no session established for client),1
+48cda1ee,Closed socket connection for client /10.10.34.13:54261 (no session established for client),1
+fa5b11ce,Closed socket connection for client /10.10.34.13:54262 (no session established for client),1
+fc5c1a35,Closed socket connection for client /10.10.34.13:54265 (no session established for client),1
+7ec61189,Closed socket connection for client /10.10.34.13:54267 (no session established for client),1
+3e04a24b,Closed socket connection for client /10.10.34.13:54268 (no session established for client),1
+ec9d5a27,"Connection broken for id 2, my id = 3, error =",5
+ca47c169,Closed socket connection for client /10.10.34.13:54276 (no session established for client),1
+5c35d144,Closed socket connection for client /10.10.34.13:54277 (no session established for client),1
+45f213cc,Closed socket connection for client /10.10.34.13:54279 (no session established for client),1
+e22ae8aa,Closed socket connection for client /10.10.34.13:54281 (no session established for client),1
+997679b5,Closed socket connection for client /10.10.34.13:54286 (no session established for client),1
+899d923a,Closed socket connection for client /10.10.34.13:54291 (no session established for client),1
+0441ec09,Closed socket connection for client /10.10.34.13:54294 (no session established for client),1
+342aa953,Closed socket connection for client /10.10.34.13:54296 (no session established for client),1
+34400a2e,Closed socket connection for client /10.10.34.13:54298 (no session established for client),1
+b1edb7fd,Closed socket connection for client /10.10.34.13:54301 (no session established for client),1
+947d50fc,Closed socket connection for client /10.10.34.13:54302 (no session established for client),1
+856fa9e4,Closed socket connection for client /10.10.34.13:54304 (no session established for client),1
+ad93c288,Closed socket connection for client /10.10.34.13:54310 (no session established for client),1
+a9e0ce2c,Closed socket connection for client /10.10.34.13:54313 (no session established for client),1
+561bc496,Closed socket connection for client /10.10.34.13:54314 (no session established for client),1
+a85908d4,Closed socket connection for client /10.10.34.13:54316 (no session established for client),1
+135c3c28,"Connection broken for id 1, my id = 3, error =",6
+67f3618f,"Notification: 2 (n.leader), 0x0 (n.zxid), 0x1 (n.round), FOLLOWING (n.state), 1 (n.sid), 0x0 (n.peerEPoch), FOLLOWING (my state)",1
+c1a0612b,FOLLOWING - LEADER ELECTION TOOK - 222231,1
+6b0c3fc2,Getting a diff from the leader 0x100000082,1
+ad480304,Got zxid 0x10000006c expected 0x1,1
+6cdf72dd,Snapshotting: 0x100000082 to /var/lib/zookeeper/version-2/snapshot.100000082,1
+d89a9669,Got zxid 0x100000083 expected 0x1,1
+b9d8321f,Established session 0x34ed9ac1c1e0000 with negotiated timeout 20000 for client /10.10.34.11:34214,1
+4816f21f,Established session 0x34ed9ac1c1e0001 with negotiated timeout 20000 for client /10.10.34.11:34426,1
+7e84a6a5,Established session 0x34ed9ac1c1e0003 with negotiated timeout 20000 for client /10.10.34.11:34935,1
+2dadf56c,Established session 0x34ed9ac1c1e004c with negotiated timeout 20000 for client /10.10.34.11:60976,1
+86fbba95,Established session 0x34ed9ac1c1e004d with negotiated timeout 20000 for client /10.10.34.11:33596,1
+7b0380c1,Established session 0x34ed9ac1c1e004e with negotiated timeout 20000 for client /10.10.34.11:33597,1
+4ecced4f,Established session 0x34ed9ac1c1e0051 with negotiated timeout 20000 for client /10.10.34.11:34234,1
+c0ef5306,Established session 0x34ed9ac1c1e0052 with negotiated timeout 20000 for client /10.10.34.11:35611,1
+c6725375,Established session 0x34ed9ac1c1e0056 with negotiated timeout 20000 for client /10.10.34.11:36937,1
+2cc68b5a,Established session 0x34ed9ac1c1e005c with negotiated timeout 20000 for client /10.10.34.11:37034,1
+0c5e17f7,Established session 0x34ed9ac1c1e005d with negotiated timeout 20000 for client /10.10.34.11:37047,1
+20b8139a,Established session 0x34ed9ac1c1e0065 with negotiated timeout 20000 for client /10.10.34.11:37114,1
+1a701922,Established session 0x34ed9ac1c1e0066 with negotiated timeout 20000 for client /10.10.34.11:37115,1
+a0cc2fad,Established session 0x34ed9ac1c1e0073 with negotiated timeout 20000 for client /10.10.34.11:37339,1
+82014e1b,Established session 0x34ed9ac1c1e0074 with negotiated timeout 20000 for client /10.10.34.11:37340,1
+1fa7caf6,Established session 0x34ed9ac1c1e0080 with negotiated timeout 20000 for client /10.10.34.11:39586,1
+4e32304b,Established session 0x34ed9ac1c1e00a3 with negotiated timeout 20000 for client /10.10.34.11:41055,1
+764bdf47,Established session 0x34ed9ac1c1e00b2 with negotiated timeout 20000 for client /10.10.34.11:41243,1
+a486871a,Established session 0x34ed9ac1c1e00b8 with negotiated timeout 20000 for client /10.10.34.11:41318,1
+fb3ea70d,Established session 0x34ed9ac1c1e00b9 with negotiated timeout 20000 for client /10.10.34.11:41319,1
+8b76c9f0,Established session 0x34ed9ac1c1e00bf with negotiated timeout 20000 for client /10.10.34.11:41392,1
+f524ae65,Established session 0x34ed9ac1c1e00c5 with negotiated timeout 20000 for client /10.10.34.11:41472,1
+8e6bbc0f,Established session 0x34ed9ac1c1e00c7 with negotiated timeout 20000 for client /10.10.34.11:41514,1
+300c7565,Established session 0x34ed9ac1c1e00cc with negotiated timeout 20000 for client /10.10.34.11:41639,1
+2ca1a16c,"Notification: 1 (n.leader), 0x100001546 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x1 (n.peerEPoch), FOLLOWING (my state)",1
+deccf637,"Notification: 1 (n.leader), 0x100001546 (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0x1 (n.peerEPoch), FOLLOWING (my state)",1
+af970c1b,Reading snapshot /var/lib/zookeeper/version-2/snapshot.100000082,2
+1a26b71d,"New election. My id =  3, proposed zxid=0x100001564",2
+588c120f,LEADING - LEADER ELECTION TOOK - 532,1
+8c09c8b1,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@34ac1072,1
+69690997,Synchronizing with Follower sid: 1 maxCommittedLog=0x100001564 minCommittedLog=0x100001370 peerLastZxid=0x100001564,1
+ca516a20,Commiting zxid 0x200000000 from /10.10.34.13:2888 not first!,1
+324563ac,Have quorum of supporters; starting up and setting last processed zxid: 0x200000000,1
+96f6078d,"Notification: 3 (n.leader), 0x100001564 (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x2 (n.peerEPoch), LOOKING (my state)",1
+f7d489e2,"Notification: 1 (n.leader), 0x100001564 (n.zxid), 0x3 (n.round), LEADING (n.state), 1 (n.sid), 0x2 (n.peerEPoch), LOOKING (my state)",1
+3d53a681,"Notification: 1 (n.leader), 0x100001564 (n.zxid), 0x3 (n.round), FOLLOWING (n.state), 2 (n.sid), 0x2 (n.peerEPoch), LOOKING (my state)",1
+5f27d4ac,"Notification: 3 (n.leader), 0x100001564 (n.zxid), 0x3 (n.round), FOLLOWING (n.state), 3 (n.sid), 0x2 (n.peerEPoch), FOLLOWING (my state)",1
+e24b58b8,FOLLOWING - LEADER ELECTION TOOK - 54,1
+b0c38acc,Snapshotting: 0x300000000 to /var/lib/zookeeper/version-2/snapshot.300000000,1
+b442dd8f,Established session 0x34ede65503f0004 with negotiated timeout 20000 for client /10.10.34.11:49551,1
+3d19eb59,Established session 0x34ede65503f0005 with negotiated timeout 20000 for client /10.10.34.11:49563,1
+0b30fb83,Established session 0x34ede65503f0015 with negotiated timeout 20000 for client /10.10.34.11:49825,1
+625b5a5f,Established session 0x34ede65503f0016 with negotiated timeout 20000 for client /10.10.34.11:49860,1
+f05c24e6,Established session 0x34ede65503f0024 with negotiated timeout 20000 for client /10.10.34.11:50849,1
+892e314d,Established session 0x34ede65503f002d with negotiated timeout 20000 for client /10.10.34.11:51041,1
+85b392f4,Established session 0x34ede65503f0034 with negotiated timeout 20000 for client /10.10.34.11:51111,1
+7ff4dc14,Established session 0x34ede65503f003c with negotiated timeout 20000 for client /10.10.34.11:51285,1
+8338b20d,Established session 0x34ede65503f0042 with negotiated timeout 20000 for client /10.10.34.11:51399,1
+deefc554,Established session 0x34ede65503f0058 with negotiated timeout 20000 for client /10.10.34.11:51967,1
+bed9e6d8,Established session 0x34ede65503f0066 with negotiated timeout 20000 for client /10.10.34.11:52083,1
+11d648a0,Reading snapshot /var/lib/zookeeper/version-2/snapshot.300000000,2
+ff2e041f,"New election. My id =  3, proposed zxid=0x300000dcd",2
+c56d64a3,LEADING - LEADER ELECTION TOOK - 5278,1
+1d57dffc,Follower sid: 2 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@4e6dd138,1
+25b0ed53,Synchronizing with Follower sid: 2 maxCommittedLog=0x300000dcd minCommittedLog=0x300000bd9 peerLastZxid=0x300000dcd,1
+2c6392f1,Commiting zxid 0x400000000 from /10.10.34.13:2888 not first!,1
+f15dde5b,Have quorum of supporters; starting up and setting last processed zxid: 0x400000000,1
+afe7d78d,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@151a30e7,1
+3ee739c7,Synchronizing with Follower sid: 1 maxCommittedLog=0x300000dcd minCommittedLog=0x300000bd9 peerLastZxid=0x300000dcd,1
+fcf340ef,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x4 (n.peerEPoch), LOOKING (my state)",1
+a8c54ed9,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), FOLLOWING (n.state), 1 (n.sid), 0x4 (n.peerEPoch), LOOKING (my state)",1
+6eaf415c,"Notification: 3 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), FOLLOWING (n.state), 3 (n.sid), 0x4 (n.peerEPoch), FOLLOWING (my state)",1
+ca3d4353,"Notification: 2 (n.leader), 0x300000dcd (n.zxid), 0x5 (n.round), FOLLOWING (n.state), 1 (n.sid), 0x4 (n.peerEPoch), FOLLOWING (my state)",1
+1d70d753,FOLLOWING - LEADER ELECTION TOOK - 3064,1
+0ab78b87,Snapshotting: 0x500000000 to /var/lib/zookeeper/version-2/snapshot.500000000,1
+48bd150c,Established session 0x34edfaa9c220011 with negotiated timeout 20000 for client /10.10.34.11:53309,1
+c79e01ce,Established session 0x34edfaa9c220012 with negotiated timeout 20000 for client /10.10.34.11:53310,1
+017b0fb1,Established session 0x34edfaa9c220028 with negotiated timeout 20000 for client /10.10.34.11:55883,1
+19f724b4,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x5 (n.peerEPoch), FOLLOWING (my state)",1
+fe3760bf,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x5 (n.round), LOOKING (n.state), 1 (n.sid), 0x5 (n.peerEPoch), FOLLOWING (my state)",1
+efd91b6d,Reading snapshot /var/lib/zookeeper/version-2/snapshot.500000000,1
+e65f58af,"New election. My id =  3, proposed zxid=0x50000062e",2
+af144e55,"Notification: 3 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x5 (n.peerEPoch), LOOKING (my state)",1
+a3bc3fa6,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), FOLLOWING (n.state), 1 (n.sid), 0x5 (n.peerEPoch), LOOKING (my state)",1
+02369277,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LEADING (n.state), 2 (n.sid), 0x5 (n.peerEPoch), LOOKING (my state)",1
+7f4fb1de,FOLLOWING - LEADER ELECTION TOOK - 56,1
+5766f1ce,"Notification: 3 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0x6 (n.peerEPoch), LOOKING (my state)",1
+00ededc0,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), FOLLOWING (n.state), 1 (n.sid), 0x6 (n.peerEPoch), LOOKING (my state)",1
+5d02eb52,"Notification: 3 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), FOLLOWING (n.state), 3 (n.sid), 0x6 (n.peerEPoch), FOLLOWING (my state)",1
+7f53e71c,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), FOLLOWING (n.state), 1 (n.sid), 0x6 (n.peerEPoch), FOLLOWING (my state)",1
+9e138134,"Notification: 2 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), LEADING (n.state), 2 (n.sid), 0x6 (n.peerEPoch), FOLLOWING (my state)",1
+78acc404,FOLLOWING - LEADER ELECTION TOOK - 44,1
+9fc5952a,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), FOLLOWING (my state)",1
+4f584ced,"Notification: 1 (n.leader), 0x50000062e (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), FOLLOWING (my state)",1
+9e1f94f7,"Notification: 1 (n.leader), 0x700000000 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), FOLLOWING (my state)",2
+1d9cf271,Established session 0x34ee30a5c53000b with negotiated timeout 20000 for client /10.10.34.11:58926,1
+162f45f9,Established session 0x34ee30a5c53000c with negotiated timeout 20000 for client /10.10.34.11:58927,1
+3ab09557,Established session 0x34ee30a5c530018 with negotiated timeout 20000 for client /10.10.34.11:59186,1
+b24aeedc,Established session 0x34ee30a5c53001a with negotiated timeout 20000 for client /10.10.34.11:59315,1
+6ba5da50,Established session 0x34ee30a5c53002d with negotiated timeout 20000 for client /10.10.34.11:59377,1
+0e615cb0,"New election. My id =  3, proposed zxid=0x700000197",1
+1d0ea9b1,LEADING - LEADER ELECTION TOOK - 260,1
+b3aeb5cd,Follower sid: 2 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@9736e99,1
+7742a1ce,Synchronizing with Follower sid: 2 maxCommittedLog=0x700000197 minCommittedLog=0x70000013a peerLastZxid=0x700000197,1
+014315f8,Commiting zxid 0x800000000 from /10.10.34.13:2888 not first!,1
+715e774f,Have quorum of supporters; starting up and setting last processed zxid: 0x800000000,1
+06407fa8,"Notification: 1 (n.leader), 0x700000197 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), LEADING (my state)",1
+a9890c4f,"Notification: 3 (n.leader), 0x700000197 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x7 (n.peerEPoch), LEADING (my state)",1
+24a899bb,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@146e2667,1
+6546c5f6,Synchronizing with Follower sid: 1 maxCommittedLog=0x700000197 minCommittedLog=0x70000013a peerLastZxid=0x700000197,1
+a06c956c,Established session 0x34f0557885e0012 with negotiated timeout 20000 for client /10.10.34.11:33968,1
+4a857140,Established session 0x34f0557885e0013 with negotiated timeout 20000 for client /10.10.34.11:33969,1
+2cf2ad0c,"Expiring session 0x34f0557885e0012, timeout of 20000ms exceeded",1
+43b984ca,"Expiring session 0x34f0557885e0013, timeout of 20000ms exceeded",1
+63f7af8d,"Expiring session 0x24f0557806a0015, timeout of 20000ms exceeded",1
+28bb3e04,"Expiring session 0x24f0557806a0014, timeout of 20000ms exceeded",1
+248da739,"Expiring session 0x24f0557806a0017, timeout of 20000ms exceeded",1
+07b2d993,"Expiring session 0x14f05578bd80012, timeout of 20000ms exceeded",1
+714d3003,Established session 0x34f0557885e0019 with negotiated timeout 20000 for client /10.10.34.11:34305,1
+8bb40e27,"New election. My id =  3, proposed zxid=0x8000000bc",1
+40486aa3,LEADING - LEADER ELECTION TOOK - 290,1
+8ee35a76,Follower sid: 2 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@1afecda0,1
+260ac55f,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@4e6dd138,1
+aa6609bc,Synchronizing with Follower sid: 1 maxCommittedLog=0x8000000bc minCommittedLog=0x800000001 peerLastZxid=0x8000000bc,1
+edfd68b3,Synchronizing with Follower sid: 2 maxCommittedLog=0x8000000bc minCommittedLog=0x800000001 peerLastZxid=0x8000000bc,1
+753ce6f6,Commiting zxid 0x900000000 from /10.10.34.13:2888 not first!,1
+08623040,Have quorum of supporters; starting up and setting last processed zxid: 0x900000000,1
+8248b31a,"Expiring session 0x34f0557885e0019, timeout of 20000ms exceeded",1
+ca348680,"Expiring session 0x14f05578bd8001f, timeout of 20000ms exceeded",1
+bc223acc,"New election. My id =  3, proposed zxid=0x900000007",1
+358395f8,LEADING - LEADER ELECTION TOOK - 306,1
+5bad9fca,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@274c150e,1
+f3d0dcac,Synchronizing with Follower sid: 1 maxCommittedLog=0x900000007 minCommittedLog=0x900000001 peerLastZxid=0x900000007,1
+77369c1e,Commiting zxid 0xa00000000 from /10.10.34.13:2888 not first!,1
+66453d13,Have quorum of supporters; starting up and setting last processed zxid: 0xa00000000,1
+3a0783d6,Follower sid: 2 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@30b57ca1,1
+9bb1b786,Synchronizing with Follower sid: 2 maxCommittedLog=0x900000007 minCommittedLog=0x900000001 peerLastZxid=0x900000007,1
+9e9d6df2,"Expiring session 0x14f172340630000, timeout of 20000ms exceeded",1
+1a3d7faa,"Expiring session 0x14f172340630001, timeout of 20000ms exceeded",1
+bae2cf9f,"Expiring session 0x14f1724a6e80008, timeout of 20000ms exceeded",1
+a83be2fc,"Expiring session 0x24f1724b8af000b, timeout of 20000ms exceeded",1
+9075be25,Established session 0x34f1724a35e0010 with negotiated timeout 20000 for client /10.10.34.11:34800,1
+2f1e358c,"Expiring session 0x24f1724b8af0017, timeout of 20000ms exceeded",1
+4fad1b6d,"Expiring session 0x34f1724a35e0010, timeout of 20000ms exceeded",1
+c2ee8e02,Established session 0x34f1724a35e0012 with negotiated timeout 20000 for client /10.10.34.11:34811,1
+264b44fa,"Expiring session 0x14f1724a6e80015, timeout of 20000ms exceeded",1
+7bf8f5f7,"Expiring session 0x14f1724a6e80014, timeout of 20000ms exceeded",1
+a2b4d249,"Expiring session 0x24f1724b8af0019, timeout of 20000ms exceeded",1
+06297255,"Expiring session 0x34f1724a35e0012, timeout of 20000ms exceeded",1
+738262c0,"New election. My id =  3, proposed zxid=0xa0000009a",1
+d985af2e,"Notification: 3 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0xa (n.peerEPoch), LOOKING (my state)",1
+84bd5941,"Notification: 2 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), FOLLOWING (n.state), 1 (n.sid), 0xa (n.peerEPoch), LOOKING (my state)",1
+6cd1d9ab,"Notification: 2 (n.leader), 0xa0000009a (n.zxid), 0x1 (n.round), LEADING (n.state), 2 (n.sid), 0xa (n.peerEPoch), LOOKING (my state)",1
+e33423c5,Revalidating client: 0x14f3fdae8ba0013,1
+1847db9e,Revalidating client: 0x14f3fdae8ba0010,1
+4c8fbf01,Revalidating client: 0x14f3fdae8ba0012,1
+26dd20e4,"New election. My id =  3, proposed zxid=0xb0000007b",1
+896df9b7,Closed socket connection for client /10.10.34.13:57231 (no session established for client),1
+2620b68d,Closed socket connection for client /10.10.34.13:57232 (no session established for client),1
+c6f51d80,Closed socket connection for client /10.10.34.13:57233 (no session established for client),1
+10205812,Closed socket connection for client /10.10.34.13:57235 (no session established for client),1
+df988934,Closed socket connection for client /10.10.34.13:57238 (no session established for client),1
+6e6352bf,Closed socket connection for client /10.10.34.13:57240 (no session established for client),1
+78ef316e,Closed socket connection for client /10.10.34.13:57247 (no session established for client),1
+0de90152,Closed socket connection for client /10.10.34.13:57248 (no session established for client),1
+a93e070f,Closed socket connection for client /10.10.34.13:57250 (no session established for client),1
+33a895a4,Closed socket connection for client /10.10.34.13:57253 (no session established for client),1
+7a3c5048,Closed socket connection for client /10.10.34.13:57255 (no session established for client),1
+f483d0db,Closed socket connection for client /10.10.34.13:57262 (no session established for client),1
+2ea61919,Closed socket connection for client /10.10.34.13:57263 (no session established for client),1
+16c569c5,Closed socket connection for client /10.10.34.13:57264 (no session established for client),1
+ddd6b006,Closed socket connection for client /10.10.34.13:57269 (no session established for client),1
+087c03f0,Closed socket connection for client /10.10.34.13:57270 (no session established for client),1
+b3284c16,Closed socket connection for client /10.10.34.13:57277 (no session established for client),1
+be74c7f8,Closed socket connection for client /10.10.34.13:57278 (no session established for client),1
+96c311a0,Closed socket connection for client /10.10.34.13:57279 (no session established for client),1
+a069fd0d,Closed socket connection for client /10.10.34.13:57284 (no session established for client),1
+9ba7dbb6,Closed socket connection for client /10.10.34.13:57285 (no session established for client),1
+d20737a8,Closed socket connection for client /10.10.34.13:57293 (no session established for client),1
+8d0fc7cc,Closed socket connection for client /10.10.34.13:57294 (no session established for client),1
+2f00fdfe,Closed socket connection for client /10.10.34.13:57295 (no session established for client),1
+6a716c54,Closed socket connection for client /10.10.34.13:57298 (no session established for client),1
+01bd66bb,Closed socket connection for client /10.10.34.13:57299 (no session established for client),1
+b151e670,Closed socket connection for client /10.10.34.13:57309 (no session established for client),1
+e6536af3,Closed socket connection for client /10.10.34.13:57310 (no session established for client),1
+f1cf8a5c,Closed socket connection for client /10.10.34.13:57311 (no session established for client),1
+1b9f0aac,Closed socket connection for client /10.10.34.13:57318 (no session established for client),1
+d454c91b,Closed socket connection for client /10.10.34.13:57319 (no session established for client),1
+89db9df9,Closed socket connection for client /10.10.34.13:57322 (no session established for client),1
+5ec9b895,Closed socket connection for client /10.10.34.13:57325 (no session established for client),1
+8e0773c5,Closed socket connection for client /10.10.34.13:57326 (no session established for client),1
+218d5334,Closed socket connection for client /10.10.34.13:57333 (no session established for client),1
+cdf3544a,Closed socket connection for client /10.10.34.13:57334 (no session established for client),1
+018187a2,Closed socket connection for client /10.10.34.13:57337 (no session established for client),1
+ec7f0641,Closed socket connection for client /10.10.34.13:57340 (no session established for client),1
+09f6d845,Closed socket connection for client /10.10.34.13:57341 (no session established for client),1
+6f2dc719,Closed socket connection for client /10.10.34.13:57348 (no session established for client),1
+e906e66f,Closed socket connection for client /10.10.34.13:57349 (no session established for client),1
+8a5ca759,Closed socket connection for client /10.10.34.13:57353 (no session established for client),1
+130dfa4b,Closed socket connection for client /10.10.34.13:57355 (no session established for client),1
+be85b34c,Closed socket connection for client /10.10.34.13:57356 (no session established for client),1
+b5c1e878,Closed socket connection for client /10.10.34.13:57363 (no session established for client),1
+2fb77549,Closed socket connection for client /10.10.34.13:57364 (no session established for client),1
+d26bcdd7,Closed socket connection for client /10.10.34.13:57367 (no session established for client),1
+e99656ac,Closed socket connection for client /10.10.34.13:57370 (no session established for client),1
+82206353,Closed socket connection for client /10.10.34.13:57371 (no session established for client),1
+ec13913d,Closed socket connection for client /10.10.34.13:57378 (no session established for client),1
+d7b08d52,Closed socket connection for client /10.10.34.13:57379 (no session established for client),1
+a0fa06db,Closed socket connection for client /10.10.34.13:57382 (no session established for client),1
+432c93de,Closed socket connection for client /10.10.34.13:57385 (no session established for client),1
+86a82706,Closed socket connection for client /10.10.34.13:57386 (no session established for client),1
+5d726807,Closed socket connection for client /10.10.34.13:57393 (no session established for client),1
+25ba85b1,Closed socket connection for client /10.10.34.13:57394 (no session established for client),1
+7719ca56,Closed socket connection for client /10.10.34.13:57397 (no session established for client),1
+140775c7,Closed socket connection for client /10.10.34.13:57400 (no session established for client),1
+350d9f9c,Closed socket connection for client /10.10.34.13:57401 (no session established for client),1
+0fdb5001,Closed socket connection for client /10.10.34.16:34201 (no session established for client),1
+d3ccbfd4,Closed socket connection for client /10.10.34.18:46222 (no session established for client),1
+2efb1de5,Closed socket connection for client /10.10.34.14:48880 (no session established for client),1
+dcc4a53d,Closed socket connection for client /10.10.34.13:57408 (no session established for client),1
+88bc1ea0,Closed socket connection for client /10.10.34.26:53445 (no session established for client),1
+c626d1ab,Closed socket connection for client /10.10.34.13:57409 (no session established for client),1
+ff517159,Closed socket connection for client /10.10.34.13:57410 (no session established for client),1
+8f1bb128,FOLLOWING - LEADER ELECTION TOOK - 105748,1
+73599f7a,Getting a diff from the leader 0xb00000084,1
+5fbf04d2,Got zxid 0xc00000001 expected 0x1,1
+260f5a5e,"Notification: 2 (n.leader), 0xb00000084 (n.zxid), 0x2 (n.round), LOOKING (n.state), 1 (n.sid), 0xb (n.peerEPoch), FOLLOWING (my state)",1
+5d23ed52,"Notification: 2 (n.leader), 0xb00000084 (n.zxid), 0x2 (n.round), FOLLOWING (n.state), 1 (n.sid), 0xb (n.peerEPoch), FOLLOWING (my state)",11
+33e2afe2,Established session 0x34f4a63146b0039 with negotiated timeout 20000 for client /10.10.34.11:34620,1
+ed877c3d,Established session 0x34f4a63146b003a with negotiated timeout 20000 for client /10.10.34.11:34806,1
+c8840a84,Established session 0x34f4a63146b003b with negotiated timeout 20000 for client /10.10.34.11:35054,1
+35f23abb,"New election. My id =  3, proposed zxid=0xc0000018f",1
+aa9b1725,"Notification: 3 (n.leader), 0xc0000018f (n.zxid), 0x1 (n.round), LOOKING (n.state), 3 (n.sid), 0xc (n.peerEPoch), LOOKING (my state)",1
+84fa7995,"Notification: 2 (n.leader), 0xc0000018f (n.zxid), 0x1 (n.round), FOLLOWING (n.state), 1 (n.sid), 0xc (n.peerEPoch), LOOKING (my state)",1
+25cbfa63,"Notification: 2 (n.leader), 0xc0000018f (n.zxid), 0x1 (n.round), LEADING (n.state), 2 (n.sid), 0xc (n.peerEPoch), LOOKING (my state)",1
+b3b7f5af,FOLLOWING - LEADER ELECTION TOOK - 45,1
+c74ebe39,"New election. My id =  3, proposed zxid=0xd0000001b",2
+6f833a8b,LEADING - LEADER ELECTION TOOK - 254,1
+a920cc9f,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@25ecaa1f,1
+01e1abc5,Synchronizing with Follower sid: 1 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0xd0000001b,2
+57206c93,Commiting zxid 0xe00000000 from /10.10.34.13:2888 not first!,1
+0bbe94b8,Have quorum of supporters; starting up and setting last processed zxid: 0xe00000000,1
+1d3333f8,LEADING - LEADER ELECTION TOOK - 267,1
+9621970b,Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@296666f5,1
+47108a34,Commiting zxid 0xf00000000 from /10.10.34.13:2888 not first!,1
+652d75d1,Have quorum of supporters; starting up and setting last processed zxid: 0xf00000000,1
+4000ff42,"Notification: 2 (n.leader), 0xd0000001b (n.zxid), 0x1 (n.round), LOOKING (n.state), 2 (n.sid), 0xd (n.peerEPoch), LEADING (my state)",1
+759d8f85,"Notification: 3 (n.leader), 0xd0000001b (n.zxid), 0x3 (n.round), LOOKING (n.state), 2 (n.sid), 0xe (n.peerEPoch), LEADING (my state)",1
+41ea2fc1,Follower sid: 2 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@7761c32f,1
+a407eaae,Synchronizing with Follower sid: 2 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0xd0000001b,1
+38fa0347,Sending snapshot last zxid of peer is 0xd0000001b  zxid of leader is 0xf00000000sent zxid of db as 0xf00000000,1

@@ -1,0 +1,902 @@
+EventId,EventTemplate,Occurrences
+ed6e5e6f,"Registered signal handlers for [ TERM , HUP , INT ]",1
+5d9d9dda,"Changing view acls to : yarn , curi",2
+f2044476,"Changing * acls to : yarn , curi",2
+5c001588,"SecurityManager : authentication disabled ; ui acls disabled ; users with view permissions : Set ( yarn , curi ) ; users with modify permissions : Set ( yarn , curi )",2
+b923f8c3,Slf4jLogger started,1
+e99571c6,Starting remoting,1
+765b9bc3,Remoting started ; listening on addresses : [ akka.tcp : #spec# @mesos-slave-07 : 55904 ],1
+1ad54fa9,Successfully started service ' sparkExecutorActorSystem ' on port 55904.,1
+0c38ec37,Created local directory at #spec#,1
+69f3ba5e,MemoryStore started with capacity 17.7 #spec#,1
+77ae320d,Connecting to driver : spark : #spec# @ #spec#,1
+5a5c5838,Successfully registered with driver,1
+f61e69ee,Starting executor ID #spec# on host mesos-slave-07,1
+f0414fb9,Successfully started service ' #spec# ' on port 40984.,1
+03b4dddd,Server created on #spec#,1
+17f432d4,Trying to register BlockManager,1
+1c507e44,Registered BlockManager,1
+c66df153,Got assigned task #spec#,305
+779dffcb,Running task 0.0 in stage * ( TID * ),29
+20c9aa14,Running task 2.0 in stage * ( TID * ),29
+ff8d1f98,Running task 1.0 in stage * ( TID * ),28
+893bf41f,Running task 3.0 in stage 0.0 ( TID 3 ),1
+18463a16,Running task 4.0 in stage * ( TID * ),29
+5f76785d,Started reading broadcast variable #spec#,37
+e7178031,"Block broadcast_9_piece0 stored as bytes in memory ( estimated size 5.2 #spec# , free 5.2 #spec# )",1
+7e3fe3c5,Reading broadcast variable #spec# took #spec# ms,37
+ba513e1e,"Block broadcast_9 stored as values in memory ( estimated size 8.8 #spec# , free 14.0 #spec# )",1
+a53dc0ae,"Partition * not found , computing it",75
+07e1e309,Input split : hdfs : / #spec# #spec# : *,45
+dc9706c3,"Block broadcast_8_piece0 stored as bytes in memory ( estimated size 21.4 #spec# , free 35.4 #spec# )",1
+3eee7336,"Block broadcast_8 stored as values in memory ( estimated size 281.6 #spec# , free 317.0 #spec# )",1
+9adda605,"#spec# is deprecated. Instead , use #spec#",5
+625bbfec,"Block broadcast_0_piece0 stored as bytes in memory ( estimated size 93.0 #spec# , free 317.1 #spec# )",1
+cb0a676b,"Block broadcast_0 stored as values in memory ( estimated size 384.0 #spec# , free 317.5 #spec# )",1
+e4941dab,"Block broadcast_4_piece0 stored as bytes in memory ( estimated size 95.0 #spec# , free 317.6 #spec# )",1
+1658ac5b,"Block broadcast_4 stored as values in memory ( estimated size 384.0 #spec# , free 318.0 #spec# )",1
+bd9f76d4,"Block broadcast_3_piece0 stored as bytes in memory ( estimated size 152.0 #spec# , free 318.1 #spec# )",1
+9c02b738,"Block broadcast_3 stored as values in memory ( estimated size 384.0 #spec# , free 318.5 #spec# )",1
+5e565fe2,"Block broadcast_1_piece0 stored as bytes in memory ( estimated size 107.0 #spec# , free 318.6 #spec# )",1
+a330356f,"Block broadcast_1 stored as values in memory ( estimated size 384.0 #spec# , free 319.0 #spec# )",1
+bd0b7393,"Block broadcast_2_piece0 stored as bytes in memory ( estimated size 93.0 #spec# , free 319.0 #spec# )",1
+bfb05863,"Block broadcast_2 stored as values in memory ( estimated size 384.0 #spec# , free 319.4 #spec# )",1
+d85ca0b7,"Times : total = 1072 , boot = 856 , init = 210 , finish = #spec#",1
+13c1de00,"Times : total = 1114 , boot = 885 , init = 223 , finish = #spec#",1
+61009e8b,"Times : total = 1074 , boot = 869 , init = 199 , finish = #spec#",1
+073122be,"Times : total = 1078 , boot = 851 , init = 219 , finish = #spec#",1
+edbd5db4,"Times : total = 1077 , boot = 865 , init = 206 , finish = #spec#",1
+5aafe6bc,"Block rdd_2_2 stored as bytes in memory ( estimated size 850.0 #spec# , free 320.3 #spec# )",1
+d5a28600,"Block rdd_2_3 stored as bytes in memory ( estimated size 930.0 #spec# , free 321.2 #spec# )",1
+8fbc19c5,"Block rdd_2_1 stored as bytes in memory ( estimated size 935.0 #spec# , free 322.1 #spec# )",1
+637f1489,"Block rdd_2_0 stored as bytes in memory ( estimated size 913.0 #spec# , free 323.0 #spec# )",1
+edd8f237,"Block rdd_2_4 stored as bytes in memory ( estimated size 890.0 #spec# , free 323.8 #spec# )",1
+e419963f,"Times : total = 38 , boot = 11 , init = 27 , finish = #spec#",1
+4af563b3,"Times : total = 42 , boot = 12 , init = 30 , finish = #spec#",1
+31f59419,"Times : total = 41 , boot = 15 , init = 26 , finish = #spec#",1
+d2133af6,"Times : total = 40 , boot = 7 , init = 33 , finish = #spec#",1
+81aa7f60,"Times : total = 42 , boot = 13 , init = 28 , finish = #spec#",4
+81115e84,Finished task 3.0 in stage 0.0 ( TID 3 ) . #spec# bytes result sent to driver,1
+c0abf48c,Finished task 1.0 in stage 0.0 ( TID 1 ) . #spec# bytes result sent to driver,1
+43b892e1,Finished task 2.0 in stage 0.0 ( TID 2 ) . #spec# bytes result sent to driver,1
+c389e8ec,Finished task 4.0 in stage 0.0 ( TID 4 ) . #spec# bytes result sent to driver,1
+f4053d23,Finished task 0.0 in stage 0.0 ( TID 0 ) . #spec# bytes result sent to driver,1
+2f8bee35,Running task 3.0 in stage 1.0 ( TID 78 ),1
+17aaf681,"Block broadcast_10_piece0 stored as bytes in memory ( estimated size 5.8 #spec# , free 329.6 #spec# )",1
+9e03ad0a,"Block broadcast_10 stored as values in memory ( estimated size 9.6 #spec# , free 339.2 #spec# )",1
+2dee596b,Found block * locally,257
+5614ec5a,"Times : total = 42 , boot = -4131 , init = 4172 , finish = #spec#",1
+c39ca455,"Times : total = 41 , boot = -4122 , init = 4162 , finish = #spec#",1
+c5e8e024,"Times : total = 42 , boot = -4121 , init = 4162 , finish = #spec#",1
+9ef1577c,"Times : total = 42 , boot = -4138 , init = 4179 , finish = #spec#",1
+dcd9cc98,"Times : total = 42 , boot = -4134 , init = 4175 , finish = #spec#",1
+3a479c21,Finished task 4.0 in stage 1.0 ( TID 79 ) . #spec# bytes result sent to driver,1
+ae83afec,Finished task 1.0 in stage 1.0 ( TID 56 ) . #spec# bytes result sent to driver,1
+4d791c80,Finished task 0.0 in stage 1.0 ( TID 42 ) . #spec# bytes result sent to driver,1
+afeb0f0a,Finished task 3.0 in stage 1.0 ( TID 78 ) . #spec# bytes result sent to driver,1
+0c0505f9,Finished task 2.0 in stage 1.0 ( TID 69 ) . #spec# bytes result sent to driver,1
+16bf1c14,Running task 3.0 in stage 2.0 ( TID 118 ),1
+592a3338,"Block broadcast_11_piece0 stored as bytes in memory ( estimated size 5.4 #spec# , free 344.7 #spec# )",1
+a9c2170b,"Block broadcast_11 stored as values in memory ( estimated size 9.2 #spec# , free 353.9 #spec# )",1
+71d88cc7,"Times : total = 39 , boot = -147 , init = 186 , finish = #spec#",2
+91da5ac5,"Times : total = 41 , boot = -139 , init = 179 , finish = #spec#",1
+6ce305d2,"Times : total = 38 , boot = -156 , init = 194 , finish = #spec#",1
+a3b514bc,"Times : total = 39 , boot = -159 , init = 198 , finish = #spec#",1
+836c6687,Finished task 4.0 in stage 2.0 ( TID 119 ) . #spec# bytes result sent to driver,1
+11aeb435,Finished task 2.0 in stage 2.0 ( TID 112 ) . #spec# bytes result sent to driver,1
+8aabba4c,Finished task 3.0 in stage 2.0 ( TID 118 ) . #spec# bytes result sent to driver,1
+2792f93b,Finished task 1.0 in stage 2.0 ( TID 101 ) . #spec# bytes result sent to driver,1
+63571495,Finished task 0.0 in stage 2.0 ( TID 87 ) . #spec# bytes result sent to driver,1
+5c8c39b1,Running task 3.0 in stage 3.0 ( TID 158 ),1
+de65b235,"Block broadcast_12_piece0 stored as bytes in memory ( estimated size 5.6 #spec# , free 359.4 #spec# )",1
+4244065b,"Block broadcast_12 stored as values in memory ( estimated size 9.8 #spec# , free 369.3 #spec# )",1
+dc016507,"Times : total = 38 , boot = -170 , init = 208 , finish = #spec#",1
+3f7cbbc3,"Times : total = 41 , boot = -171 , init = 212 , finish = #spec#",1
+0964838d,"Times : total = 41 , boot = -160 , init = 200 , finish = #spec#",1
+f9663229,"Times : total = 38 , boot = -172 , init = 210 , finish = #spec#",1
+d8d88287,"Times : total = 40 , boot = -173 , init = 213 , finish = #spec#",1
+566686b6,"Block rdd_6_4 stored as bytes in memory ( estimated size 287.0 #spec# , free 369.5 #spec# )",1
+1e642322,"Block rdd_6_3 stored as bytes in memory ( estimated size 344.0 #spec# , free 369.9 #spec# )",1
+7eadc421,"Block rdd_6_1 stored as bytes in memory ( estimated size 330.0 #spec# , free 370.2 #spec# )",1
+61f0afc6,"Block rdd_6_2 stored as bytes in memory ( estimated size 252.0 #spec# , free 370.4 #spec# )",1
+19e6c870,"Block rdd_6_0 stored as bytes in memory ( estimated size 265.0 #spec# , free 370.7 #spec# )",1
+90f275e5,"Times : total = 38 , boot = 14 , init = 24 , finish = #spec#",2
+715973bb,"Times : total = 38 , boot = 12 , init = 26 , finish = #spec#",2
+ce84c323,"Times : total = 41 , boot = 19 , init = 22 , finish = #spec#",3
+f2850e21,Finished task 4.0 in stage 3.0 ( TID 159 ) . #spec# bytes result sent to driver,1
+c242b45e,"Times : total = 41 , boot = 16 , init = 25 , finish = #spec#",3
+ffbeada9,Finished task 3.0 in stage 3.0 ( TID 158 ) . #spec# bytes result sent to driver,1
+4b5b5ee1,"Times : total = 40 , boot = 5 , init = 35 , finish = #spec#",1
+263f0840,Finished task 1.0 in stage 3.0 ( TID 136 ) . #spec# bytes result sent to driver,1
+3cce4cbe,Finished task 2.0 in stage 3.0 ( TID 150 ) . #spec# bytes result sent to driver,1
+698fc643,Finished task 0.0 in stage 3.0 ( TID 122 ) . #spec# bytes result sent to driver,1
+031e449d,Running task 3.0 in stage 4.0 ( TID 198 ),1
+251bc773,"Block broadcast_13_piece0 stored as bytes in memory ( estimated size 5.7 #spec# , free 376.4 #spec# )",1
+369e962f,"Block broadcast_13 stored as values in memory ( estimated size 10.1 #spec# , free 386.5 #spec# )",1
+057c2bf4,"Times : total = 39 , boot = -141 , init = 180 , finish = #spec#",1
+c2f82394,"Times : total = 40 , boot = -129 , init = 169 , finish = #spec#",1
+97b04e6a,"Times : total = 41 , boot = -134 , init = 175 , finish = #spec#",1
+bb0f9b4b,"Times : total = 39 , boot = -123 , init = 162 , finish = #spec#",1
+4d47dcf3,"Times : total = 42 , boot = -125 , init = 166 , finish = #spec#",1
+6524dffb,Finished task 0.0 in stage 4.0 ( TID 171 ) . #spec# bytes result sent to driver,1
+cdeb64c0,Finished task 1.0 in stage 4.0 ( TID 185 ) . #spec# bytes result sent to driver,1
+1378e09e,Finished task 2.0 in stage 4.0 ( TID 195 ) . #spec# bytes result sent to driver,1
+e4fffe0c,Finished task 3.0 in stage 4.0 ( TID 198 ) . #spec# bytes result sent to driver,1
+2f8cc93a,Finished task 4.0 in stage 4.0 ( TID 199 ) . #spec# bytes result sent to driver,1
+f33961d4,Running task 3.0 in stage 5.0 ( TID 238 ),1
+eab1125d,"Block broadcast_14_piece0 stored as bytes in memory ( estimated size 5.8 #spec# , free 392.3 #spec# )",1
+629f5e89,"Block broadcast_14 stored as values in memory ( estimated size 9.6 #spec# , free 401.9 #spec# )",1
+4ffb19bd,"Times : total = 39 , boot = -85 , init = 123 , finish = #spec#",1
+c79fbb54,"Times : total = 40 , boot = -77 , init = 117 , finish = #spec#",1
+148eb322,"Times : total = 39 , boot = -81 , init = 119 , finish = #spec#",1
+1b162a5b,"Times : total = 40 , boot = -78 , init = 117 , finish = #spec#",1
+c8087786,"Times : total = 42 , boot = -79 , init = 120 , finish = #spec#",1
+3fb088d7,Finished task 0.0 in stage 5.0 ( TID 206 ) . #spec# bytes result sent to driver,1
+5dfee99e,Finished task 3.0 in stage 5.0 ( TID 238 ) . #spec# bytes result sent to driver,1
+a39ddcda,Finished task 2.0 in stage 5.0 ( TID 231 ) . #spec# bytes result sent to driver,1
+ae6610e2,Finished task 4.0 in stage 5.0 ( TID 239 ) . #spec# bytes result sent to driver,1
+9ffe336e,Finished task 1.0 in stage 5.0 ( TID 220 ) . #spec# bytes result sent to driver,1
+2e5eef26,Running task 3.0 in stage 6.0 ( TID 278 ),1
+f11f197a,"Block broadcast_15_piece0 stored as bytes in memory ( estimated size 5.4 #spec# , free 407.4 #spec# )",1
+71d72178,"Block broadcast_15 stored as values in memory ( estimated size 9.2 #spec# , free 416.6 #spec# )",1
+ac6f1acc,"Times : total = 39 , boot = -107 , init = 146 , finish = #spec#",1
+cf10f7aa,"Times : total = 41 , boot = -100 , init = 141 , finish = #spec#",1
+c227c0d1,"Times : total = 42 , boot = -99 , init = 141 , finish = #spec#",1
+04e36517,"Times : total = 39 , boot = -103 , init = 142 , finish = #spec#",2
+e3c50c8b,"Times : total = 42 , boot = -101 , init = 143 , finish = #spec#",1
+65ef247c,Finished task 0.0 in stage 6.0 ( TID 247 ) . #spec# bytes result sent to driver,1
+dd1daddb,Finished task 3.0 in stage 6.0 ( TID 278 ) . #spec# bytes result sent to driver,1
+b5f66fd7,Finished task 2.0 in stage 6.0 ( TID 273 ) . #spec# bytes result sent to driver,1
+e48ca442,Finished task 4.0 in stage 6.0 ( TID 279 ) . #spec# bytes result sent to driver,1
+10d183ae,Finished task 1.0 in stage 6.0 ( TID 261 ) . #spec# bytes result sent to driver,1
+9b8d1fce,Running task 3.0 in stage 7.0 ( TID 318 ),1
+2d9af9e2,"Block broadcast_16_piece0 stored as bytes in memory ( estimated size 5.6 #spec# , free 422.1 #spec# )",1
+0b24f578,"Block broadcast_16 stored as values in memory ( estimated size 9.8 #spec# , free 432.0 #spec# )",1
+5571a334,"Times : total = 39 , boot = -110 , init = 149 , finish = #spec#",1
+28202f9b,"Times : total = 39 , boot = -105 , init = 144 , finish = #spec#",1
+44d209ae,"Times : total = 42 , boot = -103 , init = 144 , finish = #spec#",1
+afa2e7e2,"Times : total = 41 , boot = -107 , init = 148 , finish = #spec#",2
+14c68d6e,"Times : total = 42 , boot = -107 , init = 148 , finish = #spec#",1
+9acd892c,"Block rdd_11_0 stored as bytes in memory ( estimated size 152.0 #spec# , free 432.1 #spec# )",1
+1854da05,"Block rdd_11_3 stored as bytes in memory ( estimated size 157.0 #spec# , free 432.3 #spec# )",1
+2525e274,"Block rdd_11_4 stored as bytes in memory ( estimated size 145.0 #spec# , free 432.4 #spec# )",1
+71d3f5aa,"Block rdd_11_2 stored as bytes in memory ( estimated size 199.0 #spec# , free 432.6 #spec# )",1
+dda17d2e,"Block rdd_11_1 stored as bytes in memory ( estimated size 160.0 #spec# , free 432.7 #spec# )",1
+a321e27d,"Times : total = 38 , boot = 17 , init = 21 , finish = #spec#",1
+52323eaa,"Times : total = 41 , boot = 28 , init = 13 , finish = #spec#",1
+0b98b899,"Times : total = 38 , boot = 18 , init = 20 , finish = #spec#",5
+dd65cbd0,"Times : total = 40 , boot = 19 , init = 21 , finish = #spec#",3
+3ce197c5,"Times : total = 41 , boot = 17 , init = 24 , finish = #spec#",3
+16519377,Finished task 0.0 in stage 7.0 ( TID 285 ) . #spec# bytes result sent to driver,1
+8f3a3374,Finished task 3.0 in stage 7.0 ( TID 318 ) . #spec# bytes result sent to driver,1
+3441a462,Finished task 4.0 in stage 7.0 ( TID 319 ) . #spec# bytes result sent to driver,1
+0ed7ae34,Finished task 1.0 in stage 7.0 ( TID 299 ) . #spec# bytes result sent to driver,1
+88d875dd,Finished task 2.0 in stage 7.0 ( TID 312 ) . #spec# bytes result sent to driver,1
+3c34981d,Running task 3.0 in stage 8.0 ( TID 358 ),1
+8bdb2f6f,"Block broadcast_17_piece0 stored as bytes in memory ( estimated size 5.7 #spec# , free 438.5 #spec# )",1
+e3647d3e,"Block broadcast_17 stored as values in memory ( estimated size 10.1 #spec# , free 448.6 #spec# )",1
+707aa355,"Times : total = 39 , boot = -109 , init = 148 , finish = #spec#",1
+713deb05,"Times : total = 41 , boot = -104 , init = 144 , finish = #spec#",1
+5de49693,"Times : total = 42 , boot = -107 , init = 149 , finish = #spec#",1
+131faa2c,Finished task 0.0 in stage 8.0 ( TID 321 ) . #spec# bytes result sent to driver,1
+4ab28de0,Finished task 2.0 in stage 8.0 ( TID 349 ) . #spec# bytes result sent to driver,1
+0d3e10a0,Finished task 4.0 in stage 8.0 ( TID 359 ) . #spec# bytes result sent to driver,1
+d4f56faf,Finished task 3.0 in stage 8.0 ( TID 358 ) . #spec# bytes result sent to driver,1
+6a70535b,Finished task 1.0 in stage 8.0 ( TID 335 ) . #spec# bytes result sent to driver,1
+5c9f2bdd,Running task 3.0 in stage 9.0 ( TID 398 ),1
+816f4ee4,"Block broadcast_18_piece0 stored as bytes in memory ( estimated size 5.8 #spec# , free 454.4 #spec# )",1
+b2752863,"Block broadcast_18 stored as values in memory ( estimated size 9.6 #spec# , free 464.0 #spec# )",1
+0970608c,"Times : total = 39 , boot = -73 , init = 111 , finish = #spec#",2
+7d574695,"Times : total = 40 , boot = -75 , init = 114 , finish = #spec#",2
+1e24c886,"Times : total = 41 , boot = -75 , init = 115 , finish = #spec#",1
+6d26b58a,"Times : total = 42 , boot = -67 , init = 108 , finish = #spec#",1
+9b332222,Finished task 0.0 in stage 9.0 ( TID 360 ) . #spec# bytes result sent to driver,1
+f3efdb05,Finished task 2.0 in stage 9.0 ( TID 388 ) . #spec# bytes result sent to driver,1
+3622fd7a,Finished task 3.0 in stage 9.0 ( TID 398 ) . #spec# bytes result sent to driver,1
+3d3c9dce,Finished task 1.0 in stage 9.0 ( TID 374 ) . #spec# bytes result sent to driver,1
+f13d002f,Finished task 4.0 in stage 9.0 ( TID 399 ) . #spec# bytes result sent to driver,1
+b1aaa87b,Running task 3.0 in stage 10.0 ( TID 438 ),1
+7ea5ba55,"Block broadcast_19_piece0 stored as bytes in memory ( estimated size 5.4 #spec# , free 469.4 #spec# )",1
+6882fef8,"Block broadcast_19 stored as values in memory ( estimated size 9.2 #spec# , free 478.6 #spec# )",1
+244fe6fd,"Times : total = 39 , boot = -124 , init = 163 , finish = #spec#",1
+5816f811,"Times : total = 38 , boot = -123 , init = 161 , finish = #spec#",1
+3dd4cc06,"Times : total = 41 , boot = -126 , init = 167 , finish = #spec#",1
+680b5d72,"Times : total = 40 , boot = -127 , init = 167 , finish = #spec#",1
+211341cb,"Times : total = 41 , boot = -115 , init = 155 , finish = #spec#",1
+f0e8c7af,Finished task 3.0 in stage 10.0 ( TID 438 ) . #spec# bytes result sent to driver,1
+2f5c879b,Finished task 0.0 in stage 10.0 ( TID 402 ) . #spec# bytes result sent to driver,1
+78babfd7,Finished task 4.0 in stage 10.0 ( TID 439 ) . #spec# bytes result sent to driver,1
+9f892627,Finished task 2.0 in stage 10.0 ( TID 430 ) . #spec# bytes result sent to driver,1
+4d3203ce,Finished task 1.0 in stage 10.0 ( TID 416 ) . #spec# bytes result sent to driver,1
+69b589f0,Running task 3.0 in stage 11.0 ( TID 478 ),1
+78eadcdd,"Block broadcast_20_piece0 stored as bytes in memory ( estimated size 5.5 #spec# , free 416.7 #spec# )",1
+840ca030,"Block broadcast_20 stored as values in memory ( estimated size 9.8 #spec# , free 411.6 #spec# )",1
+0a6de990,"Times : total = 40 , boot = -95 , init = 135 , finish = #spec#",3
+272bd6c4,"Times : total = 39 , boot = -96 , init = 135 , finish = #spec#",2
+7143ea8f,"Times : total = 42 , boot = -95 , init = 137 , finish = #spec#",1
+5ad6725e,"Times : total = 42 , boot = -97 , init = 139 , finish = #spec#",1
+4cbbcdee,"Times : total = 43 , boot = -85 , init = 127 , finish = #spec#",1
+3ca76ca7,"Block rdd_16_4 stored as bytes in memory ( estimated size 263.0 #spec# , free 386.4 #spec# )",1
+da222259,"Block rdd_16_0 stored as bytes in memory ( estimated size 191.0 #spec# , free 386.6 #spec# )",1
+bd79b766,"Block rdd_16_3 stored as bytes in memory ( estimated size 232.0 #spec# , free 386.8 #spec# )",1
+93b9f12b,"Block rdd_16_2 stored as bytes in memory ( estimated size 230.0 #spec# , free 387.0 #spec# )",1
+887d55eb,"Block rdd_16_1 stored as bytes in memory ( estimated size 351.0 #spec# , free 387.4 #spec# )",1
+6aeb5568,"Times : total = 39 , boot = 22 , init = 17 , finish = #spec#",1
+e540ffaf,"Times : total = 41 , boot = 20 , init = 21 , finish = #spec#",2
+4d247ce0,"Times : total = 40 , boot = 20 , init = 20 , finish = #spec#",3
+560086bf,Finished task 4.0 in stage 11.0 ( TID 479 ) . #spec# bytes result sent to driver,1
+ec6ac6d3,"Times : total = 40 , boot = 26 , init = 14 , finish = #spec#",2
+5e8de47f,Finished task 0.0 in stage 11.0 ( TID 450 ) . #spec# bytes result sent to driver,1
+e2fe742f,Finished task 3.0 in stage 11.0 ( TID 478 ) . #spec# bytes result sent to driver,1
+6b160a03,Finished task 2.0 in stage 11.0 ( TID 475 ) . #spec# bytes result sent to driver,1
+229e35b9,Finished task 1.0 in stage 11.0 ( TID 464 ) . #spec# bytes result sent to driver,1
+26e3d89c,Running task 3.0 in stage 12.0 ( TID 518 ),1
+79a0a8b0,"Block broadcast_21_piece0 stored as bytes in memory ( estimated size 5.7 #spec# , free 393.1 #spec# )",1
+efb2746f,"Block broadcast_21 stored as values in memory ( estimated size 10.1 #spec# , free 403.2 #spec# )",1
+2e3a6d09,"Times : total = 37 , boot = -162 , init = 199 , finish = #spec#",1
+04546cfb,"Times : total = 40 , boot = -157 , init = 197 , finish = #spec#",1
+e1a162ac,"Times : total = 39 , boot = -157 , init = 196 , finish = #spec#",1
+3093cda0,"Times : total = 38 , boot = -146 , init = 184 , finish = #spec#",1
+4bff8567,"Times : total = 40 , boot = -156 , init = 196 , finish = #spec#",1
+5ec4b28a,Finished task 0.0 in stage 12.0 ( TID 480 ) . #spec# bytes result sent to driver,1
+e5b1089d,Finished task 3.0 in stage 12.0 ( TID 518 ) . #spec# bytes result sent to driver,1
+a21a1e17,Finished task 4.0 in stage 12.0 ( TID 519 ) . #spec# bytes result sent to driver,1
+0be7ce37,Finished task 1.0 in stage 12.0 ( TID 494 ) . #spec# bytes result sent to driver,1
+a9c30b32,Finished task 2.0 in stage 12.0 ( TID 508 ) . #spec# bytes result sent to driver,1
+c3fb1d87,Running task 3.0 in stage 13.0 ( TID 558 ),1
+d09af2aa,"Block broadcast_22_piece0 stored as bytes in memory ( estimated size 5.8 #spec# , free 409.0 #spec# )",1
+94439538,"Block broadcast_22 stored as values in memory ( estimated size 9.6 #spec# , free 418.6 #spec# )",1
+7199ff02,"Times : total = 39 , boot = -76 , init = 114 , finish = #spec#",1
+1b37b3ca,"Times : total = 42 , boot = -73 , init = 114 , finish = #spec#",2
+f7e3cd16,"Times : total = 41 , boot = -67 , init = 107 , finish = #spec#",2
+b7709050,"Times : total = 40 , boot = -74 , init = 113 , finish = #spec#",1
+f0483bab,Finished task 0.0 in stage 13.0 ( TID 528 ) . #spec# bytes result sent to driver,1
+b7dfb365,Finished task 4.0 in stage 13.0 ( TID 559 ) . #spec# bytes result sent to driver,1
+944a568a,Finished task 2.0 in stage 13.0 ( TID 553 ) . #spec# bytes result sent to driver,1
+f38bad15,Finished task 1.0 in stage 13.0 ( TID 542 ) . #spec# bytes result sent to driver,1
+09c3fca1,Finished task 3.0 in stage 13.0 ( TID 558 ) . #spec# bytes result sent to driver,1
+2b6cc07b,Running task 3.0 in stage 14.0 ( TID 598 ),1
+d136742a,"Block broadcast_23_piece0 stored as bytes in memory ( estimated size 5.4 #spec# , free 378.2 #spec# )",1
+95d56f4c,"Block broadcast_23 stored as values in memory ( estimated size 9.2 #spec# , free 387.4 #spec# )",1
+8e8fb381,"Times : total = 39 , boot = -90 , init = 129 , finish = #spec#",2
+d076ae4d,"Times : total = 40 , boot = -93 , init = 133 , finish = #spec#",1
+59e66e1d,"Times : total = 38 , boot = -82 , init = 120 , finish = #spec#",1
+643e1388,"Times : total = 42 , boot = -92 , init = 133 , finish = #spec#",1
+acb837ec,Finished task 3.0 in stage 14.0 ( TID 598 ) . #spec# bytes result sent to driver,1
+a25ab46a,Finished task 2.0 in stage 14.0 ( TID 590 ) . #spec# bytes result sent to driver,1
+7e77f116,Finished task 0.0 in stage 14.0 ( TID 562 ) . #spec# bytes result sent to driver,1
+b76e8779,Finished task 4.0 in stage 14.0 ( TID 599 ) . #spec# bytes result sent to driver,1
+7c0de5ec,Finished task 1.0 in stage 14.0 ( TID 576 ) . #spec# bytes result sent to driver,1
+7cd363a6,Running task 3.0 in stage 15.0 ( TID 638 ),1
+cd35f45c,"Block broadcast_24_piece0 stored as bytes in memory ( estimated size 5.6 #spec# , free 393.0 #spec# )",1
+bdccd517,"Block broadcast_24 stored as values in memory ( estimated size 9.8 #spec# , free 402.8 #spec# )",1
+10122b5f,"Times : total = 41 , boot = -98 , init = 139 , finish = #spec#",1
+256d076d,"Times : total = 40 , boot = -99 , init = 139 , finish = #spec#",1
+2389f81f,"Block rdd_21_1 stored as bytes in memory ( estimated size 162.0 #spec# , free 403.0 #spec# )",1
+09e2295b,"Block rdd_21_4 stored as bytes in memory ( estimated size 200.0 #spec# , free 403.2 #spec# )",1
+33c8735c,"Block rdd_21_3 stored as bytes in memory ( estimated size 194.0 #spec# , free 403.4 #spec# )",1
+e86bbd22,"Block rdd_21_2 stored as bytes in memory ( estimated size 163.0 #spec# , free 403.5 #spec# )",1
+eec3557e,"Block rdd_21_0 stored as bytes in memory ( estimated size 244.0 #spec# , free 403.8 #spec# )",1
+4209e571,"Times : total = 38 , boot = 19 , init = 19 , finish = #spec#",2
+0bb50dc5,"Times : total = 39 , boot = 20 , init = 19 , finish = #spec#",2
+3164748b,"Times : total = 40 , boot = 17 , init = 23 , finish = #spec#",1
+1f389ae3,Finished task 1.0 in stage 15.0 ( TID 626 ) . #spec# bytes result sent to driver,1
+14acee37,"Times : total = 42 , boot = 18 , init = 24 , finish = #spec#",1
+fc89ffcf,Finished task 3.0 in stage 15.0 ( TID 638 ) . #spec# bytes result sent to driver,1
+83ec33fa,Finished task 4.0 in stage 15.0 ( TID 639 ) . #spec# bytes result sent to driver,1
+52e9f10d,Finished task 2.0 in stage 15.0 ( TID 636 ) . #spec# bytes result sent to driver,1
+1a760a81,Finished task 0.0 in stage 15.0 ( TID 612 ) . #spec# bytes result sent to driver,1
+b40456de,Running task 3.0 in stage 16.0 ( TID 678 ),1
+cb49090e,"Block broadcast_25_piece0 stored as bytes in memory ( estimated size 5.7 #spec# , free 409.5 #spec# )",1
+9851f9b4,"Block broadcast_25 stored as values in memory ( estimated size 10.1 #spec# , free 419.6 #spec# )",1
+fbc5ba89,"Times : total = 39 , boot = -104 , init = 143 , finish = #spec#",1
+4c8785bc,"Times : total = 41 , boot = -104 , init = 145 , finish = #spec#",1
+1ade7f88,"Times : total = 39 , boot = -106 , init = 145 , finish = #spec#",2
+a5414c74,"Times : total = 43 , boot = -104 , init = 146 , finish = #spec#",1
+5e739483,Finished task 2.0 in stage 16.0 ( TID 671 ) . #spec# bytes result sent to driver,1
+ee1f537b,Finished task 3.0 in stage 16.0 ( TID 678 ) . #spec# bytes result sent to driver,1
+3684446d,Finished task 4.0 in stage 16.0 ( TID 679 ) . #spec# bytes result sent to driver,1
+698fed66,Finished task 0.0 in stage 16.0 ( TID 643 ) . #spec# bytes result sent to driver,1
+18282980,Finished task 1.0 in stage 16.0 ( TID 657 ) . #spec# bytes result sent to driver,1
+901fc9ea,Running task 3.0 in stage 17.0 ( TID 718 ),1
+ca93f224,"Block broadcast_26_piece0 stored as bytes in memory ( estimated size 5.8 #spec# , free 379.9 #spec# )",1
+3760af91,"Block broadcast_26 stored as values in memory ( estimated size 9.7 #spec# , free 389.6 #spec# )",1
+51699ae9,"Times : total = 42 , boot = -69 , init = 110 , finish = #spec#",1
+e1dd5e62,"Times : total = 40 , boot = -71 , init = 110 , finish = #spec#",1
+b00c3166,"Times : total = 44 , boot = -72 , init = 115 , finish = #spec#",1
+bc87a4da,"Times : total = 42 , boot = -71 , init = 112 , finish = #spec#",1
+1532855a,Finished task 4.0 in stage 17.0 ( TID 719 ) . #spec# bytes result sent to driver,1
+4e0dcb34,Finished task 0.0 in stage 17.0 ( TID 692 ) . #spec# bytes result sent to driver,1
+cacc45c6,Finished task 2.0 in stage 17.0 ( TID 716 ) . #spec# bytes result sent to driver,1
+da13ead0,Finished task 3.0 in stage 17.0 ( TID 718 ) . #spec# bytes result sent to driver,1
+d3607edb,Finished task 1.0 in stage 17.0 ( TID 706 ) . #spec# bytes result sent to driver,1
+5aef5d4b,Running task 3.0 in stage 18.0 ( TID 758 ),1
+83873d46,"Block broadcast_27_piece0 stored as bytes in memory ( estimated size 5.4 #spec# , free 395.0 #spec# )",1
+98d6a200,"Block broadcast_27 stored as values in memory ( estimated size 9.2 #spec# , free 404.2 #spec# )",1
+904e39a9,"Times : total = 38 , boot = -77 , init = 115 , finish = #spec#",1
+a08a4c36,"Times : total = 40 , boot = -76 , init = 115 , finish = #spec#",1
+c5ee7e2c,"Times : total = 40 , boot = -75 , init = 115 , finish = #spec#",1
+a9715068,"Times : total = 42 , boot = -74 , init = 115 , finish = #spec#",3
+7a44cebd,Finished task 4.0 in stage 18.0 ( TID 759 ) . #spec# bytes result sent to driver,1
+fc29fae2,Finished task 0.0 in stage 18.0 ( TID 722 ) . #spec# bytes result sent to driver,1
+dc13fdb6,Finished task 3.0 in stage 18.0 ( TID 758 ) . #spec# bytes result sent to driver,1
+061f88e4,Finished task 1.0 in stage 18.0 ( TID 736 ) . #spec# bytes result sent to driver,1
+59224ddf,Finished task 2.0 in stage 18.0 ( TID 750 ) . #spec# bytes result sent to driver,1
+e488f470,Running task 3.0 in stage 19.0 ( TID 798 ),1
+9d1bd77b,"Block broadcast_28_piece0 stored as bytes in memory ( estimated size 5.6 #spec# , free 409.8 #spec# )",1
+091be1e2,"Block broadcast_28 stored as values in memory ( estimated size 9.8 #spec# , free 419.6 #spec# )",1
+b1ab789f,"Times : total = 40 , boot = -79 , init = 119 , finish = #spec#",1
+c94b8c9e,"Times : total = 41 , boot = -82 , init = 123 , finish = #spec#",2
+d509e70f,"Block rdd_26_0 stored as bytes in memory ( estimated size 16.0 #spec# , free 419.6 #spec# )",1
+20bd7865,"Block rdd_26_3 stored as bytes in memory ( estimated size 16.0 #spec# , free 419.6 #spec# )",1
+39ffeec1,"Block rdd_26_4 stored as bytes in memory ( estimated size 16.0 #spec# , free 419.6 #spec# )",1
+7e891cc6,"Times : total = 42 , boot = -66 , init = 107 , finish = #spec#",2
+522cfdce,"Block rdd_26_2 stored as bytes in memory ( estimated size 16.0 #spec# , free 419.7 #spec# )",1
+2164ab08,"Block rdd_26_1 stored as bytes in memory ( estimated size 16.0 #spec# , free 419.7 #spec# )",1
+4f7a4b51,"Times : total = 38 , boot = 23 , init = 15 , finish = #spec#",3
+a20b69b3,Finished task 0.0 in stage 19.0 ( TID 762 ) . #spec# bytes result sent to driver,1
+d0504c61,"Times : total = 41 , boot = 23 , init = 18 , finish = #spec#",2
+2dfb0590,Finished task 3.0 in stage 19.0 ( TID 798 ) . #spec# bytes result sent to driver,1
+0f97b0a1,Finished task 4.0 in stage 19.0 ( TID 799 ) . #spec# bytes result sent to driver,1
+042fedb1,"Times : total = 39 , boot = 18 , init = 21 , finish = #spec#",3
+1aecf597,Finished task 1.0 in stage 19.0 ( TID 776 ) . #spec# bytes result sent to driver,1
+e534464c,Finished task 2.0 in stage 19.0 ( TID 789 ) . #spec# bytes result sent to driver,1
+950522fe,Running task 3.0 in stage 20.0 ( TID 838 ),1
+c2258fcf,"Block broadcast_29_piece0 stored as bytes in memory ( estimated size 5.7 #spec# , free 379.5 #spec# )",1
+0b5fa58e,"Block broadcast_29 stored as values in memory ( estimated size 10.1 #spec# , free 374.2 #spec# )",1
+cd65b5fa,"Times : total = 38 , boot = -119 , init = 157 , finish = #spec#",2
+088bcf0a,"Times : total = 39 , boot = -126 , init = 165 , finish = #spec#",1
+1b0637e6,"Times : total = 40 , boot = -111 , init = 151 , finish = #spec#",1
+c09a9e1e,"Times : total = 41 , boot = -110 , init = 151 , finish = #spec#",1
+7dcd6c2b,Finished task 4.0 in stage 20.0 ( TID 839 ) . #spec# bytes result sent to driver,1
+6c7b300e,Finished task 3.0 in stage 20.0 ( TID 838 ) . #spec# bytes result sent to driver,1
+3d42a750,Finished task 0.0 in stage 20.0 ( TID 807 ) . #spec# bytes result sent to driver,1
+076b88bc,Finished task 1.0 in stage 20.0 ( TID 821 ) . #spec# bytes result sent to driver,1
+d27071d6,Finished task 2.0 in stage 20.0 ( TID 833 ) . #spec# bytes result sent to driver,1
+d494afdb,Running task 3.0 in stage 21.0 ( TID 878 ),1
+3e69bcb9,"Block broadcast_30_piece0 stored as bytes in memory ( estimated size 5.8 #spec# , free 380.0 #spec# )",1
+5d6ccb7e,"Block broadcast_30 stored as values in memory ( estimated size 9.7 #spec# , free 389.7 #spec# )",1
+117dfcb4,"Times : total = 38 , boot = -59 , init = 96 , finish = #spec#",1
+cab530de,"Times : total = 39 , boot = -59 , init = 98 , finish = #spec#",1
+bc2c55ff,"Times : total = 41 , boot = -59 , init = 100 , finish = #spec#",1
+9a705b7b,"Times : total = 41 , boot = -59 , init = 99 , finish = #spec#",1
+ceb8caeb,Finished task 0.0 in stage 21.0 ( TID 853 ) . #spec# bytes result sent to driver,1
+174df794,"Times : total = 41 , boot = -58 , init = 98 , finish = #spec#",1
+293585f2,Finished task 1.0 in stage 21.0 ( TID 867 ) . #spec# bytes result sent to driver,1
+d2b1e17b,Finished task 3.0 in stage 21.0 ( TID 878 ) . #spec# bytes result sent to driver,1
+69604a4e,Finished task 4.0 in stage 21.0 ( TID 879 ) . #spec# bytes result sent to driver,1
+061693b7,Finished task 2.0 in stage 21.0 ( TID 877 ) . #spec# bytes result sent to driver,1
+0e4547de,Running task 3.0 in stage 22.0 ( TID 918 ),1
+2a78aa0d,"Block broadcast_31_piece0 stored as bytes in memory ( estimated size 5.6 #spec# , free 395.3 #spec# )",1
+8a003d45,"Block broadcast_31 stored as values in memory ( estimated size 9.8 #spec# , free 405.1 #spec# )",1
+3ef382a1,"Times : total = 37 , boot = -88 , init = 125 , finish = #spec#",1
+df9c80e2,"Times : total = 39 , boot = -86 , init = 125 , finish = #spec#",3
+b0d51f80,"Block rdd_30_0 stored as bytes in memory ( estimated size 324.0 #spec# , free 405.4 #spec# )",1
+ba54b4f4,"Times : total = 41 , boot = -84 , init = 125 , finish = #spec#",1
+c90ff35d,"Times : total = 40 , boot = -85 , init = 125 , finish = #spec#",1
+f4920eb2,"Block rdd_30_1 stored as bytes in memory ( estimated size 165.0 #spec# , free 405.6 #spec# )",1
+35dd9ffd,"Block rdd_30_2 stored as bytes in memory ( estimated size 250.0 #spec# , free 405.8 #spec# )",1
+c0f5b080,"Block rdd_30_4 stored as bytes in memory ( estimated size 226.0 #spec# , free 406.0 #spec# )",1
+2e560f6b,"Block rdd_30_3 stored as bytes in memory ( estimated size 251.0 #spec# , free 406.3 #spec# )",1
+a881b3aa,"Times : total = 39 , boot = 21 , init = 18 , finish = #spec#",1
+61fcf665,Finished task 0.0 in stage 22.0 ( TID 886 ) . #spec# bytes result sent to driver,1
+bf046d47,"Times : total = 41 , boot = 18 , init = 23 , finish = #spec#",2
+afa6f61c,"Times : total = 40 , boot = 18 , init = 22 , finish = #spec#",2
+0758e3c0,Finished task 1.0 in stage 22.0 ( TID 900 ) . #spec# bytes result sent to driver,1
+a86f6701,Finished task 2.0 in stage 22.0 ( TID 912 ) . #spec# bytes result sent to driver,1
+4853ad9c,Finished task 4.0 in stage 22.0 ( TID 919 ) . #spec# bytes result sent to driver,1
+c449be7b,Finished task 3.0 in stage 22.0 ( TID 918 ) . #spec# bytes result sent to driver,1
+eebdff25,Running task 3.0 in stage 23.0 ( TID 958 ),1
+ffc7861c,"Block broadcast_32_piece0 stored as bytes in memory ( estimated size 5.7 #spec# , free 406.3 #spec# )",1
+9176f086,"Block broadcast_32 stored as values in memory ( estimated size 10.1 #spec# , free 400.4 #spec# )",1
+d6a7240d,"Times : total = 39 , boot = -134 , init = 173 , finish = #spec#",1
+ba197bf3,"Times : total = 40 , boot = -130 , init = 170 , finish = #spec#",1
+fa043ee5,"Times : total = 40 , boot = -132 , init = 172 , finish = #spec#",1
+52047db3,"Times : total = 42 , boot = -132 , init = 173 , finish = #spec#",1
+8c1aa881,"Times : total = 40 , boot = -129 , init = 168 , finish = #spec#",1
+5103df3d,Finished task 0.0 in stage 23.0 ( TID 926 ) . #spec# bytes result sent to driver,1
+75d880e0,Finished task 2.0 in stage 23.0 ( TID 951 ) . #spec# bytes result sent to driver,1
+62e794c9,Finished task 3.0 in stage 23.0 ( TID 958 ) . #spec# bytes result sent to driver,1
+e6b68949,Finished task 4.0 in stage 23.0 ( TID 959 ) . #spec# bytes result sent to driver,1
+89a6d029,Finished task 1.0 in stage 23.0 ( TID 940 ) . #spec# bytes result sent to driver,1
+7a8dc7ee,Running task 3.0 in stage 24.0 ( TID 1012 ),1
+ad11211d,"Block broadcast_33_piece0 stored as bytes in memory ( estimated size 29.5 #spec# , free 404.8 #spec# )",1
+a00d7875,"Block broadcast_33 stored as values in memory ( estimated size 82.1 #spec# , free 486.9 #spec# )",1
+39c7b5b5,File Output Committer Algorithm version is #spec#,30
+378deda6,"Times : total = 40 , boot = -340 , init = 380 , finish = #spec#",1
+042d9587,"Times : total = 40 , boot = -337 , init = 376 , finish = #spec#",1
+673afccc,"Times : total = 42 , boot = -343 , init = 384 , finish = #spec#",1
+093c1dfe,"Times : total = 39 , boot = -342 , init = 381 , finish = #spec#",1
+cd9731f4,"Times : total = 41 , boot = -343 , init = 384 , finish = #spec#",1
+43b7e114,Saved output of task ' * ' to hdfs : / #spec# #spec#,30
+c2c86350,attempt_201706092018_0024_m_000004_1026 : Committed,1
+c3ce915d,* : Committed,20
+666c6be8,attempt_201706092018_0024_m_000001_984 : Committed,1
+4a1992ab,Finished task 3.0 in stage 24.0 ( TID 1012 ) . #spec# bytes result sent to driver,1
+9d58a502,Finished task 4.0 in stage 24.0 ( TID 1026 ) . #spec# bytes result sent to driver,1
+bbfbf733,Finished task 1.0 in stage 24.0 ( TID 984 ) . #spec# bytes result sent to driver,1
+89f0b8d0,Finished task 2.0 in stage 24.0 ( TID 998 ) . #spec# bytes result sent to driver,1
+ba5cbaa5,Finished task 0.0 in stage 24.0 ( TID 970 ) . #spec# bytes result sent to driver,1
+35260d98,Running task 40.0 in stage 24.0 ( TID 1125 ),1
+2f291ecb,Running task 41.0 in stage 24.0 ( TID 1126 ),1
+7b51be58,Running task 42.0 in stage 24.0 ( TID 1127 ),1
+f31e52d8,Running task 43.0 in stage 24.0 ( TID 1128 ),1
+c5c73d33,Running task 44.0 in stage 24.0 ( TID 1129 ),1
+85ed5644,"Times : total = 39 , boot = -397 , init = 436 , finish = #spec#",1
+5d70705a,"Times : total = 38 , boot = -405 , init = 443 , finish = #spec#",1
+550cdbe3,"Times : total = 40 , boot = -400 , init = 440 , finish = #spec#",1
+cf75e510,"Times : total = 38 , boot = -390 , init = 428 , finish = #spec#",1
+dbc3786e,"Times : total = 41 , boot = -398 , init = 439 , finish = #spec#",1
+8726fd41,attempt_201706092018_0024_m_000041_1126 : Committed,1
+5013fccf,Finished task 44.0 in stage 24.0 ( TID 1129 ) . #spec# bytes result sent to driver,1
+c5ca2949,Finished task 43.0 in stage 24.0 ( TID 1128 ) . #spec# bytes result sent to driver,1
+9aac4f1d,Finished task 40.0 in stage 24.0 ( TID 1125 ) . #spec# bytes result sent to driver,1
+49025af5,Finished task 42.0 in stage 24.0 ( TID 1127 ) . #spec# bytes result sent to driver,1
+d1c81068,Finished task 41.0 in stage 24.0 ( TID 1126 ) . #spec# bytes result sent to driver,1
+5928316f,Running task 80.0 in stage 24.0 ( TID 1135 ),1
+147c95d6,Running task 81.0 in stage 24.0 ( TID 1136 ),1
+7e49d18c,Running task 82.0 in stage 24.0 ( TID 1137 ),1
+2fefffc3,Running task 83.0 in stage 24.0 ( TID 1138 ),1
+d50f62fd,Running task 84.0 in stage 24.0 ( TID 1141 ),1
+629fa47f,"Times : total = 37 , boot = -87 , init = 124 , finish = #spec#",1
+5dd06d59,"Times : total = 39 , boot = -79 , init = 118 , finish = #spec#",1
+cf75a883,"Times : total = 42 , boot = -81 , init = 122 , finish = #spec#",1
+31d6ae69,"Times : total = 41 , boot = -83 , init = 123 , finish = #spec#",1
+a12753b7,attempt_201706092018_0024_m_000083_1138 : Committed,1
+2d10741a,attempt_201706092018_0024_m_000084_1141 : Committed,1
+3ce8e41f,Finished task 83.0 in stage 24.0 ( TID 1138 ) . #spec# bytes result sent to driver,1
+14fc0045,Finished task 84.0 in stage 24.0 ( TID 1141 ) . #spec# bytes result sent to driver,1
+9f8e7cbe,Finished task 80.0 in stage 24.0 ( TID 1135 ) . #spec# bytes result sent to driver,1
+f851f194,Finished task 82.0 in stage 24.0 ( TID 1137 ) . #spec# bytes result sent to driver,1
+178e7eb7,Finished task 81.0 in stage 24.0 ( TID 1136 ) . #spec# bytes result sent to driver,1
+49df27a9,Running task 120.0 in stage 24.0 ( TID 1145 ),1
+1bb5f8c8,Running task 121.0 in stage 24.0 ( TID 1146 ),1
+5503aa5c,Running task 122.0 in stage 24.0 ( TID 1147 ),1
+a87a3125,Running task 123.0 in stage 24.0 ( TID 1150 ),1
+c48f52fa,Running task 124.0 in stage 24.0 ( TID 1151 ),1
+84c63874,"Times : total = 40 , boot = -82 , init = 122 , finish = #spec#",1
+81582263,attempt_201706092018_0024_m_000124_1151 : Committed,1
+6d708d76,Finished task 124.0 in stage 24.0 ( TID 1151 ) . #spec# bytes result sent to driver,1
+c9964402,Running task 160.0 in stage 24.0 ( TID 1155 ),1
+32f60428,"Times : total = 39 , boot = -102 , init = 141 , finish = #spec#",1
+ffb8a773,"Times : total = 38 , boot = -112 , init = 150 , finish = #spec#",1
+74ba618d,"Times : total = 40 , boot = -107 , init = 147 , finish = #spec#",1
+ce630b1b,"Times : total = 40 , boot = -116 , init = 156 , finish = #spec#",1
+e0e06dbc,attempt_201706092018_0024_m_000123_1150 : Committed,1
+54a6b5e7,Finished task 120.0 in stage 24.0 ( TID 1145 ) . #spec# bytes result sent to driver,1
+2703848f,Finished task 121.0 in stage 24.0 ( TID 1146 ) . #spec# bytes result sent to driver,1
+2b8263d8,Finished task 122.0 in stage 24.0 ( TID 1147 ) . #spec# bytes result sent to driver,1
+c6b278be,Finished task 123.0 in stage 24.0 ( TID 1150 ) . #spec# bytes result sent to driver,1
+ecede575,Running task 161.0 in stage 24.0 ( TID 1156 ),1
+b7b72333,Running task 162.0 in stage 24.0 ( TID 1157 ),1
+f3caa21e,Running task 163.0 in stage 24.0 ( TID 1158 ),1
+f4fbaa11,Running task 164.0 in stage 24.0 ( TID 1159 ),1
+a7740a20,"Times : total = 38 , boot = -62 , init = 100 , finish = #spec#",1
+e93662ff,Finished task 160.0 in stage 24.0 ( TID 1155 ) . #spec# bytes result sent to driver,1
+4acd37fe,"Times : total = 38 , boot = -45 , init = 83 , finish = #spec#",1
+d99c8ea0,"Times : total = 38 , boot = -37 , init = 75 , finish = #spec#",1
+4afce67c,attempt_201706092018_0024_m_000163_1158 : Committed,1
+91fb4f33,Finished task 163.0 in stage 24.0 ( TID 1158 ) . #spec# bytes result sent to driver,1
+88babfc4,Finished task 164.0 in stage 24.0 ( TID 1159 ) . #spec# bytes result sent to driver,1
+77e17914,"Times : total = 37 , boot = -54 , init = 91 , finish = #spec#",1
+7dc06062,"Times : total = 37 , boot = -62 , init = 99 , finish = #spec#",1
+22624f11,attempt_201706092018_0024_m_000161_1156 : Committed,1
+1fe3cf16,Finished task 162.0 in stage 24.0 ( TID 1157 ) . #spec# bytes result sent to driver,1
+bce2f428,Finished task 161.0 in stage 24.0 ( TID 1156 ) . #spec# bytes result sent to driver,1
+f1a17660,Running task 3.0 in stage 25.0 ( TID 1198 ),1
+0f6dff77,"Block broadcast_34_piece0 stored as bytes in memory ( estimated size 28.8 #spec# , free 515.7 #spec# )",1
+01b6aeb8,"Block broadcast_34 stored as values in memory ( estimated size 77.4 #spec# , free 593.1 #spec# )",1
+79add8d6,"Times : total = 38 , boot = -727 , init = 765 , finish = #spec#",1
+03667ad7,"Times : total = 41 , boot = -707 , init = 748 , finish = #spec#",1
+610fa067,"Times : total = 39 , boot = -700 , init = 739 , finish = #spec#",1
+14fc9dc1,"Times : total = 39 , boot = -690 , init = 729 , finish = #spec#",1
+2be146c7,"Times : total = 41 , boot = -699 , init = 740 , finish = #spec#",1
+71c03e04,Finished task 4.0 in stage 25.0 ( TID 1199 ) . #spec# bytes result sent to driver,1
+d1439641,attempt_201706092018_0025_m_000000_1166 : Committed,1
+1f94c58f,Finished task 3.0 in stage 25.0 ( TID 1198 ) . #spec# bytes result sent to driver,1
+9674007a,Finished task 0.0 in stage 25.0 ( TID 1166 ) . #spec# bytes result sent to driver,1
+5ee59e43,Finished task 2.0 in stage 25.0 ( TID 1194 ) . #spec# bytes result sent to driver,1
+c50eb13c,Finished task 1.0 in stage 25.0 ( TID 1180 ) . #spec# bytes result sent to driver,1
+977b4aff,Running task * in stage 26.0 ( TID * ),36
+ad362182,"Block broadcast_37_piece0 stored as bytes in memory ( estimated size 5.2 #spec# , free 569.5 #spec# )",1
+04cf071c,"Block broadcast_37 stored as values in memory ( estimated size 8.8 #spec# , free 500.9 #spec# )",1
+08271c55,"Block broadcast_36_piece0 stored as bytes in memory ( estimated size 21.4 #spec# , free 522.3 #spec# )",1
+edc938ce,"Block broadcast_36 stored as values in memory ( estimated size 281.6 #spec# , free 803.9 #spec# )",1
+c6938db4,"Times : total = 47 , boot = -8758 , init = 8800 , finish = #spec#",1
+2c15d6f3,"Block rdd_42_0 stored as bytes in memory ( estimated size 913.0 #spec# , free 804.8 #spec# )",1
+dcbd44cd,"Times : total = 55 , boot = -8764 , init = 8814 , finish = #spec#",1
+d73a2a2a,"Times : total = 55 , boot = -8768 , init = 8818 , finish = #spec#",1
+70307a5c,"Times : total = 59 , boot = -8772 , init = 8826 , finish = #spec#",1
+bea444cc,"Times : total = 60 , boot = -8772 , init = 8827 , finish = #spec#",1
+c5a0353d,"Block rdd_42_4 stored as bytes in memory ( estimated size 890.0 #spec# , free 805.7 #spec# )",1
+07497be5,"Block rdd_42_2 stored as bytes in memory ( estimated size 850.0 #spec# , free 806.5 #spec# )",1
+82e860c0,"Block rdd_42_1 stored as bytes in memory ( estimated size 935.0 #spec# , free 807.4 #spec# )",1
+f93607cd,"Block rdd_42_3 stored as bytes in memory ( estimated size 930.0 #spec# , free 808.4 #spec# )",1
+b3c82127,"Times : total = 42 , boot = 25 , init = 16 , finish = #spec#",1
+427588e2,Finished task 0.0 in stage 26.0 ( TID 1200 ) . #spec# bytes result sent to driver,1
+5b3f1602,"Times : total = 41 , boot = 21 , init = 20 , finish = #spec#",2
+b1c95640,"Times : total = 41 , boot = 20 , init = 20 , finish = #spec#",1
+1031e1fb,"Times : total = 42 , boot = 23 , init = 19 , finish = #spec#",1
+1757a47b,"Times : total = 42 , boot = 20 , init = 21 , finish = #spec#",2
+ed2f1430,Finished task 4.0 in stage 26.0 ( TID 1204 ) . #spec# bytes result sent to driver,1
+a7f4fd41,Finished task 2.0 in stage 26.0 ( TID 1202 ) . #spec# bytes result sent to driver,1
+4f7cb70f,Finished task 1.0 in stage 26.0 ( TID 1201 ) . #spec# bytes result sent to driver,1
+80e14253,Finished task 3.0 in stage 26.0 ( TID 1203 ) . #spec# bytes result sent to driver,1
+2156f383,"Times : total = 54 , boot = 21 , init = 28 , finish = #spec#",1
+3f8e5180,"Block rdd_42_5 stored as bytes in memory ( estimated size 930.0 #spec# , free 809.3 #spec# )",1
+bc1ebc5b,"Times : total = 57 , boot = 11 , init = 41 , finish = #spec#",1
+056f21f9,"Times : total = 53 , boot = 7 , init = 41 , finish = #spec#",1
+d413fa93,"Times : total = 58 , boot = 7 , init = 46 , finish = #spec#",1
+d9cbbe84,"Block rdd_42_6 stored as bytes in memory ( estimated size 559.0 #spec# , free 809.8 #spec# )",1
+fc7f9b26,"Block rdd_42_9 stored as bytes in memory ( estimated size 950.0 #spec# , free 810.7 #spec# )",1
+78f0fbfd,"Times : total = 65 , boot = 10 , init = 45 , finish = #spec#",1
+d10bc0ea,"Block rdd_42_8 stored as bytes in memory ( estimated size 869.0 #spec# , free 811.6 #spec# )",1
+f85d2ab1,"Block rdd_42_7 stored as bytes in memory ( estimated size 640.0 #spec# , free 812.2 #spec# )",1
+603f3d47,"Times : total = 45 , boot = 19 , init = 26 , finish = #spec#",1
+95ab16ad,Finished task 5.0 in stage 26.0 ( TID 1205 ) . #spec# bytes result sent to driver,1
+48e692cf,"Times : total = 41 , boot = 24 , init = 17 , finish = #spec#",1
+2c9ba1bc,Finished task 6.0 in stage 26.0 ( TID 1206 ) . #spec# bytes result sent to driver,1
+53c1c082,Finished task 9.0 in stage 26.0 ( TID 1209 ) . #spec# bytes result sent to driver,1
+b059e02b,Finished task 8.0 in stage 26.0 ( TID 1208 ) . #spec# bytes result sent to driver,1
+5e2e02c5,"Times : total = 42 , boot = 22 , init = 19 , finish = #spec#",4
+86cfda08,Finished task 7.0 in stage 26.0 ( TID 1207 ) . #spec# bytes result sent to driver,1
+15c75389,"Times : total = 48 , boot = 8 , init = 35 , finish = #spec#",1
+aad6b964,"Block rdd_42_10 stored as bytes in memory ( estimated size 948.0 #spec# , free 813.1 #spec# )",1
+ca766410,"Times : total = 48 , boot = 10 , init = 33 , finish = #spec#",1
+43774ca5,"Block rdd_42_11 stored as bytes in memory ( estimated size 920.0 #spec# , free 814.0 #spec# )",1
+39ea38aa,"Times : total = 51 , boot = 3 , init = 43 , finish = #spec#",1
+021156b0,"Block rdd_42_13 stored as bytes in memory ( estimated size 912.0 #spec# , free 814.9 #spec# )",1
+4c5bc437,"Times : total = 56 , boot = 10 , init = 40 , finish = #spec#",1
+7256f874,"Times : total = 58 , boot = 13 , init = 40 , finish = #spec#",1
+c7d8a0bf,"Block rdd_42_12 stored as bytes in memory ( estimated size 852.0 #spec# , free 815.8 #spec# )",1
+29170c98,"Block rdd_42_14 stored as bytes in memory ( estimated size 834.0 #spec# , free 816.6 #spec# )",1
+64bcc62a,"Times : total = 42 , boot = 17 , init = 24 , finish = #spec#",2
+5eda3fd9,Finished task 10.0 in stage 26.0 ( TID 1210 ) . #spec# bytes result sent to driver,1
+12effd26,"Times : total = 39 , boot = 20 , init = 18 , finish = #spec#",2
+770892b0,Finished task 11.0 in stage 26.0 ( TID 1211 ) . #spec# bytes result sent to driver,1
+079a7473,Finished task 13.0 in stage 26.0 ( TID 1213 ) . #spec# bytes result sent to driver,1
+dd4ba020,"Times : total = 40 , boot = 22 , init = 18 , finish = #spec#",1
+668971cf,"Times : total = 39 , boot = 24 , init = 14 , finish = #spec#",1
+ee466539,Finished task 12.0 in stage 26.0 ( TID 1212 ) . #spec# bytes result sent to driver,1
+21f1aa50,Finished task 14.0 in stage 26.0 ( TID 1214 ) . #spec# bytes result sent to driver,1
+efd2910e,"Times : total = 49 , boot = 16 , init = 28 , finish = #spec#",1
+22bb6d25,"Block rdd_42_15 stored as bytes in memory ( estimated size 913.0 #spec# , free 817.5 #spec# )",1
+79a1a719,"Times : total = 53 , boot = 14 , init = 34 , finish = #spec#",1
+a17dfa85,"Times : total = 52 , boot = 13 , init = 34 , finish = #spec#",1
+226fab6b,"Block rdd_42_16 stored as bytes in memory ( estimated size 748.0 #spec# , free 818.2 #spec# )",1
+b757db27,"Block rdd_42_17 stored as bytes in memory ( estimated size 836.0 #spec# , free 819.0 #spec# )",1
+c39600f6,"Times : total = 50 , boot = 7 , init = 38 , finish = #spec#",1
+34dd15c4,"Times : total = 52 , boot = 2 , init = 45 , finish = #spec#",1
+55113783,"Block rdd_42_19 stored as bytes in memory ( estimated size 920.0 #spec# , free 819.9 #spec# )",1
+42700e68,"Block rdd_42_18 stored as bytes in memory ( estimated size 955.0 #spec# , free 820.8 #spec# )",1
+a431ac29,"Times : total = 38 , boot = 16 , init = 22 , finish = #spec#",1
+97579267,Finished task 15.0 in stage 26.0 ( TID 1215 ) . #spec# bytes result sent to driver,1
+e9701b4b,"Times : total = 38 , boot = 24 , init = 14 , finish = #spec#",1
+f4f3513c,"Times : total = 43 , boot = 23 , init = 19 , finish = #spec#",1
+1c8e3cc9,Finished task 16.0 in stage 26.0 ( TID 1216 ) . #spec# bytes result sent to driver,1
+2be282e3,Finished task 17.0 in stage 26.0 ( TID 1217 ) . #spec# bytes result sent to driver,1
+d0374971,"Times : total = 38 , boot = 20 , init = 18 , finish = #spec#",1
+d1c9d9ec,Finished task 18.0 in stage 26.0 ( TID 1218 ) . #spec# bytes result sent to driver,1
+4e3709f6,Finished task 19.0 in stage 26.0 ( TID 1219 ) . #spec# bytes result sent to driver,1
+28bef587,"Times : total = 47 , boot = 5 , init = 37 , finish = #spec#",1
+de035695,"Block rdd_42_20 stored as bytes in memory ( estimated size 917.0 #spec# , free 821.7 #spec# )",1
+b8bbfbff,"Times : total = 53 , boot = 15 , init = 33 , finish = #spec#",1
+7cf6a5d5,"Times : total = 54 , boot = 17 , init = 32 , finish = #spec#",1
+d3ca1dde,"Block rdd_42_22 stored as bytes in memory ( estimated size 737.0 #spec# , free 822.5 #spec# )",1
+bff76cf4,"Block rdd_42_21 stored as bytes in memory ( estimated size 922.0 #spec# , free 823.4 #spec# )",1
+372650f3,"Times : total = 50 , boot = 4 , init = 41 , finish = #spec#",1
+7697690b,"Times : total = 54 , boot = 8 , init = 41 , finish = #spec#",1
+f2d5103c,"Block rdd_42_24 stored as bytes in memory ( estimated size 858.0 #spec# , free 824.2 #spec# )",1
+781968b3,"Times : total = 40 , boot = 13 , init = 26 , finish = #spec#",1
+1724e12a,"Block rdd_42_23 stored as bytes in memory ( estimated size 914.0 #spec# , free 825.1 #spec# )",1
+7953d9a3,Finished task 20.0 in stage 26.0 ( TID 1220 ) . #spec# bytes result sent to driver,1
+0c9a231f,"Times : total = 42 , boot = 26 , init = 16 , finish = #spec#",1
+d301b41a,"Times : total = 39 , boot = 23 , init = 16 , finish = #spec#",2
+eb563ea8,Finished task 22.0 in stage 26.0 ( TID 1222 ) . #spec# bytes result sent to driver,1
+e4eb4bf6,Finished task 21.0 in stage 26.0 ( TID 1221 ) . #spec# bytes result sent to driver,1
+62a8789f,"Times : total = 38 , boot = 21 , init = 17 , finish = #spec#",1
+7463f80a,"Times : total = 42 , boot = 20 , init = 22 , finish = #spec#",1
+d5660134,Finished task 23.0 in stage 26.0 ( TID 1223 ) . #spec# bytes result sent to driver,1
+9ad50057,Finished task 24.0 in stage 26.0 ( TID 1224 ) . #spec# bytes result sent to driver,1
+e47b1e51,"Times : total = 48 , boot = 5 , init = 38 , finish = #spec#",1
+c62ec98e,"Block rdd_42_25 stored as bytes in memory ( estimated size 950.0 #spec# , free 826.0 #spec# )",1
+7bdb3799,"Times : total = 52 , boot = 7 , init = 40 , finish = #spec#",2
+7e407ee6,"Times : total = 56 , boot = 7 , init = 44 , finish = #spec#",1
+0ea76e7b,"Block rdd_42_27 stored as bytes in memory ( estimated size 790.0 #spec# , free 826.8 #spec# )",1
+6d0e5c77,"Block rdd_42_26 stored as bytes in memory ( estimated size 872.0 #spec# , free 827.6 #spec# )",1
+6704555c,"Times : total = 54 , boot = 5 , init = 41 , finish = #spec#",1
+eacd401a,"Block rdd_42_28 stored as bytes in memory ( estimated size 901.0 #spec# , free 828.5 #spec# )",1
+0b920173,Finished task 25.0 in stage 26.0 ( TID 1225 ) . #spec# bytes result sent to driver,1
+3a502349,"Block rdd_42_29 stored as bytes in memory ( estimated size 901.0 #spec# , free 829.4 #spec# )",1
+3c2e218f,"Times : total = 38 , boot = 34 , init = 4 , finish = #spec#",1
+ba5712e0,"Times : total = 42 , boot = 24 , init = 17 , finish = #spec#",3
+3c372a84,Finished task 26.0 in stage 26.0 ( TID 1226 ) . #spec# bytes result sent to driver,1
+6e0fdd31,Finished task 27.0 in stage 26.0 ( TID 1227 ) . #spec# bytes result sent to driver,1
+b29109d5,Finished task 28.0 in stage 26.0 ( TID 1228 ) . #spec# bytes result sent to driver,1
+cd15185e,Finished task 29.0 in stage 26.0 ( TID 1229 ) . #spec# bytes result sent to driver,1
+6413d78c,"Times : total = 46 , boot = 16 , init = 25 , finish = #spec#",1
+aac06a46,"Block rdd_42_30 stored as bytes in memory ( estimated size 906.0 #spec# , free 830.3 #spec# )",1
+c6df9f19,"Times : total = 51 , boot = 12 , init = 34 , finish = #spec#",1
+63b59b03,"Times : total = 50 , boot = 3 , init = 42 , finish = #spec#",1
+f70d5718,"Block rdd_42_31 stored as bytes in memory ( estimated size 827.0 #spec# , free 831.1 #spec# )",1
+6916309d,"Block rdd_42_32 stored as bytes in memory ( estimated size 993.0 #spec# , free 832.1 #spec# )",1
+102e46f4,Finished task 30.0 in stage 26.0 ( TID 1230 ) . #spec# bytes result sent to driver,1
+bd3e7f8f,"Times : total = 50 , boot = 6 , init = 39 , finish = #spec#",1
+4654d232,"Times : total = 50 , boot = 2 , init = 43 , finish = #spec#",1
+ec2cdd52,"Block rdd_42_34 stored as bytes in memory ( estimated size 842.0 #spec# , free 832.9 #spec# )",1
+1b32b5f8,"Block rdd_42_33 stored as bytes in memory ( estimated size 869.0 #spec# , free 833.7 #spec# )",1
+d0fe06be,"Times : total = 42 , boot = 24 , init = 18 , finish = #spec#",1
+6191e673,Finished task 32.0 in stage 26.0 ( TID 1232 ) . #spec# bytes result sent to driver,1
+45a92146,Finished task 31.0 in stage 26.0 ( TID 1231 ) . #spec# bytes result sent to driver,1
+04642985,"Times : total = * , boot = 17 , init = 25 , finish = #spec#",2
+b58287b2,Finished task 34.0 in stage 26.0 ( TID 1234 ) . #spec# bytes result sent to driver,1
+d4c2e728,Finished task 33.0 in stage 26.0 ( TID 1233 ) . #spec# bytes result sent to driver,1
+8ecf2080,Running task 38.0 in stage * ( TID * ),3
+c4f0b70f,"Times : total = 47 , boot = 17 , init = 23 , finish = #spec#",1
+c78b6798,"Block rdd_42_35 stored as bytes in memory ( estimated size 917.0 #spec# , free 834.6 #spec# )",1
+86868729,"Times : total = 53 , boot = 8 , init = 40 , finish = #spec#",1
+480ac16a,"Times : total = 53 , boot = 12 , init = 36 , finish = #spec#",1
+e310ca3c,"Block rdd_42_37 stored as bytes in memory ( estimated size 939.0 #spec# , free 835.5 #spec# )",1
+2b2cd752,"Block rdd_42_36 stored as bytes in memory ( estimated size 912.0 #spec# , free 836.4 #spec# )",1
+fd07935c,"Times : total = 41 , boot = 9 , init = 31 , finish = #spec#",1
+c1ba9a19,Finished task 35.0 in stage 26.0 ( TID 1235 ) . #spec# bytes result sent to driver,1
+bb9eff21,"Times : total = 51 , boot = 8 , init = 38 , finish = #spec#",1
+5f50c40d,"Block rdd_42_38 stored as bytes in memory ( estimated size 974.0 #spec# , free 837.4 #spec# )",1
+d2628f0d,"Block rdd_42_39 stored as bytes in memory ( estimated size 877.0 #spec# , free 838.2 #spec# )",1
+14df02a0,"Times : total = 40 , boot = 24 , init = 16 , finish = #spec#",1
+e2a3f9d5,Finished task 36.0 in stage 26.0 ( TID 1236 ) . #spec# bytes result sent to driver,1
+58c30195,Finished task 37.0 in stage 26.0 ( TID 1237 ) . #spec# bytes result sent to driver,1
+19b6f9f8,"Times : total = 40 , boot = 13 , init = 27 , finish = #spec#",1
+bf8fe50a,Finished task 38.0 in stage 26.0 ( TID 1238 ) . #spec# bytes result sent to driver,1
+b5f10a5d,Finished task 39.0 in stage 26.0 ( TID 1239 ) . #spec# bytes result sent to driver,1
+64d3f213,Running task 3.0 in stage 27.0 ( TID 1243 ),1
+a33182fd,"Block broadcast_38_piece0 stored as bytes in memory ( estimated size 5.8 #spec# , free 844.0 #spec# )",1
+895be70d,"Block broadcast_38 stored as values in memory ( estimated size 9.6 #spec# , free 853.7 #spec# )",1
+dc6f0127,"Times : total = 39 , boot = -108 , init = 146 , finish = #spec#",1
+0d9951a0,"Times : total = 42 , boot = -77 , init = 118 , finish = #spec#",1
+f17be17e,Finished task 0.0 in stage 27.0 ( TID 1240 ) . #spec# bytes result sent to driver,1
+d292f234,"Times : total = 41 , boot = -71 , init = 111 , finish = #spec#",1
+40d037b1,"Times : total = 39 , boot = -64 , init = 102 , finish = #spec#",1
+4a17e910,Finished task 4.0 in stage 27.0 ( TID 1244 ) . #spec# bytes result sent to driver,1
+58632dea,Finished task 2.0 in stage 27.0 ( TID 1242 ) . #spec# bytes result sent to driver,1
+10a01592,Running task 5.0 in stage 27.0 ( TID 1245 ),1
+a3e1b93c,Finished task 3.0 in stage 27.0 ( TID 1243 ) . #spec# bytes result sent to driver,1
+c7d6dafb,Finished task 1.0 in stage 27.0 ( TID 1241 ) . #spec# bytes result sent to driver,1
+42d74953,Running task 6.0 in stage 27.0 ( TID 1246 ),1
+0db03193,Running task 7.0 in stage 27.0 ( TID 1247 ),1
+d3e2406b,Running task 8.0 in stage 27.0 ( TID 1248 ),1
+558ebb06,Running task 9.0 in stage 27.0 ( TID 1249 ),1
+97b49735,"Times : total = 40 , boot = 26 , init = 13 , finish = #spec#",1
+3560c3fc,Finished task 5.0 in stage 27.0 ( TID 1245 ) . #spec# bytes result sent to driver,1
+7845a85a,"Times : total = 40 , boot = 15 , init = 25 , finish = #spec#",3
+e338abda,Running task 10.0 in stage 27.0 ( TID 1250 ),1
+82d7db12,"Times : total = 43 , boot = 13 , init = 29 , finish = #spec#",1
+dc1da506,Finished task 8.0 in stage 27.0 ( TID 1248 ) . #spec# bytes result sent to driver,1
+14bdd777,Finished task 6.0 in stage 27.0 ( TID 1246 ) . #spec# bytes result sent to driver,1
+c3813eec,Finished task 7.0 in stage 27.0 ( TID 1247 ) . #spec# bytes result sent to driver,1
+85c96b1e,Finished task 9.0 in stage 27.0 ( TID 1249 ) . #spec# bytes result sent to driver,1
+b9ec7ce4,Running task 11.0 in stage 27.0 ( TID 1251 ),1
+f7a73924,Running task 12.0 in stage 27.0 ( TID 1252 ),1
+d44cb2e2,Running task 13.0 in stage 27.0 ( TID 1253 ),1
+7b69c549,Running task 14.0 in stage 27.0 ( TID 1254 ),1
+9bea0f80,"Times : total = 40 , boot = 14 , init = 25 , finish = #spec#",2
+207bd6c5,Finished task 10.0 in stage 27.0 ( TID 1250 ) . #spec# bytes result sent to driver,1
+12e6a4da,Running task 15.0 in stage 27.0 ( TID 1255 ),1
+dd50a62c,"Times : total = 39 , boot = 12 , init = 26 , finish = #spec#",1
+ce1f00cb,"Times : total = 40 , boot = 10 , init = 29 , finish = #spec#",1
+51268744,Finished task 11.0 in stage 27.0 ( TID 1251 ) . #spec# bytes result sent to driver,1
+55a54789,Finished task 12.0 in stage 27.0 ( TID 1252 ) . #spec# bytes result sent to driver,1
+417b7daa,"Times : total = 41 , boot = 11 , init = 29 , finish = #spec#",3
+7fd3d29a,Finished task 14.0 in stage 27.0 ( TID 1254 ) . #spec# bytes result sent to driver,1
+0ca7b00e,Running task 16.0 in stage 27.0 ( TID 1256 ),1
+f5021570,Finished task 13.0 in stage 27.0 ( TID 1253 ) . #spec# bytes result sent to driver,1
+410edb9e,Running task 17.0 in stage 27.0 ( TID 1257 ),1
+732d687b,Running task 18.0 in stage 27.0 ( TID 1258 ),1
+ed6454c5,Running task 19.0 in stage 27.0 ( TID 1259 ),1
+5183c5ac,"Times : total = 42 , boot = 19 , init = 22 , finish = #spec#",2
+f050b3ab,Finished task 15.0 in stage 27.0 ( TID 1255 ) . #spec# bytes result sent to driver,1
+c2bacb05,"Times : total = 39 , boot = 15 , init = 24 , finish = #spec#",2
+a57caf28,Running task 20.0 in stage 27.0 ( TID 1260 ),1
+12943b90,Finished task 16.0 in stage 27.0 ( TID 1256 ) . #spec# bytes result sent to driver,1
+ca7ed519,"Times : total = 40 , boot = 14 , init = 26 , finish = #spec#",2
+a73e33a4,"Times : total = 39 , boot = 13 , init = 25 , finish = #spec#",1
+d163e0e7,Running task 21.0 in stage 27.0 ( TID 1261 ),1
+4caa4caf,Finished task 19.0 in stage 27.0 ( TID 1259 ) . #spec# bytes result sent to driver,1
+e8403504,Finished task 17.0 in stage 27.0 ( TID 1257 ) . #spec# bytes result sent to driver,1
+6d893ccb,"Times : total = 42 , boot = 16 , init = 25 , finish = #spec#",4
+a4a0bc33,Finished task 18.0 in stage 27.0 ( TID 1258 ) . #spec# bytes result sent to driver,1
+456aa0e6,Running task 22.0 in stage 27.0 ( TID 1262 ),1
+5b3dcd5a,Running task 23.0 in stage 27.0 ( TID 1263 ),1
+beed1f16,Running task 24.0 in stage 27.0 ( TID 1264 ),1
+37c4806e,"Times : total = 40 , boot = 17 , init = 22 , finish = #spec#",1
+9a7dac86,Finished task 20.0 in stage 27.0 ( TID 1260 ) . #spec# bytes result sent to driver,1
+31597692,"Times : total = 41 , boot = 19 , init = 21 , finish = #spec#",3
+8e4239c1,Running task 25.0 in stage 27.0 ( TID 1265 ),1
+e0345a99,Finished task 21.0 in stage 27.0 ( TID 1261 ) . #spec# bytes result sent to driver,1
+1af10765,"Times : total = 41 , boot = 14 , init = 25 , finish = #spec#",1
+5f941020,Running task 26.0 in stage 27.0 ( TID 1266 ),1
+4db6c6dd,Finished task 22.0 in stage 27.0 ( TID 1262 ) . #spec# bytes result sent to driver,1
+9ec54d23,Finished task 24.0 in stage 27.0 ( TID 1264 ) . #spec# bytes result sent to driver,1
+78da4ae8,Finished task 23.0 in stage 27.0 ( TID 1263 ) . #spec# bytes result sent to driver,1
+220656d3,Running task 27.0 in stage 27.0 ( TID 1267 ),1
+07555275,Running task 28.0 in stage 27.0 ( TID 1268 ),1
+bd825180,Running task 29.0 in stage 27.0 ( TID 1269 ),1
+98b77e18,"Times : total = 42 , boot = 14 , init = 27 , finish = #spec#",1
+754373e1,"Times : total = 41 , boot = 35 , init = 5 , finish = #spec#",1
+3fc04eff,"Times : total = 41 , boot = 34 , init = 6 , finish = #spec#",1
+0c664a2b,"Times : total = 42 , boot = 34 , init = 7 , finish = #spec#",1
+d2f423e2,Finished task 27.0 in stage 27.0 ( TID 1267 ) . #spec# bytes result sent to driver,1
+693c7950,Finished task 28.0 in stage 27.0 ( TID 1268 ) . #spec# bytes result sent to driver,1
+83556b17,Finished task 26.0 in stage 27.0 ( TID 1266 ) . #spec# bytes result sent to driver,1
+821999d6,Finished task 25.0 in stage 27.0 ( TID 1265 ) . #spec# bytes result sent to driver,1
+8b6facce,Running task 30.0 in stage 27.0 ( TID 1270 ),1
+6930bdea,Running task 31.0 in stage 27.0 ( TID 1271 ),1
+d86a94f2,Running task 32.0 in stage 27.0 ( TID 1272 ),1
+3723c844,Running task 33.0 in stage 27.0 ( TID 1273 ),1
+d76add3e,"Times : total = 108 , boot = 28 , init = 79 , finish = #spec#",1
+9ec417c4,Finished task 29.0 in stage 27.0 ( TID 1269 ) . #spec# bytes result sent to driver,1
+e417e4c3,Running task 34.0 in stage 27.0 ( TID 1274 ),1
+a134fd32,"Times : total = 40 , boot = -27 , init = 66 , finish = #spec#",1
+c5cb3cfc,Finished task 31.0 in stage 27.0 ( TID 1271 ) . #spec# bytes result sent to driver,1
+c1cb191d,"Times : total = 42 , boot = -28 , init = 69 , finish = #spec#",1
+4773135a,"Times : total = 41 , boot = -24 , init = 64 , finish = #spec#",1
+00d973d5,"Times : total = 41 , boot = -15 , init = 55 , finish = #spec#",1
+7c4339f2,Finished task 32.0 in stage 27.0 ( TID 1272 ) . #spec# bytes result sent to driver,1
+7c673de0,Finished task 33.0 in stage 27.0 ( TID 1273 ) . #spec# bytes result sent to driver,1
+de3b3b16,Running task 35.0 in stage 27.0 ( TID 1275 ),1
+8b51e008,Finished task 30.0 in stage 27.0 ( TID 1270 ) . #spec# bytes result sent to driver,1
+0269a8fc,Running task 36.0 in stage 27.0 ( TID 1276 ),1
+6c24eb28,Running task 37.0 in stage 27.0 ( TID 1277 ),1
+2b046b0a,Finished task 34.0 in stage 27.0 ( TID 1274 ) . #spec# bytes result sent to driver,1
+abc5ae7d,Running task 39.0 in stage 27.0 ( TID 1279 ),1
+483766ed,"Times : total = 41 , boot = 31 , init = 9 , finish = #spec#",1
+ab0ee4f8,"Times : total = 39 , boot = 27 , init = 11 , finish = #spec#",1
+f40ff3b5,Finished task 35.0 in stage 27.0 ( TID 1275 ) . #spec# bytes result sent to driver,1
+51a1374f,"Times : total = 40 , boot = 20 , init = 19 , finish = #spec#",3
+6e813930,Finished task 38.0 in stage 27.0 ( TID 1278 ) . #spec# bytes result sent to driver,1
+b0e19926,"Times : total = 42 , boot = 27 , init = 14 , finish = #spec#",1
+6666fedd,Finished task 37.0 in stage 27.0 ( TID 1277 ) . #spec# bytes result sent to driver,1
+9eccc9eb,Finished task 36.0 in stage 27.0 ( TID 1276 ) . #spec# bytes result sent to driver,1
+37afbc94,"Times : total = 39 , boot = 17 , init = 21 , finish = #spec#",1
+7e7bdca5,Finished task 39.0 in stage 27.0 ( TID 1279 ) . #spec# bytes result sent to driver,1
+c9fcabf3,Running task 3.0 in stage 28.0 ( TID 1283 ),1
+c8a84585,"Block broadcast_39_piece0 stored as bytes in memory ( estimated size 5.4 #spec# , free 859.1 #spec# )",1
+774cbbc6,"Block broadcast_39 stored as values in memory ( estimated size 9.2 #spec# , free 868.3 #spec# )",1
+449f3e82,"Times : total = 39 , boot = -790 , init = 829 , finish = #spec#",1
+426bea19,"Times : total = 38 , boot = -784 , init = 822 , finish = #spec#",1
+5af42410,"Times : total = 39 , boot = -784 , init = 823 , finish = #spec#",1
+9f28e199,Finished task 4.0 in stage 28.0 ( TID 1284 ) . #spec# bytes result sent to driver,1
+580f19f7,"Times : total = 41 , boot = -768 , init = 809 , finish = #spec#",1
+61b045fb,Finished task 2.0 in stage 28.0 ( TID 1282 ) . #spec# bytes result sent to driver,1
+707b41e2,Finished task 3.0 in stage 28.0 ( TID 1283 ) . #spec# bytes result sent to driver,1
+c13390a6,"Times : total = 49 , boot = -793 , init = 841 , finish = #spec#",1
+929c7734,Running task 5.0 in stage 28.0 ( TID 1285 ),1
+82e7a103,Finished task 0.0 in stage 28.0 ( TID 1280 ) . #spec# bytes result sent to driver,1
+08afa513,Running task 6.0 in stage 28.0 ( TID 1286 ),1
+e4bcd1c5,Finished task 1.0 in stage 28.0 ( TID 1281 ) . #spec# bytes result sent to driver,1
+69bb1604,Running task 7.0 in stage 28.0 ( TID 1287 ),1
+9845b650,Running task 8.0 in stage 28.0 ( TID 1288 ),1
+c84d5918,Running task 9.0 in stage 28.0 ( TID 1289 ),1
+202f27ad,"Times : total = 40 , boot = 16 , init = 24 , finish = #spec#",1
+a1df13f7,Finished task 6.0 in stage 28.0 ( TID 1286 ) . #spec# bytes result sent to driver,1
+331b9fac,Finished task 5.0 in stage 28.0 ( TID 1285 ) . #spec# bytes result sent to driver,1
+f968f395,"Times : total = 42 , boot = 13 , init = 29 , finish = #spec#",1
+0b9e7801,Finished task 7.0 in stage 28.0 ( TID 1287 ) . #spec# bytes result sent to driver,1
+433bdfe8,Running task 10.0 in stage 28.0 ( TID 1290 ),1
+37fe5977,Running task 11.0 in stage 28.0 ( TID 1291 ),1
+1f961a2b,Finished task 9.0 in stage 28.0 ( TID 1289 ) . #spec# bytes result sent to driver,1
+fdd8d5d2,Finished task 8.0 in stage 28.0 ( TID 1288 ) . #spec# bytes result sent to driver,1
+3eea344a,Running task 12.0 in stage 28.0 ( TID 1292 ),1
+b28fdebb,Running task 13.0 in stage 28.0 ( TID 1293 ),1
+714f1519,Running task 14.0 in stage 28.0 ( TID 1294 ),1
+aec81610,"Times : total = 40 , boot = 21 , init = 19 , finish = #spec#",1
+cecfe52f,"Times : total = 39 , boot = 19 , init = 20 , finish = #spec#",1
+ae519885,Finished task 10.0 in stage 28.0 ( TID 1290 ) . #spec# bytes result sent to driver,1
+9849257b,Finished task 12.0 in stage 28.0 ( TID 1292 ) . #spec# bytes result sent to driver,1
+46e94a72,Running task 15.0 in stage 28.0 ( TID 1295 ),1
+bc3052d8,Finished task 11.0 in stage 28.0 ( TID 1291 ) . #spec# bytes result sent to driver,1
+a157c635,Running task 16.0 in stage 28.0 ( TID 1296 ),1
+66cfdfbc,"Times : total = 41 , boot = 12 , init = 28 , finish = #spec#",1
+858b8ec3,Running task 17.0 in stage 28.0 ( TID 1297 ),1
+21136547,Finished task 14.0 in stage 28.0 ( TID 1294 ) . #spec# bytes result sent to driver,1
+82610efb,Finished task 13.0 in stage 28.0 ( TID 1293 ) . #spec# bytes result sent to driver,1
+508b6042,Running task 18.0 in stage 28.0 ( TID 1298 ),1
+23680931,Running task 19.0 in stage 28.0 ( TID 1299 ),1
+9f4797e4,Finished task 15.0 in stage 28.0 ( TID 1295 ) . #spec# bytes result sent to driver,1
+ba22371a,Finished task 16.0 in stage 28.0 ( TID 1296 ) . #spec# bytes result sent to driver,1
+52c5c310,Finished task 17.0 in stage 28.0 ( TID 1297 ) . #spec# bytes result sent to driver,1
+b5e4911c,Running task 20.0 in stage 28.0 ( TID 1300 ),1
+f27f9985,Running task 21.0 in stage 28.0 ( TID 1301 ),1
+73c60ca6,Running task 22.0 in stage 28.0 ( TID 1302 ),1
+f28d5ab4,Finished task 18.0 in stage 28.0 ( TID 1298 ) . #spec# bytes result sent to driver,1
+0fb26647,Finished task 19.0 in stage 28.0 ( TID 1299 ) . #spec# bytes result sent to driver,1
+46d7812a,Running task 23.0 in stage 28.0 ( TID 1303 ),1
+2e475627,Running task 24.0 in stage 28.0 ( TID 1304 ),1
+52572f64,Finished task 20.0 in stage 28.0 ( TID 1300 ) . #spec# bytes result sent to driver,1
+0d680dd0,Finished task 21.0 in stage 28.0 ( TID 1301 ) . #spec# bytes result sent to driver,1
+b1b9cfc6,"Times : total = 42 , boot = 14 , init = 28 , finish = #spec#",1
+3bebbb5d,Running task 25.0 in stage 28.0 ( TID 1305 ),1
+6fb84b66,Finished task 22.0 in stage 28.0 ( TID 1302 ) . #spec# bytes result sent to driver,1
+f280f037,Running task 26.0 in stage 28.0 ( TID 1306 ),1
+b88b5034,"Times : total = 39 , boot = 15 , init = 23 , finish = #spec#",2
+0481ab46,Running task 27.0 in stage 28.0 ( TID 1307 ),1
+88601b85,Finished task 24.0 in stage 28.0 ( TID 1304 ) . #spec# bytes result sent to driver,1
+772100a4,"Times : total = 43 , boot = 15 , init = 27 , finish = #spec#",3
+4924238f,Finished task 23.0 in stage 28.0 ( TID 1303 ) . #spec# bytes result sent to driver,1
+4a32289e,Running task 28.0 in stage 28.0 ( TID 1308 ),1
+2e61e82c,Running task 29.0 in stage 28.0 ( TID 1309 ),1
+5b27fad3,"Times : total = 41 , boot = 17 , init = 23 , finish = #spec#",1
+634c8e72,Finished task 25.0 in stage 28.0 ( TID 1305 ) . #spec# bytes result sent to driver,1
+7d6859bd,Finished task 26.0 in stage 28.0 ( TID 1306 ) . #spec# bytes result sent to driver,1
+21157304,"Times : total = 40 , boot = 27 , init = 13 , finish = #spec#",1
+98de1e7c,Running task 30.0 in stage 28.0 ( TID 1310 ),1
+855d4f81,Running task 31.0 in stage 28.0 ( TID 1311 ),1
+f9e836a6,Finished task 27.0 in stage 28.0 ( TID 1307 ) . #spec# bytes result sent to driver,1
+40f32165,Finished task 28.0 in stage 28.0 ( TID 1308 ) . #spec# bytes result sent to driver,1
+aceaa2aa,Running task 32.0 in stage 28.0 ( TID 1312 ),1
+df998722,Running task 33.0 in stage 28.0 ( TID 1313 ),1
+2a0e73ca,Finished task 29.0 in stage 28.0 ( TID 1309 ) . #spec# bytes result sent to driver,1
+82cecbc8,Running task 34.0 in stage 28.0 ( TID 1314 ),1
+b16bdf92,Finished task 30.0 in stage 28.0 ( TID 1310 ) . #spec# bytes result sent to driver,1
+534e3c1a,Finished task 31.0 in stage 28.0 ( TID 1311 ) . #spec# bytes result sent to driver,1
+db0af627,Running task 35.0 in stage 28.0 ( TID 1315 ),1
+12827031,Running task 36.0 in stage 28.0 ( TID 1316 ),1
+7563bd15,Finished task 32.0 in stage 28.0 ( TID 1312 ) . #spec# bytes result sent to driver,1
+23b92f6a,Finished task 33.0 in stage 28.0 ( TID 1313 ) . #spec# bytes result sent to driver,1
+8704c560,Running task 37.0 in stage 28.0 ( TID 1317 ),1
+2aa345fc,Finished task 34.0 in stage 28.0 ( TID 1314 ) . #spec# bytes result sent to driver,1
+9e4f132c,Running task 39.0 in stage 28.0 ( TID 1319 ),1
+420df816,Finished task 35.0 in stage 28.0 ( TID 1315 ) . #spec# bytes result sent to driver,1
+1ab0ae9b,Finished task 36.0 in stage 28.0 ( TID 1316 ) . #spec# bytes result sent to driver,1
+b14a7219,Finished task 37.0 in stage 28.0 ( TID 1317 ) . #spec# bytes result sent to driver,1
+c15d85fc,Finished task 38.0 in stage 28.0 ( TID 1318 ) . #spec# bytes result sent to driver,1
+5c61cb04,Finished task 39.0 in stage 28.0 ( TID 1319 ) . #spec# bytes result sent to driver,1
+c8db1221,Running task * in stage 29.0 ( TID * ),35
+4b9a4786,"Block broadcast_40_piece0 stored as bytes in memory ( estimated size 6.0 #spec# , free 874.3 #spec# )",1
+9cd4c2a4,"Block broadcast_40 stored as values in memory ( estimated size 9.9 #spec# , free 884.2 #spec# )",1
+e3d780bc,"Times : total = 40 , boot = -79 , init = 118 , finish = #spec#",1
+4bcb2658,"Times : total = 39 , boot = -75 , init = 113 , finish = #spec#",1
+9257589b,"Times : total = 40 , boot = -80 , init = 119 , finish = #spec#",1
+246c57e1,"Times : total = 41 , boot = -85 , init = 125 , finish = #spec#",1
+fdcaef3c,Finished task 3.0 in stage 29.0 ( TID 1323 ) . #spec# bytes result sent to driver,1
+6786632e,Finished task 4.0 in stage 29.0 ( TID 1324 ) . #spec# bytes result sent to driver,1
+b6f20fe8,Finished task 0.0 in stage 29.0 ( TID 1320 ) . #spec# bytes result sent to driver,1
+0a6b8549,Finished task 2.0 in stage 29.0 ( TID 1322 ) . #spec# bytes result sent to driver,1
+a8b9e15c,Finished task 1.0 in stage 29.0 ( TID 1321 ) . #spec# bytes result sent to driver,1
+ba5c4e5c,"Times : total = 39 , boot = 18 , init = 20 , finish = #spec#",3
+d01a2f56,"Times : total = 41 , boot = 16 , init = 24 , finish = #spec#",1
+f1b459a4,"Times : total = 43 , boot = 25 , init = 17 , finish = #spec#",1
+7473a5b0,Finished task 7.0 in stage 29.0 ( TID 1327 ) . #spec# bytes result sent to driver,1
+d0693853,Finished task 5.0 in stage 29.0 ( TID 1325 ) . #spec# bytes result sent to driver,1
+b657a863,Finished task 8.0 in stage 29.0 ( TID 1328 ) . #spec# bytes result sent to driver,1
+42e349bf,Finished task 9.0 in stage 29.0 ( TID 1329 ) . #spec# bytes result sent to driver,1
+255df5f4,Finished task 6.0 in stage 29.0 ( TID 1326 ) . #spec# bytes result sent to driver,1
+ffbf202b,"Times : total = 39 , boot = 19 , init = 19 , finish = #spec#",1
+189c9e4d,"Times : total = 41 , boot = 21 , init = 19 , finish = #spec#",1
+5293fc68,Finished task 11.0 in stage 29.0 ( TID 1331 ) . #spec# bytes result sent to driver,1
+5079fae7,"Times : total = 42 , boot = 18 , init = 23 , finish = #spec#",2
+1b690984,Finished task 10.0 in stage 29.0 ( TID 1330 ) . #spec# bytes result sent to driver,1
+65b6d177,Finished task 14.0 in stage 29.0 ( TID 1334 ) . #spec# bytes result sent to driver,1
+55d55162,Finished task 12.0 in stage 29.0 ( TID 1332 ) . #spec# bytes result sent to driver,1
+71197ac1,Finished task 13.0 in stage 29.0 ( TID 1333 ) . #spec# bytes result sent to driver,1
+b456b840,"Times : total = 41 , boot = 27 , init = 14 , finish = #spec#",1
+40665eca,Finished task 15.0 in stage 29.0 ( TID 1335 ) . #spec# bytes result sent to driver,1
+bc65cb51,Finished task 16.0 in stage 29.0 ( TID 1336 ) . #spec# bytes result sent to driver,1
+2abd73ee,Finished task 18.0 in stage 29.0 ( TID 1338 ) . #spec# bytes result sent to driver,1
+509c0053,"Times : total = 41 , boot = 15 , init = 25 , finish = #spec#",2
+33772282,Finished task 17.0 in stage 29.0 ( TID 1337 ) . #spec# bytes result sent to driver,1
+27993a61,Finished task 19.0 in stage 29.0 ( TID 1339 ) . #spec# bytes result sent to driver,1
+642cea88,"Times : total = 39 , boot = 16 , init = 22 , finish = #spec#",1
+debbc535,"Times : total = 41 , boot = 18 , init = 22 , finish = #spec#",1
+499a5dbf,Finished task 21.0 in stage 29.0 ( TID 1341 ) . #spec# bytes result sent to driver,1
+09616243,Finished task 22.0 in stage 29.0 ( TID 1342 ) . #spec# bytes result sent to driver,1
+1a63a655,Finished task 23.0 in stage 29.0 ( TID 1343 ) . #spec# bytes result sent to driver,1
+962084c1,Finished task 20.0 in stage 29.0 ( TID 1340 ) . #spec# bytes result sent to driver,1
+877976ab,Finished task 24.0 in stage 29.0 ( TID 1344 ) . #spec# bytes result sent to driver,1
+3aef808d,"Times : total = 41 , boot = 23 , init = 17 , finish = #spec#",1
+98b250c0,Finished task 25.0 in stage 29.0 ( TID 1345 ) . #spec# bytes result sent to driver,1
+817e7d0d,Finished task 28.0 in stage 29.0 ( TID 1348 ) . #spec# bytes result sent to driver,1
+8f48108f,Finished task 27.0 in stage 29.0 ( TID 1347 ) . #spec# bytes result sent to driver,1
+b4ae604d,Finished task 26.0 in stage 29.0 ( TID 1346 ) . #spec# bytes result sent to driver,1
+525910dd,"Times : total = 43 , boot = 14 , init = 28 , finish = #spec#",1
+7fd5f3fc,Finished task 29.0 in stage 29.0 ( TID 1349 ) . #spec# bytes result sent to driver,1

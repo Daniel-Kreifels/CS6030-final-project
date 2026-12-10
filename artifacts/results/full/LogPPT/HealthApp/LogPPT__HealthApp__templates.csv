@@ -1,0 +1,173 @@
+,EventTemplate,Count
+93067dc44318c97db7b8767da9e69a1d,onStandStepChanged <*>,30160
+252628f5912f22a714addc38f5d16582,onReceive action: <*>,3239
+409ce25a05aea9bbb793c4b37922dca4,processHandleBroadcastAction action:<*>,8602
+b8f897f886cdc4486346681abd7eb530,flush sensor data,1617
+e0a83abb9145ef1b830be69d0422bc92,getTodayTotalDetailSteps = <*>,27447
+e3a0630a49aa3c443d1ee8485cccc3c0,setTodayTotalDetailSteps=<*>,27431
+ec91e8ec34a6a7f946d442115b86423a,calculateCaloriesWithCache totalCalories=<*>,27423
+213c973d4b6effcf64752e188131f027,calculateAltitudeWithCache totalAltitude=<*>,27426
+f7985a60694bb8162531d2b6945ab7ea,REPORT : <*>,23539
+b3939aa3670098939355a40c6a193fe7,isScreenOn <*>,227
+920566af2df6f84c9e5efb37d98f93b5,"screen status unknown,think screen <*>",42
+0635a93861ff6cef7fa52e56fe8bf7cc,flushTempCacheToDB by stand,193
+815c95f610cc0bf663288294ff0f4148,Alarm uploadStaticsToDB totalSteps=<*>Calories:<*>Fl<*>:<*>Distance:<*>,45
+3b251b90af6bc0d081aa986a07b2a88e,writeDataToDB size <*>,437
+761b30145897ccae434f3f8b6e8615ac,upLoadOneMinuteDataToEngine time=<*>,1920
+49c66533c73d1f17ff68a5d59d9cfe18,getBinderPackageName packageName = <*>,3156
+7a65ac79fc00e65317e62bd5e0b6b579,"getAppContext() isAppValid health or wear, packageName = <*>",744
+7b52b22111683777426ca7853ed95f02,insertHiHealthData() checkAppType <*> appID = <*>,744
+add2582eb36ac5385cceb80d8e1ce5a9,"insertHiHealthData() size = <*>,app = <*>,One Data Type = <*>,packageName = <*>,writeStatType = <*>",744
+3cb629bc22e88231473a4f2cf094e32b,"saveHealthDetailData() deviceID = <*>,clientID=<*>,id=<*>",744
+4b6bb3bed296a62f90bd6e25374844fe,"saveStatData() type =<*>,time = <*>,statClient = <*>,who is <*>",1172
+4fa3b706647a3fea9b568d7966aa2b75,"new date =<*>, type=<*>,old=<*>",7237
+4dba71b310a15eb6179bdbaca5f60d7a,"saveHealthDetailData() saveOneDetailData fail hiHealthData = <*>,type = <*>",288
+8e2921bb1494c77290f83d60917ff84c,"bulkSaveDetailHiHealthData() size = <*>,totalTime = <*>",744
+aad2bd2d6930f02a9ce6389bc7f2915c,startListenerChange subscribeList = [<*>],744
+22ffca147918193dfe30ae0c7f549ec9,"insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = <*>,errorMessage = <*>ERT",212
+034409f5033763b01b9c260e3577e5cd,insertHiHealthData() end totalTime = <*>,744
+3afbef3335f480c77c7b89df2e2a7f6a,uploadStaticsToDB() onResult type = <*> obj=<*>,307
+c5b5f7d65bee7a42937b566c159f88e5,uploadStaticsToDB failed message=<*>,212
+71835e93e150fe161eb089a04a7de47f,checkInsertStatus stepSum or calorieSum is enough,685
+42ded8e24a0bdc05fe18365111005c52,checkInsertStatus stepStatSum or calorieStatSum is enough,705
+497cbc54fa2f67711f2d1333781fabbc,"stepSyncOrNot appSynTimes is <*>, statsyncTimes is <*>",705
+9b2e9261cd8033ed00f8ada99c2c74aa,"startInsertSportSync start auto sync,app is <*>",705
+dbdd914381efcf8aa46c2ca405716e9c,"checkFirstSyncByType no such data in db ,type is <*> deviceCode is <*>",705
+cdb47d81fdbcdbf308ba0b2f34b9b205,"startInsertSportSync first <*> steps sync,do all sync",705
+4a025ae90eaee642090584331d6c128c,"startSync hiSyncOption = HiSyncOption{syncAction=<*>, syncMethod=<*>, syncScope=<*>, syncDataType=<*>, syncModel=<*>, pushAction=<*>},app = <*> who = <*>",792
+e1510c01c9716766073b15ecc7df95f8,needAutoSync autoSyncSwitch is <*>,792
+0ac83a91404f3e666a9d1eea75fdf935,"initDataPrivacy the dataPrivacy switch is <*>, start push health data!",792
+b02ed1fb0ffc4f2a185a42b4bd3c3793,initDataPrivacy the dataPrivacy is <*>,792
+eb56d5f6adeeeca16812184148a0f344,"initUserPrivacy the userPrivacy switch is <*>, start push user data!",792
+289fc1238a6ffbf5a2b345109436d115,initUserPrivacy the userPrivacy is <*>,792
+3f9b4da29bce17460e76fe659a43a3b3,ifCanSync not! no cloud version,792
+8764d489fd51dbe0690bead3dc8fab9d,sendSyncFailedBroadcast,792
+5bcd28f44bf351dff3eb967705d8afa6,"saveRealTimeHealthDatasStat() size = <*>,totalTime = <*>",437
+87e69fe221afe8292184fc612cc52ac1,InsertCallBack() onSuccess type = <*> data=<*>,437
+75d2c94ff2ce03696784b2eacb02d185,InsertEvent success begin:<*> end:<*>,436
+2afb84caf0ea124189299d5cdd1261a1,setWriteDBLastDataMinute=<*>,436
+b072e13136829a824395de087a7d0928,"timeStamp back,extendReportTimeStamp=<*>",651
+c7295c122f990c3a4ce8a00d6a57b6a2,getTodaySportData mStepsRecordManager=<*>,206
+057ae03f1ef60c8fffae7dcaffdbba73,theDayChanged <*>,11
+e788f9193a83b3d8d8984b282538af5b,initEnviroument,11
+3244bf49d9fc0d176af73b2819719188,getStepCounterStatus,16
+6924b81e34b2df4795efc2b6c63edf17,getStepCounterStatus= <*>,16
+86bcfaeacb63fec0ed8f9d1fda7a0a33,reStartStepCounter,11
+a97fe443c94089e2a34e02430d769ae6,registersensorsuccess: <*>,16
+3616b8000a015689fed4b46c19c06ea2,clear(),11
+40f31420822373f17be16877e375346c,getTodayBasicStandardSteps= <*>,32
+aa1d16b489cf50ebe6deee18770efe66,getDiffTotalSteps= <*>,32
+9e363d9606f570cb04b1fe9e29e26933,setBasicStandardSteps basicStandardStep=<*> restartSteps=<*>,16
+a2e429e1da9adc11a88d517e5733d69d,setDiffTotalSteps=<*>,11
+00dbbc8e5c3b2240e5d55d08890c9bd5,reload : <*> restar <*>,16
+adc8574af765549a6fef93594cfb2fa8,next day:<*>LastReport<*>,11
+09b3a6958dadcdd4f78e7890a4ac0b96,setGoalNotifiShownRecord <*>,15
+8e5238082033e10515357e335c2477bf,closeNotification...,15
+c5a628cf994dda1a9b26eb8ad184dcba,deleteHealthNotification(),15
+60f8b5ace181f20348725d5b23095858,"checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is <*> oldDay is <*>",11
+3300aaf86400657fe19941da30e2e80c,Alarm uploadStaticsToDB totalSteps=<*>Calories:<*>:<*>:<*>,93
+efbbbe85b3a798877ccdb0284dbc8529,flushTempCacheToDB by ext,244
+a174096bf6f1843d8e14682788a4fb91,getTodayNoSyncTotalValue datas is null or <*>,11
+75638e92be861e9cc85834c5e5bc54cf,FAILED_SCREEN_OFF block report,185
+36dac33ae4a48a33815f0d01cc21ae60,Alarm uploadStaticsToDB totalSteps=<*>Cal<*>:<*>:<*>:<*>,36
+60aea94d0b25b11ef6701ffed8344e94,Alarm uploadStaticsToDB totalSteps=<*>Cal<*>:<*>Fl<*>:<*>Distance:<*>,2
+05f47718b91e625fd140e953baf2a31e,"setDeviceShutDownValue shutDownTime=<*>,isShutDown=<*>",10
+822a1aac214f4b7fca05eaaaee95563f,getFirstStartDaemonFromUI: <*>,5
+7a3c496e0739d72501081a3635368718,getDeviceShutDownBoolean shutDown=<*>,5
+b9af14ff7d2cc4bd9b36baf1c06e14b1,getDeviceShutDownTime shutDownTime=<*>,5
+876820fd61b5624f0488a732fdc9ef9f,getVersion,5
+8392f6160167ad00c20253acad058aaf,getVersion= Athene<*>,5
+96937c24bb4366e4fdc5a81a79e90954,getServiceRestartRecord= <*>,5
+518dcad5b7201b42fd6032cf0f907f8f,setServiceRestartRecord=<*>,5
+6e29dbb9739f7f127f45c9caaf9fdda8,getStepsTarget,5
+1e9c2c9467f890fd9c68b9b4ee4b7e4f,getStepsTarget= <*>,5
+7ee6011cb2dc9f1ded0d54b1becea7fa,FAILED_ERROR_DATA,10
+ae66eff2dba2130495b23784ed630477,getLastSyncDBTime= <*>,5
+e07dafec30d4b50ebeafbf11b6c967a0,userInfo changed detail,5
+53ff7617c2154dc72ecda50227af36ff,getDiffTotalCalories,5
+7ff3b1fc33924447542cf8c8e712c27e,getDiffTotalCalories= <*>,5
+a70937a1290a3a2b757d243b9011caba,getDiffTotalAltitude= <*>,5
+bcfc9615b38fe673f71a5478752dffb7,getIntercepterDistance from Prefence success and intercepterDistanceStr= <*>,5
+16d1d82a936811d4c1bbccdb6647e42b,registerDynamicBroadcastReceiver,20
+91c1a59c6e7eb8300b70eaa65c9f62b3,readXmlIfSupportEX,9
+ef527a5eb230219d020de0d0019c8c81,policy=/system/emui/<*>:/system/emui/ch<*>:/vendor/<*>:/odm/<*>:/<*>/<*>:/<*>odm:/<*>:/<*>/cust:/<*>/<*>/ch<*>:/cust<*>,5
+912001b948fc6246c3ee813e356255e2,getCfgFile enter...,9
+618be0452699b3edfe4cca60cb6c4abb,"support extand step counter!,return <*>",9
+80042faeacc0fcf1897a9a860663e3db,readXmlIfSupportEX result=<*>,9
+b9ec56c78df470ea708a844118d9201f,supportStandStepCounter <*>,9
+9feaaa882db735d2de39c0e1794908cc,"supportPrivateStandStepcounter=<*>,supportStandStepCounter=<*>",9
+15fd6a5abc5525a7414d632708567bbf,setDeviceClassType=<*>,9
+ea9a7c5f5029a425201dba341c3de421,initStepCounter : deviceType <*>,5
+f491d8148b6465fbcaf2b049c52edc21,getStepsNotificationShowStatus,5
+c55455fe1ad1432ffa824e8749dac84f,"getMidWareStepCountService: pkgName = <*>system<*>, service = <*>system<*>StepCounterService",15
+25bc2a64d4c073ec674d710fe5dc6e14,getStepsNotificationShowStatus= <*>,5
+950911f0aeb4ddb904a246ac594975b3,getGoalNotificationShowStatus,5
+e7db3ff6dc2f77ef884932ed8e4c8936,getGoalNotificationShowStatus= <*>,5
+3ae1b69f54728f3d051c8e94dcec6c7a,setGoalNotificationShowStatus=<*>,5
+f1ecae27409bebbb8064dc4cd20e9e0a,getMidWareStepCountService: isSystemApp = <*>,15
+79bef4a6e784a7aa334ee1c7aa8ed5c0,initExtendStepCounter <*>,5
+42fd1467f8c390155f1c83427590a882,getWriteDBLastDataMinute,5
+69ab3663212afbbb366972d21abdbad1,getWriteDBLastDataMinute= <*>,5
+bdf829ecbe1d07ffc76edf9944636f6e,initCacheFromFile enter...,5
+f8d2fbd710cf559439c5bd6c18769131,context=<*>DaemonService<*>,5
+2edc7f74fb4bc52a31e2f60f3919a767,initDataManager enter...,5
+73b68b4756620432ed2267b9dbd0c9ae,SystemClock.elapsedRealtime(): <*>,5
+07a739abfd5d5579f7f00adf2e7e74ba,the first init mLastReportTimeStamp<*>,5
+0e98392d64d138c282d0380c3ad51f9a,target init: target<*>,5
+133bfbb18b7e111e941646d6a16ffdcd,getARDebugConfig,5
+d7bb8bc760737e33211739e276cba997,setActionRestartSensorAlarm=<*>,5
+d0e659a39c9070235c8fc39fe6b7ad7a,onStartCommand Intent { cmp=<*>emonService },5
+1c1dcf9a7befa77c4f361f45873427a7,MyServiceConn <*>,5
+550ed2d5a73d49bec5962e05aabda8b7,startStepCounter enter...,5
+cc5615c5e6dbc35e9f8ff427a4c3ca6a,setStepCounterStatus=<*>,5
+40fe0956b536aa87f2a7459653b9082b,start compare with midware counter,5
+22a06ec6f9cc58a0fa37c0d6756b324b,compareMidWareCacheAndLocalCache enter...,5
+f9d0ac78141f4e6167a7dbb3e7e10217,startStepCounterInter mStandStepCounter = <*>,5
+123e891ca6ac294b314c9fac6828273c,getMidWareCache mRemote=<*>,5
+6e47c65f4884dd1e7ea7ae6060dc651a,getMidWareCache result=<*>,5
+a94e626914afc1fe0574786cbd27c10a,MyGetDetailDataCallback onResult bundle == <*>,5
+6a318824b13fe04d84f2fcba3317a429,startStepCounterInter stand,5
+754c1ca1d8c11e5da5eb75926148e434,registerLogCallback <*>,10
+a032e834c6ed6308a10f94f6496cdbcd,onCreate(),5
+12f0e7ae625460355be435631df63607,initSyncModel current SyncModel is <*>,5
+fa08afab97d72f35095355a89b9080f4,onBind intent = Intent { act=<*>healthservice<*>HealthService pkg=<*> },5
+d53f3580224289bf9b51cdfc3612b02a,moveOldData(),5
+044d9a26894da6b3e56b9e8d0048ec22,"initBinder() app = <*>, packageName = <*>",10
+856373ff6707e0afe8d665170dfc5b39,getStringHuid() who is <*>,68
+d0ac2133938240fd1ea6c7ce2b2b8776,Alarm uploadStaticsToDB totalSteps=<*>Calories:<*>Fl<*>:<*>:<*>,42
+b5bfbc09fd0144b0a5964fce5bd3b15a,Alarm uploadStaticsToDB totalSteps=<*>Calories:<*>Floor:<*>Distance:<*>,59
+99a51c1ad9966b9fd01b4c9ab02e8fd8,startNotification...,4
+f829716b80896f9d27e51ec14f55e6d1,createHealthNotification(),4
+67366ac09963b9047868cf4bcefd77a5,upDateHealthNotification()|<*>|<*>|<*>,4
+f13f8e51f1b8399dbdf1996e945c6d05,rebuild notification,4
+f82a0aa3a64bc1b57edbd9276c46078b,Alarm uploadStaticsToDB totalSteps=<*>Cal<*>:<*>Fl<*>:<*>:<*>,4
+d276f4ab885ad96511f495b820f0750e,Alarm uploadStaticsToDB totalSteps=<*>Calories:<*>:<*>Distance:<*>,18
+5240a25e6b21569b41ed3b8f65135979,checkSportDataNum setp and calories is too less,39
+0a5ee528835b9b1cfc7f2d90c2b88c83,Alarm uploadStaticsToDB totalSteps=<*>Calories:<*>Floor:<*>:<*>,8
+06406e0fa23368d55fab0a5786b70133,checkLocalDataValue <*>,18
+279100fe0aaf23df09d37c25a201dda2,calculateCaloriesWithCache totalCalories=256,3
+773eed6d8b1b9949040e378b49574705,initDiffCaloriesfromFile mCaloriesDiff=<*>,1
+63cc42a533700840d67c543b5ebb6e3d,initDiffAltitude from File mAltitudeDiff=<*>,1
+07ecc3c5dcdd123540414efec797591c,initTrackDistancefromFile from File mTrackDistance=<*>,1
+30bf36eddd7cf91e3c97274a6d64218d,onStandStepChanged 256,1
+8734c5595877c19e12ca177adacfc3e4,insert conflict event timeBegin <*> timeEnd <*>,1
+f99882fb1eef0522e469490d0e04872f,setFirstStartDaemonFromUI success: <*>,1
+eabc81a21916ba096c0002e4471fc648,onStartCommand Intent { pkg=<*>health cmp=<*>DaemonService (has extras) },1
+3c85de0c6a212cad8829fabde9fe7c1f,subscribeHiHealthData() checkAppType <*> appID = <*>,3
+f4847540148d3f1d6d6117b7d3749a9f,switchTrackMonitor <*>,1
+18baacc921d48bf009284051f4ed7049,fetchPhoneDataClient,1
+db8d1b87d44610da24d1f6435c4cc88e,getUserPreference key = <*>UserPreference<*>HeartZone<*>,2
+63a0751212ec5f51a4447edff9e23e37,aggregateHiHealthData() checkAppType <*> appID = <*> id = <*> time= <*>,21
+41f50f22d28700aaa03cd90b7d7f743d,readHiHealthData() checkAppType <*> appID = <*> id = <*> time = <*>,27
+f062b22a86fa3b2e648924d321720859,"aggregateHiHealthData aggregateOption is HiAggregateOption{startTime=<*>, endTime=<*>, type=[<*>], alignType=<*>, aggregateType=<*>, groupUnitType=<*>}",14
+a2db1a0fe2ca2abab09bf264ebc441ee,"readHiHealthData() readOption = HiDataReadOption{startTime=<*>, endTime=<*>, type=[<*>], count = <*>, sortOrder=<*>, readType=<*>, alignType=<*>}",15
+81a6b4e5193d4458a991088024ef43d4,aggregateHiHealthDataEx() checkAppType <*> appID = <*>,21
+0d7e7b6ade9175fe716e90ea1a5831ca,"aggregateHiHealthData aggregateOption is HiAggregateOption{startTime=<*>, endTime=<*>, type=[<*>, <*>, <*>, <*>, <*>, <*>, <*>, <*>], alignType=<*>, aggregateType=<*>, groupUnitType=<*>}",1
+e3f7ee4fb81078b25281a45c44bb76cf,"aggregateHiHealthData() time = <*>, totalTime = <*>",21
+d967291ea2054b51b11f2f87d206de6d,"readHiHealthData() end time = <*>, totalTime = <*>",27
+e7bc698007f9f176e8c465771261bb60,getUserPreference key = <*>onboarding<*>cern<*>,7
+8f135259c614577e1a4ceda38048617e,"readHiHealthData() readOption = HiDataReadOption{startTime=-<*>, endTime=<*>, type=[<*>], count = <*>, sortOrder=<*>, readType=<*>, alignType=<*>}",12
+cb27b048fc1654a8f4280f470b2ba1da,"fetchDataSourceByType type = <*>,timeInterval = HiTimeInterval{startTime=<*>:<*>, endTime=<*>, timeZone=<*>}",5
+65802815d4f281933d5f70b34de04645,"getHealthClientListByTime() dataClientIDs is null timeInterval = HiTimeInterval{startTime=<*>:<*>, endTime=<*>:<*>, timeZone=<*>}",7
+31792af71c0fb601d5ff736fc13d1f05,"aggregateHiHealthData aggregateOption is HiAggregateOption{startTime=-<*>, endTime=<*>, type=[<*>], alignType=<*>, aggregateType=<*>, groupUnitType=<*>}",6
+52854898a85c07ffd5a27e1c7c612881,"fetchDataSourceByType type = <*>,timeInterval = HiTimeInterval{startTime=<*>:<*>, endTime=<*>:<*>, timeZone=<*>}",2

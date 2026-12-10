@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+OpenSSH,30.61,532,38,0.643,0.279,0.098,0.028,0.395,0.053

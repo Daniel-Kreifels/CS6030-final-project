@@ -1,0 +1,22 @@
+EventId,EventTemplate,Occurrences
+d41d8cd9,,185894
+66e944ed,wait (command,13211
+bb02a910,boot (command,13990
+dba66f26,halt (command,976
+0619e7ed,(command,1030
+e13d082a,power/control problem,601
+b4e25afc,Command has completed successfully,2215
+bd81b185,Targeting and child of command,2315
+9abe9501,psu failure\ ambient,738
+5c2f1ea4,Fan speeds ( 3552 3534 3375 **** 3515 3479 ),22020
+60869866,Temperature exceeds warning threshold,1166
+86c07431,ClusterFileSystem: ServerFileSystem domain is no longer served by node,16204
+f100b1d3,NIFF: node has detected an available network connection on network via interface alt0,24445
+ec4e03ec,Link error,5416
+db5aa7f9,Link in reset,2590
+641961b9,Link ok,2469
+8cfafe98,configured out,20086
+b02b9741,not responding,12588
+551adf73,link errors remain current,13852
+9050ee25,Linkerror event interval expired,85092
+44f83cec,Component State Change: Component \042alt0\042 is in the available state (HWID),3090

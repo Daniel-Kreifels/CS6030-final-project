@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+HealthApp,0.15,312,75,0.780,0.231,0.351,0.067,0.280,0.109

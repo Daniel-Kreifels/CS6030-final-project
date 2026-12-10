@@ -1,0 +1,56 @@
+,EventTemplate,Count
+8999bb65233e3ee3a8ad025636eb6ccc,LDAP: Built with Open<*> LDAP SDK,53
+e0835a1162f887315d3e25d8543afc0b,LD<*>: SSL support unavailable,53
+0dd3f6105bf982ede9203a154fd12821,suEXEC mechanism enabled (<*>x<*>,8
+2691d7f2e26172741a6f79ac80520cfc,<*>: generating secret <*> digest authentication ...,45
+0c664a5685b4112778a0f5d499ab271d,<*>: done,45
+20731eb6bc823887a7c64b8c9e5c03b6,env.createBean2(): Factory error creating <*>,45
+9dca4f3e9debb049a0ff4883d2aa74a8,config.update(): Can't create <*>,45
+12cdf90ae368a55541fb8d4ff62ef8be,env.createBean2(): Factory error creating vm: <*> ),45
+d4907dc9d47ad956e00fc2e1017c4d36,config.update(): Can't create vm:,45
+3e3def357207de04aaec751778a7a6b9,env.createBean<*>(): Factory error creating worker<*>j<*>onStartup <*>Startup<*>,45
+bc33e4ede4d2f1ec2a9da5d5c4df245b,config.update(): Can't create worker<*>onStartup,45
+f925e590673642ee6f8e928bd77a2b27,env.createBean<*>(): Factory error creating worker<*>j<*>onShutdown <*>j<*>Shutdown<*>,45
+9f87cd4188b15d46ea823392bf670efa,config.update(): Can't create worker<*>onShutdown,45
+c8f92e3144f91617ce4fea22fac46d11,mod_<*>: Creating 32 session mutexes based on <*> 0 <*>,45
+e729c92c9ed59897b975c866bd068b9d,mod_security<*>,45
+df2e1ac37c134b103e2ab92ee281e64e,<*>Fedora) configured -- resuming normal operations,45
+eac1b08ee15d7230e3274c6d64d382c7,jk2_init() Found child <*> in scoreboard slot 0,441
+b00729be5f577f0c79aa4fbc8f42b121,jk2_init() Found child <*> in scoreboard slot <*>,5868
+e105cbb5b6f3aa35c030219e4f72febf,workerEnv.init() ok <*>,5708
+a3d44055bdc677f80496bfc83ea32a8a,mod_jk child init <*>,1259
+40b5e4f1917de9d70a6b47d9b10355cb,[client <*>] Directory index forbidden by rule: <*>,6745
+55c99ad06845102a076a440c77e9f79d,[client <*>] File does not exist: <*>,20861
+d550524b5cb63de0395deb473dbc8c16,jk2_init() Can't find child <*> in scoreboard,967
+21b105a0e1ef7079c794f7362ca661a3,[client <*>] script not found or unable to stat: <*>,3169
+d23ad5ddad1e1b9f5d91422cf0f97770,mod_jk2 Shutting down,1336
+26cac2f5a6a1567c991f1ae81d9edaa7,[client <*>] script not found or unable to <*>: <*>,132
+1e262a4dd9be162647175c5a3291a4ff,"Graceful restart requested, doing restart",37
+d6345f1516a6493ace5bcb02b0b31aad,[client <*>] request failed: URI too long <*>er <*>,39
+a54f5ca4261e15d1a393cd5ce2a59fd1,mod_jk child workerEnv in error state <*>,4349
+63843054e6b11af219adfd20a8125bea,[client <*>] request failed: error reading the headers,12
+49612be16fb7b7eed8c0103795a1c4e8,[client <*>] request failed: error reading <*> headers,2
+64bcc3bcdbff6fa385289295e49cda5d,jk2_init() Found child <*>2 in scoreboard slot <*>,14
+c68c8ab270524dc004db50014c703ccf,jk2_init() Can't find child <*>2 in scoreboard,2
+930e21882480d0822e25216a3ed90417,[client <*>] attempt to invoke directory as script: <*>,92
+aad10d06233f4b17186d26b50bd6cc66,[client <*>] Attempt to serve directory: <*>,1
+8c9296e9a5b9544c5c3a82bf5cf0af65,"child process <*> still did not exit, sending a SIGTERM",135
+d209e0f4c2425fd95d77ceeb670c6d3c,"child process <*> did not exit, sending a SIGTERM",6
+ca3bac4d17e51fdf5a13d94a26b7cf92,"child process 7<*> still did not exit, sending a SIGTERM",3
+52585533d97a9eb08a19a627a2e5399b,jk2_init() Found child 1992 in scoreboard slot <*>,1
+28e14e93960e702d6d8d69d14b24d902,[client <*>] mod_security: Access denied with code 403<*> Error reading <*> data<*> error_<*> [host<*> [<*>,1
+f062802ad0d63f4e5c9b9441c4bfc199,jk2_init() Found child <*>64 in scoreboard slot <*>,4
+f6620d0c67cf144789fcdc1ec6f3a80b,jk2_init() Found child 2019 in scoreboard slot <*>,1
+47f9360aaeccbeb6acdc91b39a277faa,jk2_init() Found child 315 in scoreboard slot <*>,2
+b31b5082cdf10f6a6f1e554b5ad26d28,uriMap.mapU<*>() uri must start with <*>,27
+3555f0ce281880b8f0c4330fd61fbb14,[client <*>] Invalid URI in request GET <*>,27
+05dcb585d68094101ef9741b810fc899,jk2_init() Found child 4090 in scoreboard slot <*>,1
+514ebbe544a39f34d760259dd4f1eccb,jk2_init() Found child 4096 in scoreboard slot <*>,1
+122bb27aa0a43cb7d31aadf4682823ae,jk2_init() Found child 1935 in scoreboard slot <*>,1
+e7c3d4f20e34c33a38fdb2298ee2c780,jk2_init() Found child 1949 in scoreboard slot <*>,1
+b5f4f43e8a32a033e3c9761f47ea8ea4,jk2_init() Can't find child <*>64 in scoreboard,2
+4b16db204a2875ced565e587376b0625,"child process 8<*> still did not exit, sending a SIGTERM",15
+3c756c1cab3218e2d38e6c772e0eabd5,"child process <*>64 still did not exit, sending a SIGTERM",3
+93f5d82da31d2703d124f0bd9a739025,"child process <*>5 still did not exit, sending a SIGTERM",3
+095db63ddf9b04b856411ec7ec3e2291,"child process 4<*> still did not exit, sending a SIGTERM",3
+23e6944933c5edae97006ddb20130d78,[client <*>] client sent <*> request without hostname <*>see <*>): <*>,8

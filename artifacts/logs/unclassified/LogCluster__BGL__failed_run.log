@@ -1,0 +1,16 @@
+parseing result exist.
+
+=== Evaluation on BGL ===
+parsing time:  -1
+Evaluate on complex mode:  3
+length of filter templates:  9
+Start compute grouping accuracy
+  0%|          | 0/120 [00:00<?, ?it/s]100%|██████████| 120/120 [00:00<00:00, 3491.64it/s]
+Grouping_Accuracy (GA): 0.2400, FGA: 0.3529,
+Grouping Accuracy calculation done. [Time taken: 0.040]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.002]
+  0%|          | 0/284 [00:00<?, ?it/s]100%|██████████| 284/284 [00:00<00:00, 46374.77it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 25, Groundtruth : 9
+Template-level accuracy calculation done. [Time taken: 0.010]

@@ -1,0 +1,43 @@
+{
+  "run_id": "run_0019",
+  "created_at": "2026-12-09T04:01:26+00:00",
+  "config_file": "/home/danie/projects/CS6030-final-project/configs/fast_full.json",
+  "config": {
+    "parsers": [
+      "AEL",
+      "LogCluster",
+      "LFA",
+      "IPLoM",
+      "Drain",
+      "LogLSHD"
+    ],
+    "datasets": [
+      "Proxifier",
+      "Linux",
+      "Apache",
+      "Zookeeper",
+      "Mac",
+      "HealthApp",
+      "Hadoop",
+      "HPC",
+      "OpenStack",
+      "OpenSSH",
+      "BGL",
+      "Spark",
+      "Thunderbird",
+      "HDFS"
+    ],
+    "dataset_type": "full"
+  },
+  "rpr_path": "$LOGHUB_RPR",
+  "python_executable": "<Python executable used for this run>",
+  "requested_combinations": [
+    "full::AEL::OpenSSH",
+    "full::LogCluster::OpenSSH",
+    "full::LFA::OpenSSH",
+    "full::IPLoM::OpenSSH",
+    "full::Drain::OpenSSH",
+    "full::LogLSHD::OpenSSH",
+    "full::AEL::BGL"
+  ]
+}

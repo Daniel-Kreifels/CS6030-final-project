@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+Linux,1.50,344,338,0.916,0.082,0.806,0.215,0.219,0.217
