@@ -5,6 +5,10 @@ __pycache__/
 .env
 SELF_NOTES.md
 
-# Experiment outputs (kept locally, not committed)
+# Local experiment outputs (submitted copies are in artifacts/)
 results/*
 !results/.gitkeep
+
+# Locally generated graphs (submitted copies are in artifacts/)
+analysis/graphs/*
+!analysis/graphs/.gitkeep
