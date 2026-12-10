@@ -1,0 +1,27 @@
+{
+  "parsers": [
+    "AEL",
+    "LogCluster",
+    "LFA",
+    "IPLoM",
+    "Drain",
+    "LogLSHD"
+  ],
+  "datasets": [
+    "Proxifier",
+    "Linux",
+    "Apache",
+    "Zookeeper",
+    "Mac",
+    "HealthApp",
+    "Hadoop",
+    "HPC",
+    "OpenStack",
+    "OpenSSH",
+    "BGL",
+    "Spark",
+    "Thunderbird",
+    "HDFS"
+  ],
+  "dataset_type": "full"
+}

@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+Hadoop,-1.00,204,190,0.778,0.000,0.599,0.000,0.000,0.000

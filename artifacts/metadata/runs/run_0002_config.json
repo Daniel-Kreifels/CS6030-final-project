@@ -1,0 +1,5 @@
+{
+  "parsers": ["Drain"],
+  "datasets": ["Proxifier"],
+  "dataset_type": "2k"
+}

@@ -1,0 +1,16 @@
+parseing result exist.
+
+=== Evaluation on Hadoop ===
+parsing time:  -1
+Evaluate on complex mode:  3
+length of filter templates:  10
+Start compute grouping accuracy
+  0%|          | 0/114 [00:00<?, ?it/s]100%|██████████| 114/114 [00:00<00:00, 3324.16it/s]
+Grouping_Accuracy (GA): 0.2258, FGA: 0.1778,
+Grouping Accuracy calculation done. [Time taken: 0.040]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.002]
+  0%|          | 0/298 [00:00<?, ?it/s]100%|██████████| 298/298 [00:00<00:00, 37297.16it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 35, Groundtruth : 10
+Template-level accuracy calculation done. [Time taken: 0.012]

@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+HDFS,0.11,345,14,0.546,0.000,0.033,0.000,0.000,0.000

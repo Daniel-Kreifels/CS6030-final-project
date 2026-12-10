@@ -1,0 +1,85 @@
+EventId,EventTemplate,Occurrences
+ae11f4b4,onStandStepChanged #spec#,260
+1e419447,* : #spec# * #spec# #spec#,409
+7b3c49f6,onReceive action : *,34
+4896cc2e,processHandleBroadcastAction action : android.intent.action.SCREEN_ON,17
+b8f897f8,flush sensor data,17
+56950fcb,* = *,490
+c6827507,calculateCaloriesWithCache totalCalories = *,241
+7bf2dc02,calculateAltitudeWithCache totalAltitude = 240,217
+03a21551,isScreenOn true,1
+293db1d9,"screen status unknown , think screen on",1
+5ca84249,processHandleBroadcastAction action : android.intent.action.TIME_TICK,144
+0635a938,flushTempCacheToDB by stand,1
+79433a85,Alarm uploadStaticsToDB totalSteps = 7163Calories : 153367Floor : 240Distance : 5112,1
+55473da5,writeDataToDB size #spec#,1
+4544ed78,"upLoadOneMinuteDataToEngine time = 25233975 , 0 , 93 , 0 , 20002",1
+6ccacc09,"upLoadOneMinuteDataToEngine time = 25233976 , 0 , 1 , 0 , 20002",1
+fac53489,"upLoadOneMinuteDataToEngine time = 25233977 , 0 , 55 , 0 , 20002",1
+684cb5c3,"upLoadOneMinuteDataToEngine time = 25233978 , 0 , 5 , 0 , 20002",1
+311c9904,"upLoadOneMinuteDataToEngine time = 25233979 , 0 , 46 , 0 , 20002",1
+5fed72bf,getBinderPackageName packageName = com.huawei.health,8
+2d354df9,"getAppContext ( ) isAppValid health or wear , packageName = com.huawei.health",2
+bc58a645,insertHiHealthData ( ) checkAppType #spec# appID = #spec#,2
+ea5eaf82,"insertHiHealthData ( ) size = 4 , app = 1 , One Data Type = 40002 , packageName = com.huawei.health , writeStatType = #spec#",1
+fed2149c,"saveHealthDetailData ( ) deviceID = 2 , clientID = 1 , id = 1",2
+00994f4f,"saveStatData ( ) type = * , time = 1513958400000 , statClient = 2 , who is #spec#",4
+7a040f57,"new date = 20171223 , type = 40002 , 7163.0 , old = 6983.0",1
+f98a1975,"new date = 20171223 , type = 40003 , * , old = 210654.54000000004",2
+ca5de591,"saveHealthDetailData ( ) saveOneDetailData fail hiHealthData = 1513958400000 , type = #spec#",2
+8e153802,"new date = 20171223 , type = 40005 , * , old = 330.0",2
+f45f2577,"new date = 20171223 , type = 40004 , * , old = *",2
+53f20b5d,"* ( ) size = * , totalTime = #spec#",3
+c39b8af5,startListenerChange subscribeList = [ 1 ],2
+ff898275,"insertHiHealthData ( ) bulkSaveDetailHiHealthData fail errorCode = 4 , errorMessage = ERR_DATA_INSERT",1
+a36eeb23,insertHiHealthData ( ) end totalTime = #spec#,2
+c5c32917,uploadStaticsToDB ( ) onResult type = #spec# obj = true,1
+91d90b03,uploadStaticsToDB failed message = true,1
+71835e93,checkInsertStatus stepSum or calorieSum is enough,2
+42ded8e2,checkInsertStatus stepStatSum or calorieStatSum is enough,2
+f224b4fe,"stepSyncOrNot appSynTimes is 0 , statsyncTimes is #spec#",2
+2774d5bc,"startInsertSportSync start auto sync , app is #spec#",2
+67295ab4,"checkFirstSyncByType no such data in db , type is #spec# deviceCode is #spec#",2
+5016b00d,"startInsertSportSync first #spec# steps sync , do all sync",2
+e88bb272,"startSync hiSyncOption = HiSyncOption { syncAction = * , syncMethod = 2 , syncScope = 0 , syncDataType = 20000 , syncModel = 2 , pushAction = 0 } , app = #spec# who = #spec#",5
+c92a1ac5,"insertHiHealthData ( ) size = 20 , app = 1 , One Data Type = 2 , packageName = com.huawei.health , writeStatType = #spec#",1
+6e805a4c,needAutoSync autoSyncSwitch is open,5
+0792ad5e,"initDataPrivacy the dataPrivacy switch is open , start push health data!",5
+38085a58,initDataPrivacy the dataPrivacy is true,5
+625dd3df,"initUserPrivacy the userPrivacy switch is open , start push user data!",5
+1d4b8a6f,initUserPrivacy the userPrivacy is true,5
+3f9b4da2,ifCanSync not! no cloud version,5
+8764d489,sendSyncFailedBroadcast,5
+fb78f142,"new date = 20171223 , type = 40002 , 6724.0 , old = 7163.0",1
+200ebe25,"new date = 20171223 , type = 40011 , 6314.0 , old = 6137.0",1
+318385b8,"new date = 20171223 , type = 40031 , 4508.196000000001 , old = 4381.818",1
+0721d5d5,"new date = 20171223 , type = 40021 , 135245.88 , old = 131454.53999999995",1
+08d27d17,"new date = 20171223 , type = 40013 , 410.0 , old = 410.0",1
+ae6a55a1,"new date = 20171223 , type = 40034 , 292.73999999999995 , old = 292.73999999999995",1
+71ef68e6,"new date = 20171223 , type = 40024 , 79200.0 , old = 79200.0",1
+10bb0bb9,"new date = 20171223 , type = 40041 , 6720.0 , old = 6480.0",1
+49ca2a75,"new date = 20171223 , type = 40044 , 420.0 , old = 420.0",1
+25b588bb,"new date = 20171223 , type = 40006 , 7140.0 , old = 6900.0",1
+3c369efc,InsertCallBack ( ) onSuccess type = #spec# data = true,1
+c980a900,InsertEvent success begin : 25233975 end : 25233979,1
+042d7a7a,setWriteDBLastDataMinute success,1
+b3d6ad7f,flush2DB result success,1
+972d6984,"timeStamp back , extendReportTimeStamp = *",5
+3ba40b70,startTimer start autoSync,3
+5e73dfc8,stepSyncOrNot appSynTimes is #spec#,3
+80fd1c95,getTodaySportData mStepsRecordManager = com.huawei.health.g.c@8a2a501,6
+553a7ed8,theDayChanged #spec#,1
+e788f919,initEnviroument,1
+3244bf49,getStepCounterStatus,1
+86bcfaea,reStartStepCounter,1
+d35dfbbc,registersensorsuccess : true,1
+89eee9af,* ( ),2
+00d03c97,tryToRecordAsBasicStepData bWrite true,1
+1d3302d4,setBasicStandardSteps basicStandardStep = 3786 restartSteps = 0,1
+71ffe66c,tryToReloadTodayBasicSteps1514044800223|3786|0|0,1
+51f4e64a,reload : #spec# restar #spec#,1
+409c9895,calculateAltitudeWithCache totalAltitude = 0,24
+2b7e106f,next day : steps0mLastReport7214,1
+178b2c3b,setGoalNotifiShownRecord #spec# false,1
+8e523808,closeNotification...,1
+7aeaca4d,"checkCurrentDay a new day comes , reset basicSyncCondition , currentDay is #spec# oldDay is #spec#",1

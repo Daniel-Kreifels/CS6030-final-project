@@ -1,0 +1,16 @@
+parseing result exist.
+
+=== Evaluation on OpenSSH ===
+parsing time:  -1
+Evaluate on complex mode:  3
+length of filter templates:  1
+Start compute grouping accuracy
+  0%|          | 0/26 [00:00<?, ?it/s]100%|██████████| 26/26 [00:00<00:00, 3074.66it/s]
+Grouping_Accuracy (GA): 0.0000, FGA: 0.0000,
+Grouping Accuracy calculation done. [Time taken: 0.013]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.002]
+  0%|          | 0/228 [00:00<?, ?it/s]100%|██████████| 228/228 [00:00<00:00, 43947.67it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 2, Groundtruth : 1
+Template-level accuracy calculation done. [Time taken: 0.008]

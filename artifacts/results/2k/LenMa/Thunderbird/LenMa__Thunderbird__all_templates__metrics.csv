@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+Thunderbird,0.44,188,149,0.943,0.025,0.748,0.191,0.242,0.214

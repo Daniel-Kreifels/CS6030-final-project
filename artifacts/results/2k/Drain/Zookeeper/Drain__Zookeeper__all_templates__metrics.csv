@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+Zookeeper,0.17,46,50,0.967,0.497,0.854,0.370,0.340,0.354

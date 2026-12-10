@@ -1,0 +1,16 @@
+parseing result exist.
+
+=== Evaluation on Linux ===
+parsing time:  -1
+Evaluate on complex mode:  3
+length of filter templates:  8
+Start compute grouping accuracy
+  0%|          | 0/338 [00:00<?, ?it/s] 32%|███▏      | 107/338 [00:00<00:00, 1065.60it/s] 65%|██████▌   | 221/338 [00:00<00:00, 1108.36it/s]100%|██████████| 338/338 [00:00<00:00, 1145.84it/s]
+Grouping_Accuracy (GA): 0.0077, FGA: 0.0121,
+Grouping Accuracy calculation done. [Time taken: 0.308]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.003]
+  0%|          | 0/1596 [00:00<?, ?it/s]100%|██████████| 1596/1596 [00:00<00:00, 54510.96it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 489, Groundtruth : 8
+Template-level accuracy calculation done. [Time taken: 0.041]

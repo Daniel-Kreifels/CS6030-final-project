@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+Mac,2.19,336,341,0.876,0.222,0.845,0.199,0.196,0.198

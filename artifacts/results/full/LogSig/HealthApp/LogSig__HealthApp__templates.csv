@@ -1,0 +1,48 @@
+EventId,EventTemplate,Occurrences
+d41d8cd9,,76896
+b080c338,onReceive action: android.intent.action.SCREEN_ON,1753
+dd5e8a75,processHandleBroadcastAction action:android.intent.action.SCREEN_ON,1856
+b8f897f8,flush sensor data,1753
+2ef25739,getTodayTotalDetailSteps =,27604
+49e93189,calculateAltitudeWithCache totalAltitude=240,773
+629d6f79,REPORT :,23676
+a34bbfc6,calculateAltitudeWithCache totalAltitude=630,929
+b3bb5ee9,calculateAltitudeWithCache totalAltitude=660,1054
+f5f4cee4,onStandStepChanged,3975
+5fed72bf,getBinderPackageName packageName = com.huawei.health,4049
+b891c816,onReceive action: android.intent.action.SCREEN_OFF,1763
+2ee447b7,calculateCaloriesWithCache totalCalories=0,991
+2da129e6,checkInsertStatus or is enough,1546
+c757abe6,InsertEvent success,756
+bd52ef51,calculateAltitudeWithCache totalAltitude=270,950
+0fcac6cc,calculateAltitudeWithCache totalAltitude=570,2366
+c72ad669,calculateAltitudeWithCache totalAltitude=120,957
+3db896a3,flushTempCacheToDB by,781
+ff3dc1cd,calculateAltitudeWithCache totalAltitude=60,2216
+d01a3f34,processHandleBroadcastAction action:android.intent.action.TIME_TICK,7129
+64f617b6,calculateAltitudeWithCache totalAltitude=360,1106
+3f9b4da2,ifCanSync not! no cloud version,1006
+8b69b668,calculateCaloriesWithCache,1160
+8a7075d9,calculateAltitudeWithCache totalAltitude=330,925
+0c3814ee,new date,7353
+e8665ab3,calculateAltitudeWithCache totalAltitude=300,1404
+e2054d1a,writeDataToDB size,762
+6b7a7cf5,= = 1,3150
+b80663a2,= =,3954
+dc24d800,"saveHealthDetailData() deviceID = 2,clientID=1,id=1",991
+960958ed,startListenerChange subscribeList = [1],992
+7c62ae10,"stepSyncOrNot appSynTimes is 0, statsyncTimes is 0",862
+03c259bc,"startInsertSportSync start auto sync,app is 1",988
+540df4b1,"checkFirstSyncByType no such data in db ,type is 1 deviceCode is 0",973
+f034e86a,"startInsertSportSync first 500 steps sync,do all sync",978
+6e805a4c,needAutoSync autoSyncSwitch is open,1000
+c6b78c6a,the is,3314
+03f2bbd7,calculateAltitudeWithCache totalAltitude=30,2117
+80ce9198,calculateAltitudeWithCache totalAltitude=480,1090
+6a724120,calculateAltitudeWithCache totalAltitude=90,2752
+46053b8c,onStandStepChanged 3786,725
+5cb5da8c,calculateAltitudeWithCache totalAltitude=0,4011
+775ba176,calculateAltitudeWithCache totalAltitude=210,2140
+03789998,calculateAltitudeWithCache totalAltitude=150,2318
+7cee4bd2,calculateAltitudeWithCache totalAltitude=180,1010
+78198492,calculateAltitudeWithCache totalAltitude=510,1540

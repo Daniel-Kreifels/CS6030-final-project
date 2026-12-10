@@ -1,0 +1,16 @@
+parseing result exist.
+
+=== Evaluation on Mac ===
+parsing time:  -1
+Evaluate on complex mode:  3
+length of filter templates:  74
+Start compute grouping accuracy
+  0%|          | 0/341 [00:00<?, ?it/s] 99%|█████████▉| 339/341 [00:00<00:00, 3385.76it/s]100%|██████████| 341/341 [00:00<00:00, 3380.64it/s]
+Grouping_Accuracy (GA): 0.5443, FGA: 0.5385,
+Grouping Accuracy calculation done. [Time taken: 0.108]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.002]
+  0%|          | 0/438 [00:00<?, ?it/s]100%|██████████| 438/438 [00:00<00:00, 41263.79it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 108, Groundtruth : 74
+Template-level accuracy calculation done. [Time taken: 0.014]

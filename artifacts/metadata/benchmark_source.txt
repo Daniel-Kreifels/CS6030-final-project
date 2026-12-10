@@ -1,0 +1,6 @@
+Repository: https://github.com/logpai/loghub-2.0.git
+Commit: ac4aad2ea86f561e5a0acbc6587fa28b487259f9
+Environment variable: LOGHUB_RPR
+Local modifications:
+- benchmark/LogPPT/infer_time_full.txt: appended timing measurements from the completed LogPPT runs.
+- benchmark/logparser/SLCT/slct: rebuilt Linux executable used by the experiments.

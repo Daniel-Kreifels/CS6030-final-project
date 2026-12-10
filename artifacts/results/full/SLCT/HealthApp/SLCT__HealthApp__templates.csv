@@ -1,0 +1,146 @@
+EventId,EventTemplate,Occurrences
+93067dc4,onStandStepChanged <*>,27864
+b080c338,onReceive action: android.intent.action.SCREEN_ON,1617
+dd5e8a75,processHandleBroadcastAction action:android.intent.action.SCREEN_ON,1617
+b8f897f8,flush sensor data,1617
+0abafcf6,<*> <*> = <*>,28343
+b50339a1,NONE,28276
+ec91e8ec,calculateCaloriesWithCache totalCalories=<*>,26427
+49e93189,calculateAltitudeWithCache totalAltitude=240,388
+46e7d244,REPORT : <*> <*> 1<*> 240,301
+b891c816,onReceive action: android.intent.action.SCREEN_OFF,1617
+c92cfa8b,<*> <*> <*> <*> true,592
+d01a3f34,processHandleBroadcastAction action:android.intent.action.TIME_TICK,6975
+0635a938,flushTempCacheToDB by stand,193
+02340fbe,Alarm uploadStaticsToDB totalSteps=<*>,307
+3b251b90,writeDataToDB size <*>,437
+435cce0e,upLoadOneMinuteDataToEngine time=252<*>,1920
+5fed72bf,getBinderPackageName packageName = com.huawei.health,3156
+824b3d7b,"getAppContext() isAppValid health or wear, packageName = com.huawei.health",744
+a7d77e15,"insertHiHealthData() size = <*>,app = 1,One Data Type = 40002,packageName = com.huawei.health,writeStatType = 0",307
+dc24d800,"saveHealthDetailData() deviceID = 2,clientID=1,id=1",744
+16e36b88,"saveStatData() type =40002,time = 151<*>00000,statClient = 2,who is 1",307
+22e3c986,new date <*> type=400<*>,17
+9a109697,"saveStatData() type =40003,time = 151<*>00000,statClient = 2,who is 1",307
+95a92fb4,saveHealthDetailData() saveOneDetailData fail hiHealthData = <*> = 4000<*>,80
+7036012d,"saveStatData() type =40005,time = 151<*>00000,statClient = 2,who is 1",251
+897fbb91,"saveHealthDetailData() saveOneDetailData fail hiHealthData = 151<*>00000,type = 40005",208
+05a23564,"saveStatData() type =40004,time = 151<*>00000,statClient = 2,who is 1",307
+8e2921bb,"bulkSaveDetailHiHealthData() size = <*>,totalTime = <*>",744
+960958ed,startListenerChange subscribeList = [1],744
+514abfb6,"insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = 4,errorMessage = ERR_DATA_INSERT",212
+034409f5,insertHiHealthData() end totalTime = <*>,744
+db496cf1,<*> onResult <*> <*> <*>,312
+161ba043,uploadStaticsToDB failed message=true,212
+71835e93,checkInsertStatus stepSum or calorieSum is enough,685
+42ded8e2,checkInsertStatus stepStatSum or calorieStatSum is enough,705
+7c62ae10,"stepSyncOrNot appSynTimes is 0, statsyncTimes is 0",705
+03c259bc,"startInsertSportSync start auto sync,app is 1",705
+540df4b1,"checkFirstSyncByType no such data in db ,type is 1 deviceCode is 0",705
+f034e86a,"startInsertSportSync first 500 steps sync,do all sync",705
+ba442955,"startSync hiSyncOption = HiSyncOption{syncAction=2, syncMethod=2, syncScope=0, syncDataType=20000, syncModel=2, pushAction=0},app = 1 who = 1",685
+278d67fe,"insertHiHealthData() size = <*>,app = 1,One Data Type = <*>,packageName = com.huawei.health,writeStatType = 0",437
+6e805a4c,needAutoSync autoSyncSwitch is open,792
+e4156b58,"initDataPrivacy the dataPrivacy switch is open, start push health data!",792
+38085a58,initDataPrivacy the dataPrivacy is true,792
+f257f214,"initUserPrivacy the userPrivacy switch is open, start push user data!",792
+1d4b8a6f,initUserPrivacy the userPrivacy is true,792
+3f9b4da2,ifCanSync not! no cloud version,792
+8764d489,sendSyncFailedBroadcast,792
+46da20e2,"saveRealTimeHealthDatasStat() size = 1,totalTime = <*>",437
+f40543a5,InsertEvent success begin:252<*> end:252<*>,436
+74ff6441,"timeStamp back,extendReportTimeStamp=1514<*>000",651
+b26107b2,"startSync hiSyncOption = <*> syncMethod=2, syncScope=0, syncDataType=20000, syncModel=2, pushAction=0},app = 1 who = 1",107
+f52d2395,getTodaySportData <*>,206
+46053b8c,onStandStepChanged 3786,389
+f3e57303,<*> : <*> <*> 0,11
+5cb5da8c,calculateAltitudeWithCache totalAltitude=0,3859
+5cdf7db4,REPORT : <*> <*> <*> <*>,8822
+8e829e30,<*> false,30
+75adfc66,<*> <*> is <*>,157
+efbbbe85,flushTempCacheToDB by ext,244
+3ceb5f8b,"new date =20171224, type=400<*>",1077
+dcafbafc,isScreenOn false,185
+75638e92,FAILED_SCREEN_OFF block report,185
+90c82b96,calculateCaloriesWithCache totalCalories=19145,147
+9f815bc3,onStandStepChanged 5485,131
+03f2bbd7,calculateAltitudeWithCache totalAltitude=30,1986
+b0190ab5,processHandleBroadcastAction <*>,10
+34a46668,onReceive action: android.intent.action.<*>,5
+9e6b5417,<*> : <*> <*>,10
+b1bfd4af,<*> <*> = <*> <*> <*> <*> <*> = <*> <*> <*> <*>,155
+8b38e285,<*> first <*> <*>,5
+1e170df9,init<*> <*> <*> is <*>,5
+6a724120,calculateAltitudeWithCache totalAltitude=90,2610
+c72ad669,calculateAltitudeWithCache totalAltitude=120,678
+3f605027,REPORT : <*> <*> <*> 120,500
+03789998,calculateAltitudeWithCache totalAltitude=150,2168
+821f0ba3,REPORT : <*> <*> <*> 150,1857
+7cee4bd2,calculateAltitudeWithCache totalAltitude=180,794
+a1aa3a25,REPORT : <*> <*> <*> 180,738
+775ba176,calculateAltitudeWithCache totalAltitude=210,1996
+6c4b6c37,REPORT : <*> <*> <*> 210,1778
+bd52ef51,calculateAltitudeWithCache totalAltitude=270,631
+812a5a6b,REPORT : <*> <*> <*> 270,526
+64f617b6,calculateAltitudeWithCache totalAltitude=360,923
+8244695b,REPORT : <*> <*> <*> 360,783
+2f0d317a,onStandStepChanged 8449,127
+0e90c4e1,calculateCaloriesWithCache totalCalories=293037,101
+ebe302ee,calculateAltitudeWithCache totalAltitude=390,285
+c145f72f,REPORT : <*> <*> <*> 390,259
+f8e29892,calculateAltitudeWithCache totalAltitude=420,314
+8da2ae0d,REPORT : <*> <*> <*> 420,254
+78198492,calculateAltitudeWithCache totalAltitude=510,1387
+05ac96c0,REPORT : <*> <*> <*> 510,1298
+b87d2d41,calculateAltitudeWithCache totalAltitude=540,234
+d680186b,REPORT : <*> 1<*> <*> 540,227
+cbcd504a,calculateAltitudeWithCache <*>,65
+a34bbfc6,calculateAltitudeWithCache totalAltitude=630,595
+ed971e23,REPORT : <*> <*> <*> 630,517
+11b9c9ca,calculateAltitudeWithCache totalAltitude=690,120
+6ea8c04c,onStandStepChanged 11903,192
+c44a6540,"new date =20171225, type=400<*>",925
+ff3dc1cd,calculateAltitudeWithCache totalAltitude=60,2053
+8a7075d9,calculateAltitudeWithCache totalAltitude=330,553
+02a28df5,REPORT : <*> <*> <*> 330,517
+80ce9198,calculateAltitudeWithCache totalAltitude=480,881
+defbd06c,REPORT : <*> <*> <*> 480,753
+0fcac6cc,calculateAltitudeWithCache totalAltitude=570,2048
+366e39b5,REPORT : <*> <*> <*> 570,1825
+80183cd9,"new date =20171226, type=400<*>",440
+014e3d9a,onStandStepChanged 3320,125
+4e66df21,calculateCaloriesWithCache totalCalories=144104,112
+19235206,onStandStepChanged 4554,110
+6f67d5af,"new date =20171227, type=400<*>",443
+394111ea,onStandStepChanged 9559,140
+e8665ab3,calculateAltitudeWithCache totalAltitude=300,1202
+df5e4b8d,REPORT : <*> <*> <*> 300,933
+f369db11,onStandStepChanged 12876,141
+2e29480a,calculateCaloriesWithCache totalCalories=221843,110
+83135171,onStandStepChanged 12910,120
+4a869aa3,"new date =20171228, type=400<*>",435
+45968d76,"new date =20171229, type=400<*>",318
+b9c4cca0,REPORT : <*> 336 10088 0,108
+5af7e059,calculateCaloriesWithCache totalCalories=76051,173
+80813f83,onStandStepChanged 21769,184
+261f2597,onStandStepChanged 23265,152
+6b2bbcf1,calculateCaloriesWithCache totalCalories=120684,131
+3f5876db,"new date =20171230, type=400<*>",654
+5c73a009,REPORT : <*> 414 12423 0,106
+0f88eece,onStandStepChanged 654,176
+be23a2e8,calculateAltitudeWithCache totalAltitude=450,337
+e71aa381,REPORT : <*> <*> <*> 450,301
+e8ee4ec5,"new date =20171231, type=400<*>",825
+5326c9d9,calculateCaloriesWithCache totalCalories=342,116
+b7fe9f67,"new date =20180101, type=400<*>",281
+d866e85f,onStandStepChanged 14658,160
+6ac42ab3,calculateCaloriesWithCache totalCalories=138536,109
+d5316dd5,"new date =20180102, type=400<*>",1705
+b3bb5ee9,calculateAltitudeWithCache totalAltitude=660,798
+94b36ea4,REPORT : <*> <*> <*> 660,723
+eab49e10,calculateAltitudeWithCache totalAltitude=810,282
+7aa08aef,REPORT : 23<*> 16<*> <*> 810,280
+dcd000d8,calculateAltitudeWithCache totalAltitude=840,239
+e01c89d5,REPORT : 23<*> 16<*> 50<*> 840,133
+d7b022f6,onStandStepChanged 9010,150
+5790d794,"new date =20180103, type=400<*>",117

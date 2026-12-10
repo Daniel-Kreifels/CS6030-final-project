@@ -1,0 +1,35 @@
+
+=== Evaluation on BGL ===
+start parsing.
+Parsing file: ../../full_dataset/BGL/BGL_full.log
+  0%|          | 0/38 [00:00<?, ?it/s]  3%|▎         | 1/38 [00:10<06:36, 10.72s/it]  5%|▌         | 2/38 [00:17<04:56,  8.23s/it]  8%|▊         | 3/38 [00:40<08:44, 14.99s/it] 11%|█         | 4/38 [00:53<08:03, 14.22s/it] 13%|█▎        | 5/38 [00:57<05:55, 10.76s/it] 16%|█▌        | 6/38 [01:33<10:16, 19.26s/it] 18%|█▊        | 7/38 [02:31<16:31, 31.99s/it]Traceback (most recent call last):
+  File "/home/danie/projects/loghub-2.0/benchmark/evaluation/.runner_AEL_92386.py", line 107, in <module>
+    evaluator(
+  File "/home/danie/projects/loghub-2.0/benchmark/evaluation/../evaluation/utils/evaluator_main.py", line 88, in evaluator
+    p.join(timeout=TIMEOUT)
+ 18%|█▊        | 7/38 [12:39<56:02, 108.46s/it]
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/multiprocessing/process.py", line 149, in join
+    res = self._popen.wait(timeout)
+Process Process-1:
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/multiprocessing/popen_fork.py", line 40, in wait
+    if not wait([self.sentinel], timeout):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/multiprocessing/connection.py", line 948, in wait
+    ready = selector.select(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/selectors.py", line 415, in select
+    fd_event_list = self._selector.poll(timeout)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/danie/projects/loghub-2.0/benchmark/evaluation/../logparser/AEL/AEL.py", line 50, in parse
+    self.categorize()
+  File "/home/danie/projects/loghub-2.0/benchmark/evaluation/../logparser/AEL/AEL.py", line 87, in categorize
+    if log == event.Eventstr:
+       ^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

@@ -1,0 +1,153 @@
+
+=== Evaluation on Mac ===
+start parsing.
+Process Process-1:
+Traceback (most recent call last):
+  File "/home/danie/projects/loghub-2.0/benchmark/evaluation/.runner_Spell_36435.py", line 88, in <module>
+    evaluator(
+  File "/home/danie/projects/loghub-2.0/benchmark/evaluation/../evaluation/utils/evaluator_main.py", line 88, in evaluator
+    p.join(timeout=TIMEOUT)
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/multiprocessing/process.py", line 149, in join
+    res = self._popen.wait(timeout)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/multiprocessing/popen_fork.py", line 40, in wait
+    if not wait([self.sentinel], timeout):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/multiprocessing/connection.py", line 948, in wait
+    ready = selector.select(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/selectors.py", line 415, in select
+    fd_event_list = self._selector.poll(timeout)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/danie/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/danie/projects/loghub-2.0/benchmark/evaluation/../logparser/Spell/Spell.py", line 272, in parse
+    self.outputResult(logCluL)
+  File "/home/danie/projects/loghub-2.0/benchmark/evaluation/../logparser/Spell/Spell.py", line 206, in outputResult
+    self.df_log["ParameterList"] = self.df_log.apply(self.get_parameter_list, axis=1)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danie/projects/CS6030-final-project/.venv/lib/python3.11/site-packages/pandas/core/frame.py", line 9423, in apply
+    return op.apply().__finalize__(self, method="apply")
+           ^^^^^^^^^^
+  File "/home/danie/projects/CS6030-final-project/.venv/lib/python3.11/site-packages/pandas/core/apply.py", line 678, in apply
+    return self.apply_standard()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danie/projects/CS6030-final-project/.venv/lib/python3.11/site-packages/pandas/core/apply.py", line 798, in apply_standard
+    results, res_index = self.apply_series_generator()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danie/projects/CS6030-final-project/.venv/lib/python3.11/site-packages/pandas/core/apply.py", line 814, in apply_series_generator
+    results[i] = self.f(v)
+                 ^^^^^^^^^
+  File "/home/danie/projects/loghub-2.0/benchmark/evaluation/../logparser/Spell/Spell.py", line 328, in get_parameter_list
+    parameter_list = re.findall(template_regex, row["Content"])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danie/projects/CS6030-final-project/.venv/lib/python3.11/site-packages/regex/regex.py", line 338, in findall
+    return pat.findall(string, pos, endpos, overlapped, concurrent, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Parsing file: ../../full_dataset/Mac/Mac_full.log
+Processed 1.0% of log lines.
+Processed 2.0% of log lines.
+Processed 3.0% of log lines.
+Processed 4.0% of log lines.
+Processed 5.0% of log lines.
+Processed 6.0% of log lines.
+Processed 7.0% of log lines.
+Processed 8.0% of log lines.
+Processed 9.0% of log lines.
+Processed 10.0% of log lines.
+Processed 11.0% of log lines.
+Processed 12.0% of log lines.
+Processed 13.0% of log lines.
+Processed 14.0% of log lines.
+Processed 15.0% of log lines.
+Processed 15.9% of log lines.
+Processed 16.9% of log lines.
+Processed 17.9% of log lines.
+Processed 18.9% of log lines.
+Processed 19.9% of log lines.
+Processed 20.9% of log lines.
+Processed 21.9% of log lines.
+Processed 22.9% of log lines.
+Processed 23.9% of log lines.
+Processed 24.9% of log lines.
+Processed 25.9% of log lines.
+Processed 26.9% of log lines.
+Processed 27.9% of log lines.
+Processed 28.9% of log lines.
+Processed 29.9% of log lines.
+Processed 30.9% of log lines.
+Processed 31.9% of log lines.
+Processed 32.9% of log lines.
+Processed 33.9% of log lines.
+Processed 34.9% of log lines.
+Processed 35.9% of log lines.
+Processed 36.9% of log lines.
+Processed 37.9% of log lines.
+Processed 38.9% of log lines.
+Processed 39.9% of log lines.
+Processed 40.9% of log lines.
+Processed 41.9% of log lines.
+Processed 42.9% of log lines.
+Processed 43.9% of log lines.
+Processed 44.9% of log lines.
+Processed 45.9% of log lines.
+Processed 46.9% of log lines.
+Processed 47.8% of log lines.
+Processed 48.8% of log lines.
+Processed 49.8% of log lines.
+Processed 50.8% of log lines.
+Processed 51.8% of log lines.
+Processed 52.8% of log lines.
+Processed 53.8% of log lines.
+Processed 54.8% of log lines.
+Processed 55.8% of log lines.
+Processed 56.8% of log lines.
+Processed 57.8% of log lines.
+Processed 58.8% of log lines.
+Processed 59.8% of log lines.
+Processed 60.8% of log lines.
+Processed 61.8% of log lines.
+Processed 62.8% of log lines.
+Processed 63.8% of log lines.
+Processed 64.8% of log lines.
+Processed 65.8% of log lines.
+Processed 66.8% of log lines.
+Processed 67.8% of log lines.
+Processed 68.8% of log lines.
+Processed 69.8% of log lines.
+Processed 70.8% of log lines.
+Processed 71.8% of log lines.
+Processed 72.8% of log lines.
+Processed 73.8% of log lines.
+Processed 74.8% of log lines.
+Processed 75.8% of log lines.
+Processed 76.8% of log lines.
+Processed 77.8% of log lines.
+Processed 78.8% of log lines.
+Processed 79.7% of log lines.
+Processed 80.7% of log lines.
+Processed 81.7% of log lines.
+Processed 82.7% of log lines.
+Processed 83.7% of log lines.
+Processed 84.7% of log lines.
+Processed 85.7% of log lines.
+Processed 86.7% of log lines.
+Processed 87.7% of log lines.
+Processed 88.7% of log lines.
+Processed 89.7% of log lines.
+Processed 90.7% of log lines.
+Processed 91.7% of log lines.
+Processed 92.7% of log lines.
+Processed 93.7% of log lines.
+Processed 94.7% of log lines.
+Processed 95.7% of log lines.
+Processed 96.7% of log lines.
+Processed 97.7% of log lines.
+Processed 98.7% of log lines.
+Processed 99.7% of log lines.
+Processed 100.0% of log lines.

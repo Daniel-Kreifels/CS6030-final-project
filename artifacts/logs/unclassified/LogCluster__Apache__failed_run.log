@@ -1,0 +1,16 @@
+parseing result exist.
+
+=== Evaluation on Apache ===
+parsing time:  -1
+Evaluate on complex mode:  3
+length of filter templates:  1
+Start compute grouping accuracy
+  0%|          | 0/29 [00:00<?, ?it/s]100%|██████████| 29/29 [00:00<00:00, 754.09it/s]
+Grouping_Accuracy (GA): 1.0000, FGA: 1.0000,
+Grouping Accuracy calculation done. [Time taken: 0.056]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.002]
+  0%|          | 0/11828 [00:00<?, ?it/s] 46%|████▌     | 5434/11828 [00:00<00:00, 54332.02it/s] 94%|█████████▍| 11111/11828 [00:00<00:00, 55760.60it/s]100%|██████████| 11828/11828 [00:00<00:00, 55483.92it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 1, Groundtruth : 1
+Template-level accuracy calculation done. [Time taken: 0.271]

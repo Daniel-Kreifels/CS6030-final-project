@@ -1,0 +1,16 @@
+parseing result exist.
+
+=== Evaluation on Proxifier ===
+parsing time:  -1
+Evaluate on complex mode:  3
+length of filter templates:  4
+Start compute grouping accuracy
+  0%|          | 0/8 [00:00<?, ?it/s]100%|██████████| 8/8 [00:00<00:00, 4148.67it/s]
+Grouping_Accuracy (GA): 0.0000, FGA: 0.0000,
+Grouping Accuracy calculation done. [Time taken: 0.006]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.001]
+  0%|          | 0/357 [00:00<?, ?it/s]100%|██████████| 357/357 [00:00<00:00, 59656.04it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 336, Groundtruth : 4
+Template-level accuracy calculation done. [Time taken: 0.008]

@@ -1,0 +1,23 @@
+{
+  "run_id": "run_0002",
+  "created_at": "2026-12-07T23:10:48+00:00",
+  "config_file": "/home/danie/projects/CS6030-final-project/configs/smoke_test.json",
+  "config": {
+    "parsers": [
+      "Drain"
+    ],
+    "datasets": [
+      "Proxifier"
+    ],
+    "dataset_type": "2k"
+  },
+  "rpr_path": "$LOGHUB_RPR",
+  "python_executable": "<Python executable used for this run>",
+  "requested_combinations": [
+    "2k::Drain::Proxifier"
+  ],
+  "finished_at": "2026-12-07T23:10:51+00:00",
+  "completed_combinations": [
+    "2k::Drain::Proxifier"
+  ]
+}

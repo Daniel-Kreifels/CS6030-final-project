@@ -1,0 +1,458 @@
+,EventTemplate,Count
+0a99c195c4f2a41442c132d568fda3d3,loaded properties from <*>met<*>,977
+4dc897008c5def306391cb2618a787bc,Scheduled snapshot period at <*> second(s).,978
+01ae60265f65f0997d6e5a4dc30c10a6,MapTask metrics system started,838
+3c5bb15c26cf3758cb1753584016eb2e,Executing with tokens:,978
+b99e6e31c420ddf6c98ae29b1483a781,"Kind: <*>, Service: <*>, Ident: (<*>)",909
+3887040516464d452bb9a4641e98aec3,Sleeping for <*>ms before retrying again. Got null now.,909
+6f1634617bbf3fa70beaf16937ce8240,<*> for child: <*>,907
+fb144411124f4333918ff13afafdf806,"session.id is deprecated. Instead, use <*>",907
+fc4324ddcbb0591cfbcf34caf79abfcd,ProcfsBasedProcessTree currently is supported only on Linux.,905
+ce10d82cd70c0fccf5f882eb698ed6ac,Using ResourceCalculatorProcessTree : <*>,905
+b063b2332a85bad41ce366129d606585,Processing split: <*>,834
+231d7aa0929c1121f042b74ee7560f43,(EQUATOR) <*>),2742
+99a227edf5a359118dad0131087d7da5,<*>: <*>,834
+fefbdbcffcb0a71278b264ad027d2100,soft limit at <*>,834
+fe766f3e97c2a9d6d289ea2284452d32,bufstart = <*>; bufvoid = <*>,834
+6e49102f2a3a2379fa471aed0b8bd386,kvstart = <*>; length = <*>,834
+b6a9d91542a96e0ad621ae0026d27316,Map output collector class = <*>,834
+895d7761cf4e52304d5b9dd5c95bc978,Spilling map output,5339
+73864aa57b0a89c90b986b54f295a325,bufstart = <*>; bufend = <*>; buf<*> = <*>,1480
+cc0e7b9ff745ab3dc19be6729ca24b5f,kvstart = <*>); kvend = <*>); length = <*>,5339
+e6c143fb30a80e93859113112e56d486,(EQUATOR) <*>(<*>),2800
+cdf7dd93b2c94de3e8fed10c7559d198,Finished spill <*>,5204
+33b484677833ed52021723c5b928039c,(RESET) equator <*>),2865
+36ab94b893b4ad9673af501c3b7e3920,bufstart = <*>; bufend = <*>; bufvoid = <*>,3859
+4ccea50214fd8123a432f9404c968528,I/O error constructing remote block reader.,16
+4ed108376bea05e9a5296f095a9fe0fd,"Failed to connect to <*> for block, add to deadNodes and continue. java.net.ConnectException: Connection timed out: no further information",5
+dce46fdcc7b1c9ad19eb2cfc2467ebad,Successfully connected to <*>,6
+f2748d4f0e296dab3a16e13bd2ff61f7,(RESET) equator <*>(<*>),913
+0491d81ffe9c3c8dc28df7e0469c5030,Starting flush of map output,644
+7707888feea112acf4159ddd103034c2,Merging <*> sorted segments,646
+2f50538743dbce380d8847a60aad0943,"Down to the last merge-pass, with <*> segments left of total size: <*>",569
+c34d1ba1bfa63f25cee0fc394d167398,Task:attempt<*> is done. And is in the process of committing,625
+ecb014778c53df10a824a845b47e0ffa,Task 'attempt<*>' done.,616
+e65c73a1ea8c0757a5e962a1e0076194,"Failed to connect to <*> for block, add to deadNodes and continue. java.net.ConnectException: Connection refused: no further information",1
+519685c5628c2d270755feac00cb9c9a,(RESET) equator <*> k<*>),120
+5be2cae88baada05a6764190a6ac6944,"Down to the last merge-pass, with <*> segments left of total size: <*> bytes",109
+18ab5be94d8e4c12421a1517815c07fa,ReduceTask metrics system started,71
+e223c99a3cee7539340f8753c5214d80,Using ShuffleConsumerPlugin: <*>,70
+1ab4b6501cf6e3da5e78bbe9a2bb6e00,"MergerManager: memoryLimit=<*>, maxSingleShuffleLimit<*>, mergeThreshold<*>, ioSortFactor=<*>, memTo<*>MergeOutputsThreshold=<*>",71
+1ad5a5a060ddee8fee98d46323026194,<*> Thread started: EventFetcher for fetching Map Completion Events,71
+a44de212db6213f836955b1e56d9531c,<*>: Got 3 new map-outputs,8
+13d669b7990b039a920fbf949bd13258,Assigning <*> with <*> to fet<*>,390
+49599d0a2e3358f417b5d4ada7ec6c06,Assigning <*> to fet<*>,82
+32b73354d4ecfba2e1e4fdc85475e7e1,assigned <*> of <*> to <*> to <*>,429
+3bed416c46485f44bf21aca15ce768c7,for url=<*>?<*>red<*>map=<*> sent hash and received reply,23
+851fb56eeb169535d932e03fec22639a,for url=<*>?job=<*>red<*>=<*>map=<*> sent hash and received reply,6
+b0d32eeee1cacb7d95b2a8a63a508051,<*>: Shuffling to disk since <*> is greater than maxSingleShuffleLimit (<*>),667
+2f31f16380ab90677a6446b0f659e8d0,fetcher<*> about to shuffle output of map <*> decomp: <*> len: <*> to <*>K,165
+c5c99fa228e0155a8cc37da16759d145,fetcher#<*> about to shuffle output of <*> decomp: <*> len: <*> to <*>,24
+8d8a633f5e0a713e7d49fe6cf1145ed8,<*>: Got <*> new map-outputs,382
+fdb5d5626532ff28e7c012dfde3d9a2c,Ignoring obsolete output of KILLED map-task: '<*>,66
+7cd4da46bfd5aa2f457a00c58d3c06c7,Created MRA<*>Master for application <*>,47
+c351cc4a23cb53c923cb777aabec9b67,"Kind: <*>, Service: , Ident: (appAttemptId { <*>_id { <*>: <*>tim<*>: <*> attemptId: <*> keyId: <*>)",31
+c0c8618d6ffa2268d6cc99e1f60388f8,OutputCommitter set in config null,69
+8577a9b72c74a6d52efd160f235c74dc,OutputCommitter is <*>Committer,69
+3a2b3aef75ba2456a4dd56f9caea5089,Registering class <*> for class <*>,414
+d39d76fe70227288240722f99cb6863e,Registering class <*> for class <*>Dis<*>,69
+cee6b22a1c260b1700efdf3c560d2953,Registering class <*> for class <*>Dispatcher,138
+8ea261c57e4e418335e8bf646b90e59d,Default file system [<*>],226
+3a03968c42cd2288bc4788ac3898e9eb,Emitting job history data to the timeline server is not enabled,69
+fc657c96e073f499f858408947b13d16,MRAppMaster metrics system started,69
+9c396752b9f03e578ab204d7d6c13f57,Adding job token for <*> to jobTokenSecretManager,69
+ce54fccc76717b4e0761b62d56551570,Not uberizing <*> because: not enabled; too many maps; too much input;,69
+7b90175f24ef419f0a1fc854918802b2,Input size for job <*> = <*>. Number of splits = <*>,69
+70d3f175e1132a0031367fcaf777e614,Number of reduces for job <*> = <*>,69
+18dc3314bb2d8493a0f04b1b8bcda3a3,"MRA<*>Master launching normal, non-<*>ized, multi-container <*>.",50
+0211a8d683514c93a31f4aaf93296a17,Using callQueue class <*>,138
+70066a260001c5829480103e24790a85,Starting Socket Reader #<*> for port <*>,138
+0b0a461e9ff5b75ebedbea0ff83fe23c,Adding protocol <*> to the server,69
+ccc17099aa436b345b7d9f3aed5d32f1,IPC Server Responder: starting,138
+73b103d7c6182ee607995d4fa44ec9b7,IPC Server listener on <*>: starting,138
+81b07bffb1e2b2b39cb75800c4349108,Instantiated MRClientService at <*>,69
+e7bd0b1cfc1952e11432bbfc5c3fd4d1,Logging to <*>(<*>) via <*>,69
+7bec5cbf062ed2e9f36e081644eac13c,Http request log for <*> is not defined,69
+f3196751168a466f9e99d298364343e6,Added global filter 'safety' (class=<*>),69
+38612d3ca83256bf3572b50a30cc37d4,Added filter <*>TER (class=<*>) to context <*>,138
+c5e95c21437b547d6172f04edab52191,adding path spec: <*>,138
+8aa207885a9039f39367c6fe5fb6d84e,Jetty bound to port <*>,68
+bfdae00164a8e120d8a1219285126ce5,jet<*>,69
+5dd24f37d87e895960634abe45731ce6,Extract jar:<*> to <*>,69
+de235edbb717ff2afabd359b7848deba,Started HttpServer<*>Select<*>ConnectorWith<*>Startup<*>,57
+8850209a946173b0e2c255548e9fd7a9,Web app <*> started at <*>,69
+5ba9445a5aa4232ee630ad9abf9c1bf7,Registered webapp guice modules,69
+6af6b73e42986fcdae667aa5d7421e62,JOB_CREATE <*>,69
+6a0630bef6ffcb8651c31e8ea66ad6e0,nodeBlacklistingEnabled:<*>,69
+07a75a5d8348326d2d76b43cadee47dd,maxTaskFailuresPerNode is <*>,69
+168a08694556f3477982166850695a43,blacklistDisablePercent is <*>,69
+4de40bfab189899a018ef285d135c989,Connecting to ResourceManager at <*>,69
+e5d98c45fccd840444ad03472eda272c,"maxContainerCapability: <memory:<*>, vCores:<*>",69
+62365dbe50a48f142baead1e99f0c9ac,queue: default,69
+293bdc8749bb71e357ec03b33ec771b3,Upper limit on the thread pool size is <*>,69
+e3d9051ad54c8be016d5b896232fe253,<*>x<*> : <*>,69
+e999b9051410b489824fe78397fa0d57,Resolved <*> to <*>,3297
+af0da6f2b83111ea96cc185958e5fb97,<*> Task Transitioned from NEW to SCHEDULED,684
+83c1b8edafb233368abbee547b3021cd,<*> TaskAttempt Transitioned from NEW to UNASSIGNED,951
+d51b9a84635209d7056661da31f04205,"mapResourceRequest:<memory:<*>, vCores:<*>",65
+954065f53aad1de7f29e7dbf4b113a73,"Event Writer setup for JobId: <*>, File: <*>",69
+f3cfcdcdaabefeacaf4a5e15a2f6ff69,Before Scheduling: PendingReds:<*> ScheduledMaps:<*> ScheduledReds:<*> AssignedMaps:<*> AssignedReds:<*> CompletedMaps:<*> CompletedReds:<*> ContAlloc:<*> ContRel:<*> HostLocal:<*> RackLocal:<*>,797
+88daa6a0d17d1c51b0b28fb4d8c46d6e,"getResources() for <*>: ask=<*> release= <*> newContainers=<*> finishedContainers=<*> resourcelimit=<memory<*>, vCores<*> knownNMs=<*>",746
+f9a611d4919f3b3a033d5d4ea9961bbf,"Recalculating schedule, headroom=<memory:<*>, vCores<*>",4415
+1fbfd66f28f479cded7c27fb6a2d2f3c,Reduce slow start threshold not met. completedMapsForReduceSlowstart <*>,3841
+0f71bb1fe0d1a63562c17bd4f4f4efcf,Got allocated containers <*>,606
+5e5f5ff952aefe9ddc4d18392b676790,Assigned container <*> to <*>,906
+b1bdc9c9bbb92b3a3b5192000a91b6c5,After Scheduling: PendingReds:<*> ScheduledMaps:<*> ScheduledReds:<*> AssignedMaps:<*> AssignedReds:<*> CompletedMaps:<*> CompletedReds:<*> ContAlloc:<*> ContRel:<*> HostLocal:<*> RackLocal:<*>,1249
+d2c1250a73aa6ffdfaecd09d84aa0851,The job-<*> file on the remote FS is <*>,69
+e287d903f17251736ba1ce69cdd57837,The job-conf file on the remote FS is <*>,69
+907fbe9d2f2ef8f9ca93d975afe3e8b0,Adding #<*> tokens and #<*> secret keys for <*> use for launching container,69
+e497a05e437386b847c4e5ef533fc844,Size of containertokens_dob is <*>,69
+944f8887adb2eb36d8bb8613f77721c7,Putting shuffle token in serviceData,69
+e03f95cbb1d883cabbe34ae8732f6c92,<*> TaskAttempt Transitioned from UNASSIGNED to ASSIGNED,906
+22b595dd068bea940a7bac977a1fad6b,Processing the event EventType: CONTAINER<*> for <*> taskAttempt <*>,1705
+df347da104f35d7cb28f1946d061b60e,Launching <*>,906
+fc9ef42a58ceb12776d2a712236d323f,Opening proxy : <*>,1757
+f4ac93f2fe307cb01fc2e240b1369080,Shuffle port returned by ContainerManager for <*> : <*>,906
+de7ea9f20fc3511fd04aeea921129cc8,TaskAttempt: [<*>] using containerId: [<*> on NM: <*>],826
+2a94fbafdd02ca65a47890b4895f7367,<*> TaskAttempt Transitioned from ASSIGNED to RUNNING,905
+e215e53252287da9c95db28f47c9c78b,ATTEMPT_START <*>,905
+a66db97c502d77259642456369c04b5e,<*> Task Transitioned from SCHEDULED to RUNNING,673
+08471463612786617a8d7d929ca8505e,Auth successful for <*> (auth:<*>),962
+60675cee056bdc528eb9916ebf97d45d,JVM with ID : <*> asked for a task,902
+2a1c144af5f17fc8455abca61c3a0c9c,JVM with ID: <*> given task: <*>,902
+3670935b991196c6c33ad097e396863e,Progress of TaskAttempt <*> is : <*>,45239
+a018cf56f3750ef3d835a9adff7e62e1,Exception in createBlockOutputStream,30
+21f9634036c3546dc0519e5e3858d9b5,Abandoning <*>,30
+ec6edfd18c28344822d8077e366f8d72,Excluding datanode <*>,30
+31cf9f34f1032fda216edcf5c328135a,Done acknowledgement from <*>,605
+fc14ae1a21abdabf0876d6cb3cd913a8,<*> TaskAttempt Transitioned from RUNNING to SUCCESS<*>CONTAINER<*>CLEANUP,267
+da04743deb2fbe736d114c8cd73c0e7d,KILLING <*>,851
+96c4192d063b69a229e87d41d8393ece,<*> TaskAttempt Transitioned from SUCCESS<*>ER<*>ANUP to SUCCEEDED,527
+007ded00ff26cccbbff849916a6986a4,Task succeeded with attempt <*>,701
+39fb7a0f5fd0f63ef58bb3bb93076a53,<*> Task Transitioned from RUNNING to SUCCEEDED,605
+3a2741bf7dba8dc390716c954dc78cf0,Num completed Tasks: <*>,701
+ec6b84b433abca5dbc77bf0afa72d2e5,Reduce slow start threshold reached. Scheduling reduces.,65
+983af3ff7d43a9ea7f47b5d1f451b88b,All maps assigned. Ramping up all remaining reduces:<*>,43
+ba0e1b89675399fba45942029ed7a831,Received completed container <*>,826
+1d180b41f834d1d9718bb43b8f241bfc,Diagnostics report from <*>: Container killed by the ApplicationMaster.,733
+ff65c70615b2273d28cc7e7128717714,Assigned to reduce,73
+be4da74d6af2e42dbfb26191819bdf8b,DefaultSpeculator.addSpeculativeAttempt -- we are speculating <*>,255
+71478d85a48c2581ffa9967d9d15301d,We launched <*> speculations. Sleeping <*> milliseconds.,255
+36d44cb081049fc5164fd54a80d3d45e,Scheduling a redundant attempt for <*>,194
+b53b8ef42db9030ea77be3de71014eef,Progress of TaskAttempt <*> is : <*>.<*>,643
+bb7715fcb4fe2e5eb136132c9988d31d,<*> TaskAttempt Transitioned from RUNNING to SUCCESS<*>TAINER<*>CLEANUP,228
+f60fcac3e38e0e1cb09d4ba2ab5740bd,MapCompletionEvents request from <*>. startIndex <*> maxEvents <*>,18007
+01213dad0f11aa6e8c5bd5fda7c45f1e,Killing taskAttempt:att<*> because it is running on unusable node<*>,16
+4bfd2ebb9915574426efe6435b663077,<*> TaskAttempt Transitioned from RUNNING to <*>ER<*>ANUP,195
+228f590f0235435e172ed0865a6328f9,Diagnostics report from <*>: Container released on a *lost* node,55
+bc724d8a52efccfb9c55f24d441d11d3,<*> TaskAttempt Transitioned from <*> to <*>UP,162
+1511363c19bdf6bba6a0572215469734,Could not delete <*>,216
+f015c43b05898b5df14fb0cba48303ed,<*> TaskAttempt Transitioned from <*>AN<*> to KILLED,5
+abde34e4fab8ac55fc3aa023dc9fe58e,<*> TaskAttempt Transitioned from <*> to KILLED,201
+81c1c3089f3c297e4c85e7a09d5490fb,"completedMapPercent <*> totalResourceLimit:<memory<*>, vCores<*> finalMapResourceLimit:<memory:<*> vCores<*> finalReduceResourceLimit:<memory:<*> vCores<*> netScheduledMapResource:<memory<*>Cores<*> netScheduledReduceResource:<memory<*>C<*>",1
+abfa93ddc7856b91d19542bdbdafbf75,Ramping up <*>,31
+a686608dd9ddafe5bbb70b13ab6c32ed,Socket Reader #<*> for port <*>: readAndProcess from client <*> threw exception [<*>Exception: An existing connection was forcibly closed by the remote host],216
+b4c03c0a01fc9e429e6a866ff5ce1e60,Issuing kill to other attempt <*>,182
+e40d189d780d81ae3e70d2665697a3c3,<*> TaskAttempt Transitioned from UNASSIGNED to KILLED,3
+80a17a24ce4da49b41cf40b0468ec98b,"getResources() for <*>: ask=<*> release= <*> newContainers=<*> finishedContainers=<*> resourcelimit=<memory:<*>, vCores<*> knownNMs=<*>",37
+71c3d1dc88237368d7cbd72cbc353c3d,Commit-pending state update from <*>,47
+9d6b18e5c68d016423f6f40dbb7a7114,<*> TaskAttempt Transitioned from RUNNING to COMMIT_PENDING,47
+7d812712650c97e9a458d1e3de5dd693,<*> given a go for committing the task output.,47
+3650dc5c250e7ee34d39196bc4aedd93,Commit go/no-go request from <*>,44
+03b922381350f96360f9871fa59c3285,Result of canCommit for <*>:<*>,47
+a85fe2949fa97120c91c4e2a955ed352,<*> TaskAttempt Transitioned from COMMIT_<*>ENDING to SUCCESS<*>ER<*>CLEANUP,47
+81e00d20e2f9392651935445bc5eae93,Calling handler for JobFinishedEvent,47
+dad8f9fa8e258e91d59809aa2b0e85e9,We are finishing cleanly so this is the last retry,50
+d28f8255ac786750f7a23318a35922e8,Notify RMCommunicator is<*>LastRetry: true,50
+b2ea851db8b768381b94fd997f0269fa,RMCommunicator notified that shouldUnregistered is: true,50
+271fac3d0046424dcb8f17c4a13f6f15,Notify J<*>H is<*>LastRetry: true,50
+b288d94fef8fe65d304adb6212e75b90,JobHistoryEventHandler notified that forceJobCompletion is true,50
+2784eb317ba472bd043bacbd7dba8011,Calling stop for all the services,52
+c02382a8b24d367043cec84690c26c6b,Stopping JobHistoryEventHandler. Size of the outstanding queue size is <*>,52
+ee48465ba0088909284add3fc7bb51e0,Copying h<*> to h<*>,71
+18dbe181b4a34a58fb564de5190aa192,Copied to done location: <*>,94
+aed0c00fd0b4464eb83b92c1d9ce0a3f,Moved tmp to done: <*>,141
+9ae352d782798f94010240697e33cfbf,Setting job diagnostics to,48
+c45e2735d5a652c9c4755f4c5b2f50c2,History url is <*>,48
+fd1781789b34195f1fcedf9e45e95cd5,Waiting for application to be successfully unregistered.,45
+f88b4e7285d7b2677b2c2e333caf5036,Final Stats: PendingReds:<*> ScheduledMaps:<*> ScheduledReds:<*> AssignedMaps:<*> AssignedReds:<*> CompletedMaps:<*> CompletedReds:<*> ContAlloc:<*> ContRel:<*> HostLocal:<*> RackLocal:<*>,48
+cf25800b2dce3b35001437cb62830e0b,Deleting staging directory <*>,45
+fa5d86c29f17429e7309e5931ca501dc,Stopping server on <*>,47
+da6217ebdf11f704e0849be5cc7a1acb,Stopping IPC Server listener on <*>,48
+8429e6ccff15a59a090a41b17e59590e,Stopping IPC Server Responder,48
+f495a4ddb7230b5a6b88ed21786255b1,TaskHeartbeatHandler thread interrupted,48
+0561ba04deaa4f1a1bc32f32be7a4310,fetcher<*> about to shuffle output of <*> decomp: <*> len: <*> to <*>,96
+806d6f9ba7a147c4b577cbe858246247,Read <*> bytes from map-output for <*>,649
+2f9b8774e4d9ee63c6ef3b379e6c3e56,<*> freed by fet<*> in <*>,435
+4858f21165d82d1925829d4d4cb5d83a,fetcher<*> about to shuffle output of map <*> decomp: <*> len: <*> to DISK,32
+c519727fdd3ee4ba3a1891da23ebd9df,assigned 4 of 4 to <*> to <*>,14
+08df52d4a34398dce4309b9394f64a31,for url=<*>?job=<*>red<*>=<*>map=<*>att<*>att<*>att<*> sent hash and received reply,1
+a343c7c07506fcddde1135f80131d733,fetcher<*> about to shuffle output of map <*> decomp: <*> len: <*> to <*>,75
+70424a08b15a9e02c583b3d9e1fe4632,for url=<*>?<*>reduce<*>map=<*> sent hash and received reply,68
+aae8f33afd06586b496b83f33fe8e704,fetcher<*> about to shuffle output of <*> decomp: <*> len: <*> to <*>K,97
+d120a818244e4387c5e0f54f14a8c8ba,EventFetcher is interrupted.. Returning,54
+f3c8ba02c990f79ee095a68ce6b7805c,finalMerge called with <*> in-memory map-outputs and <*> on-disk map-outputs,56
+105acdebd6e159280f88faf8930278c4,"Merging <*> files, <*> bytes from disk",31
+c54fbca15ac92748dda2382d210e9413,"Merging <*> segments, <*> bytes from memory into reduce",56
+ca635f8fc1ce2cd1c66d4f9a59807ff7,Merging <*> intermediate segments out of a total of <*>,7
+414a416861059053fe1e60d50c507b72,"map<*> is deprecated. Instead, use <*>",56
+3766cffb9450fbf626217b004a4989b4,Task <*> is allowed to commit now,48
+e967b8174c12d10fdb8e071ac619cb6f,Saved output of task <*> to <*>,48
+5b6003cda13053bef71ab4f25c39df6a,"Kind: <*>, Service: , Ident: (appAttemptId { <*>_id { <*>: <*>tim<*> attemptId: <*> keyId: <*>)",28
+198f39286f935d8f30aaf8c7ed65da30,Recovery is enabled. Will try to recover from previous life on best effort basis.,15
+36c7effbc1356d5e64088a5a9924cb9c,Previous history file is at <*>,19
+f5694858da853c7fd2edef31bc029250,Read from history task <*>,96
+34e334b2fa32335888c44582da6eb2cd,Read completed tasks from history <*>,11
+a4f4ef261d722e6cfca527ef2370c7a9,"Recovering task <*> from prior app attempt, status was SUCCEEDED",96
+fad15977d455884400e9d62f5e3a28d3,<*> TaskAttempt Transitioned from NEW to SUCCEEDED,96
+337183eb7111ae4cb5ddc9a2f54a7b94,<*> Task Transitioned from NEW to SUCCEEDED,96
+551393b48a92c83724a9da8aef0efe40,TaskAttempt: [<*>] using containerId: [<*> on NM: [<*>],207
+2d982216d3dd9a57777f2c172d80aecc,<*> TaskAttempt Transitioned from NEW to KILLED,31
+2d40a19f9b296e375bfc8a0c864f073d,completedMapPercent <*> totalResourceLimit:<memory<*>C<*> finalMapResourceLimit:<memory:<*> finalReduceResourceLimit:<memory<*>C<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>C<*>,1
+63fbbb87ed08d3ab1133d8a95b049fa2,<*> TaskAttempt Transitioned from <*> to <*>,44
+791dfe6e23e5eed569a52a98dc830302,for url=<*>?<*>reduce=<*>map=<*> sent hash and received reply,42
+babae198aebbbccb1687c6dfc7c4ea65,for url=<*>?job=<*>reduce=<*>map=<*> sent hash and received reply,77
+ed8713078eccc4e69503f3d795e77081,fetcher#<*> about to shuffle output of map <*> decomp: <*> len: <*> to <*>,42
+7ae58fed3e8692eefd6a35ac41bcea83,"for url=<*>?job=<*>reduce=<*>map=<*>,att<*>,att<*> sent hash and received reply",1
+6e25acba105d3558c82a0477d2c82525,fetcher#<*> about to shuffle output of <*> decomp: <*> len: <*> to <*>K,20
+c81fb77b296b56dec59523cde490fc74,"Merging <*> files, <*> from disk",25
+c7929e376faa4b86bf19facf3f508803,(RESET) equator <*>(<*>) <*>(<*>),145
+1f3b539d2a4f47b869ead1942f1ed53f,Stopping MapTask metrics system...,302
+58e2370ee8b81b0ea26509b40f8b23e9,MapTask metrics system stopped.,302
+4ae2b9bb9069b64b2a1af4a0118e0efd,MapTask metrics system shutdown complete.,302
+ff721f470d0bc9aed7f0470bcfd9b06a,(RESET) equator <*>(<*>(<*>),472
+d1f3f53b855192586e07b0946e4ccfbf,"Communication exception: java.<*>.IOException: Failed on local exception: java.<*>.IOException: An existing connection was forcibly closed by the remote host; Host Details : local host is: <*>""; destination host is: <*>;",12
+ab31f84b28d253c2afb5a14dbddc5a9b,Retrying connect to server: <*>. Already tried <*> time(s); maxRetries=<*>,2517
+5f58d05d18331935e000180886a14f13,(RESET) equator <*>) <*>(<*>),41
+0e469d6d928c0db81a61c162387bca27,Merging 3 sorted segments,32
+c0aa49a4f835dbbd3a06df33d919d63f,"Releasing unassigned and invalid container Container: [ContainerId: <*>, NodeId: <*>, NodeHttpAddress: <*>, Resource: <*> Priority: <*>, Token: <*> ]. RM may have assignment issues",7
+85b23688370cb309774f672b6744ea72,Container complete event for unknown container id <*>,19
+1dc620c9585122bf81febce87e13466d,"Cannot assign container Container: [ContainerId: <*>, NodeId: <*>, NodeHttpAddress: <*>, Resource: <*> Priority: <*>, Token: <*> ] for a map as either container memory less than required <*> or no pending map tasks - maps.isEmpty=<*>",12
+36af0294ba614b7b96d3d92a9deb775e,<*>: Got 2 new map-outputs,24
+87bf7dcdd70805bb1dc1c329ceadaccd,fetcher#<*> about to shuffle output of map <*> decomp: <*> len: <*> to <*>K,77
+8b6ad6b46fd406a0ddded19f2e6babed,Exception in getting events,3
+98d78e8d7f8ee4fb70c79d0d31289f91,"Communication exception: java.<*>.IOException: Failed on local exception: java.<*>IOException: An existing connection was forcibly closed by the remote host; Host Details : local host is: <*>""; destination host is: <*>;",27
+3e9b13907868d80078711c864372db5d,"Retrying connect to server: <*>. Already tried <*> time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=<*>, sleepTime=<*> MILLISECONDS)",1048
+1a1988ee007e7991adfc65faf5cadf5c,Started HttpServer<*>Select<*>With<*>Startup<*>,12
+d592b604837b2961f90ab886e712477a,completedMapPercent <*> totalResourceLimit:<memory<*> vCores<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<<*>C<*>,3
+55b4239f040f93ddb25cc54eaa989f2b,completedMapPercent <*> totalResourceLimit:<memory<*> vCores<*> finalMapResourceLimit:<memory:<*> vCores<*> finalReduceResourceLimit:<memory:<*> vCores<*> netScheduledMapResource:<memory<*>ores<*> netScheduledReduceResource:<memory<*>C<*>,17
+3bbd684d43a628b131cdf58891a135ca,completedMapPercent <*> totalResourceLimit:<memory<*> vCores<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory:<*> vCores<*> netScheduledMapResource:<memory<*>Cores<*> netScheduledReduceResource:<memory<*>Cores<*>,1
+83fb7432b3e62c5b9eff55140b460ddd,Killing taskAttempt:att<*> because it is running on unusable node:<*>,39
+c8ced535a9116215a5235d8f2033e383,Address change detected. Old: <*> New: <*>,5795
+78939ff32a37e6da3e41e07f216e6226,Failed to renew lease for <*> for <*> seconds. Will retry shortly ...,5263
+b4ff2357efb3801fdecbf1eb100e8e3f,ERROR IN CONTACTING RM.,480
+110e14932193adf92b8c5a1ea08572a7,Failed to renew lease for <*> for 72 seconds. Will retry shortly ...,4
+33e86c9e35f9a9fae86f66022167db0b,for url=<*>?<*>map=<*> sent hash and received reply,15
+fc244e22d76b03f4fdf160d0c8f5cc42,fetcher<*> about to shuffle output of <*> decomp: <*> len: <*> to DISK,13
+2bd28c836cdad615040e8ff5bb1067c5,for url=<*>?<*>=<*>map=<*> sent hash and received reply,6
+ebea70ef52359c464ad69c9c8b0de78d,Communication exception: java.net.ConnectException: Call From <*> to <*> failed on connection exception: java.net.ConnectException: Connection timed out: no further information; For more details see: <*>,1
+aac7816ba545abae2a2eff1a65dc721e,for url=<*>?job=<*>=<*>map=<*> sent hash and received reply,9
+8de39446ca36b881b36b4682a4e77d62,"for url=<*>?job=<*>=<*>map=att<*>,att<*>att<*>att<*>att<*>att<*>,att<*> sent hash and received reply",1
+f28f8b0ad271048a340a2216c697fd93,<*> freed by <*> in <*>,11
+21c9ca071b117f58c808c6a989da1149,TaskAttempt killed because it ran on unusable node <*>. AttemptId:<*>,25
+3c2ded8f702fdbb39a630182d8a2aa9f,<*> TaskAttempt Transitioned from SUCCEEDED to KILLED,16
+8478ab23bb3b2c5d9cba4ab981bbd081,<*> Task Transitioned from SUCCEEDED to SCHEDULED,16
+0387df23e90d4679fe85ecd9b9194e49,Processing the event EventType: CONTAINER<*> for <*>Attempt <*>,13
+18872ca08959bd1c3b55161d757a68ef,Copying h<*> to <*>,23
+a3eed4899c72aa5b9caefc634a9d9d20,completedMapPercent <*> totalResourceLimit:<memory<*>C<*> finalMapResourceLimit:<memory<*> finalReduceResourceLimit:<memory<*>C<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>C<*>,4
+dde8a4a5bf8c39f5d93e9dae2a21bb6b,"getResources() for <*>: <*>=<*> release= <*> newContainers=<*> finishedContainers=<*> resourcelimit=<memory<*>, vCores<*> knownNMs=<*>",57
+e76c16e6fa2c93e5a10712409d809093,for url=<*>?job<*>reduce<*>map=<*> sent hash and received reply,9
+42ee83534681fbd1d77931a909f5c642,"for url=<*>?job=<*>red<*>=<*>map=<*>,att<*>,att<*>att<*> sent hash and received reply",1
+0e5c4a3d15bfa9274d9aa496cff545a6,Stopping ReduceTask metrics system...,15
+e2e3dd32bcfb3f30d8489802297303cb,ReduceTask metrics system stopped.,15
+17af1c22544c1334e8194992e16c39de,ReduceTask metrics system shutdown complete.,15
+8debe20cbaba3bb44bcfa4adda7f1b6e,Created M<*>Master for application <*>,19
+7a252471be8e9626fd0a989ff0c8d5f9,completedMapPercent <*> totalResourceLimit:<memory<*>C<*> finalMapResourceLimit:<memory<*>Cores<*> finalReduceResourceLimit:<memory<*>Cores<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>C<*>,2
+ae9d55f6c4b81b83ea1b4be4a1295a8d,"for url=<*>?job=<*>red<*>=<*>map=<*>,att<*>,att<*>,att<*> sent hash and received reply",1
+e16b17550518ae478c5ef403f53c6242,<*> freed by <*>,8
+7d95e44e2b707c407a0c0545aa5f2185,completedMapPercent <*> totalResourceLimit:<memory<*> vCores<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*>C<*> netScheduledReduceResource:<memory<*>Cores<*>,4
+e6d2bc876299418bc5478d5530bd845b,DFSOutputStream ResponseProcessor exception for block <*>,14
+20e4df2260bd0a97fab11221803729b9,Error Recovery for block <*> in pipeline <*>: <*> dat<*>,6
+b8c46ebfdc989946ae5db35829b3e217,Created M<*>Master for <*>,3
+2fb2498be2e8810f7c27fa8e768feff1,"MRA<*>Master launching normal, non-uberized, multi-container <*>.",19
+52d0725a76d2e5ab97d83f3d446145ef,completedMapPercent <*> totalResourceLimit:<memory<*>Cores<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*>C<*> netScheduledReduceResource:<memory<*>Cores<*>,45
+934fb3d54855f435faf4b1a5e627d8f8,"getResources() for <*>=<*> release= <*> newContainers=<*> finishedContainers=<*> resourcelimit=<memory<*>, vCores<*> knownNMs=<*>",37
+70b0f396d171db7f857aa77def2849df,completedMapPercent <*> totalResourceLimit:<memory<*>C<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<<*> netScheduledReduceResource:<<*>C<*>,1
+3f00d5bf3f420e3cad70763292a868c7,<*> TaskAttempt Transitioned from RUNNING to SUCCESS<*>ER<*>ANUP,50
+9554f3454f787c434ca85e40f25571d0,<*> TaskAttempt Transitioned from SUCCESS<*>UP to SUCCEEDED,38
+6d8b5f22d6861e4df4a20e342e797968,Processing the event EventType: CONTAINER<*> for <*>,2
+9c560b8acb5dd662b02f3b654c4d4a47,<*> TaskAttempt Transitioned from SUCCESS<*>ANUP to SUCCEEDED,24
+e0a3fb0d8551cd6d289ebd16b8f0ac24,<*> TaskAttempt Transitioned from RUNNING to <*>ANUP,1
+af6f7eeca16ba457d86e1052703e59e0,<*> TaskAttempt Transitioned from RUNNING to <*>ER<*>UP,19
+ad78fc1b169314df59b57b9a2ca9d83e,<*> TaskAttempt Transitioned from SUCCESS<*> to SUCCEEDED,7
+9849f177741082d954360cfb1fe93cdb,for url=<*>job<*>map=<*> sent hash and received reply,6
+13702e6b6bc97c631184c799ad0a949e,for url=<*>job<*>reduce<*>map=<*> sent hash and received reply,14
+d8c29b26281942461ae2ce0f4f329f17,for url=<*>?job=<*>reduce<*>map=<*> sent hash and received reply,42
+5feb86fee46076ffebf0b5370beae519,for url=<*>reduce<*>map=<*> sent hash and received reply,6
+c4656c7a81a16d8033ad97e1b8168ed2,"Failed to connect to <*> for block, add to deadNodes and continue. java.net.NoRouteToHostException: No route to host: no further information",10
+f97d272fada62e4885b78921cc81b749,Could not obtain <*> from any node: <*>Exception: No live nodes contain block <*> after checking nodes = <*> ignoredNodes = null No live nodes contain current block Block locations: <*> Dead nodes: <*> Will get new block locations from n<*>ode and retry...,5
+3349a27e393597f381e2428622daf2b7,"DFS chooseDataNode: got # <*> IOException, will wait for <*>.",6
+8a08c061dfe9d974557113ed8b9ee2ca,DFS Read,3
+c8a383644b7374731f008f78945b59af,Exception running child : java.net.NoRouteToHostException: No Route to Host from <*> to <*> failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: <*>,2
+b99c6b8e98d5cd9c76e74093611c3a6a,Runnning cleanup for the task,6
+450f350d8ac38e3691edc50da7eb4a6c,Exception cleaning up: java.net.NoRouteToHostException: No Route to Host from <*> to <*> failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: <*>,2
+d34c176ae6bacc33242ff0577b4b6929,Failed to renew lease for <*> for 30 seconds. Will retry shortly ...,3
+d7b803de759e86a4436e4f7e3f59c21f,Failed to renew lease for <*> for 45 seconds. Will retry shortly ...,3
+0da5e6a201d3353605f1d497283153bb,"Slow ReadProcessor read fields took <*>ms (threshold=<*>); ack: <*>: <*> status: SUCCESS status: ERROR downstreamAckTimeNanos: <*>, targets: [<*>]",5
+72351565453c3767011d2013f9673b6e,Data<*> Exception,3
+fca999571d08cab8dc42dc6bda3b7fa0,Task: <*> - exited : java.net.NoRouteToHostException: No Route to Host from <*> to <*> failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: <*>,2
+b6ca9b46773f71d0f8c8e2aa95b142db,Diagnostics report from <*>: Error: java.net.NoRouteToHostException: No Route to Host from <*> to <*> failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: <*>,4
+5905ac22cb1018acbadf91523fe5fc20,<*> TaskAttempt Transitioned from RUNNING to FAIL<*>TAINER<*>ANUP,3
+c5ec38918db174351a45e9c84e81f35f,<*> TaskAttempt Transitioned from FAIL<*> to FAIL<*>UP,2
+fb4ab5cbc314df70f97c11f4f2d57af4,Task cleanup failed for attempt <*>,2
+ea24ff5787d6d9dab9f26c181f0978aa,<*> TaskAttempt Transitioned from FAIL<*> to FAILED,10
+ab35ad647c4a6ea24bbea14147606088,Error writing History Event: <*>UnsuccessfulCompletionEvent<*>,1
+0e4be9d65d4116755c9fd5c59032b448,<*> failures on node <*>,10
+410c36f99d47f188d336eea58a6c7769,Added <*> to list of failed maps,10
+3ddf03fad5839262a26dd0e9f5442a98,Failed to renew lease for <*> for 90 seconds. Will retry shortly ...,3
+4d8d8ad933222ac9a5f4d1ebfb7fb411,Failed to renew lease for <*> for 100 seconds. Will retry shortly ...,3
+de724e0f17e868c8f3d27a71c75cd657,Failed to renew lease for <*> for 126 seconds. Will retry shortly ...,3
+157006bbce76945e143d1eb630fef8ce,Failed to renew lease for <*> for 180 seconds. Will retry shortly ...,3
+7b0c7a9074616bbf4de298132fa151b3,Failed to renew lease for <*> for 190 seconds. Will retry shortly ...,3
+316ed6d71b1d843530f45b87afdf1a4f,Failed to renew lease for <*> for 240 seconds. Will retry shortly ...,3
+5bfc197818747d7d6262ae602cf5d50c,Failed to renew lease for <*> for 270 seconds. Will retry shortly ...,3
+095cfe4ee79dbac7c441bcbc87455b78,Could not contact RM after <*>0000 milliseconds.,3
+5afc55b64d1c42c75c65abd303621b6a,Error communicating with RM: Could not contact RM after <*>0000 milliseconds.,3
+ca82cb88a892f5345456854c18269d4b,"In stop, writing event MAP_ATTEMPT_FAILED",1
+f19c84c7be80f64fc7396d0180ed39d0,Service JobHistoryEventHandler failed in state STOPPED; cause: <*>Exception: Attempt to process a enum when a union was expected.,1
+2b0eb994debfbd3ebf0f6d3f8f8271a3,Diagnostics report from <*>: cleanup failed for container <*> : java<*>.IllegalArgumentException: java.net.UnknownHostException: <*>,7
+6993fbe7fdb465e2046ddf2e8799f134,<*> TaskAttempt Transitioned from RUNNING to KILLED,12
+d0f8591f45179d5ce3e51eef93e622d1,Diagnostics report from <*>: cleanup failed for container <*> : java.<*>.IllegalArgumentException: java.net.UnknownHostException: <*>,5
+625aadcb02cc907a709f28ed3cf96650,Exception while unregistering,3
+64aab176ff7ab84015bf8587441cb702,Service <*> failed in state STOPPED; cause: <*>Exception: Attempt to process a enum when a union was expected.,1
+98ad12039bba3a21c33303396624312b,Graceful stop failed,3
+46af057f68e1dd41c18c9098db4d7026,Failed to renew lease for <*> for 404 seconds. Will retry shortly ...,3
+0ac31fe96e7a1dea9ce32a06a437367a,"for url=<*>?job=<*>=<*>map=<*>,att<*>att<*>att<*> sent hash and received reply",4
+eb31d3cfeb4d069529224cec5a1aa846,for url=<*>?job<*>uce<*>map=<*> sent hash and received reply,1
+eebc006d9e974e7a63d6115a9faed38d,(RESET) equator <*>) <*>),23
+e3206b18538005e2df69f70ec876e684,Jetty bound to port <*>233,1
+03b880c1a111662f07b3b8c91ecd5068,<*> TaskAttempt Transitioned from RUNNING to SUCCESS<*>TAINER<*>ANUP,12
+2726b63cfe7c5d9b8ec6bcaf1a87b1f7,Stopping server on <*>236,1
+f46ba3ae14aa7b2535cd18df363e1d8f,Error Recovery for block <*> in <*>: <*> dat<*>,4
+c42150d6df6479578279e3c86a2be963,for url=<*>?job=<*>map=<*> sent hash and received reply,9
+82efb7a7880635f9ee4d5bb48f8b4806,for url=<*>?job=<*>reduce=<*>map=<*>att<*> sent hash and received reply,6
+3ace2e8a7211c948ef4e1935902028fb,for url=<*>?<*>=<*>reduce<*>map=<*> sent hash and received reply,20
+799ddb199361e48d97f911abf4b0078b,"Kind: <*>, Service: , Ident: (appAttemptId { <*>_id { <*>tim<*> attemptId: <*> keyId: <*>)",10
+8274f6a9e64f3aeb79370ffab322c674,Diagnostics report from <*>: AttemptID:<*> Timed out after <*> secs,7
+01bf39cda8554e4c433fa0f5821f0b28,<*> TaskAttempt Transitioned from RUNNING to FAIL_CONTAINER<*>ANUP,4
+a0834e401208f846fba4c4560f4b2605,Ramping down all scheduled reduces:<*>,100
+a4ede057503d451d3e22d6829af55aad,Going to preempt <*> due to lack of space for maps,100
+7ce2a96823c7b028d220fdad6e530510,completedMapPercent <*> totalResourceLimit:<memory<*> vCores<*> finalMapResourceLimit:<memory:<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>Cores<*>,82
+bdd3bb30602898a312eabb64a9ed355b,completedMapPercent <*> totalResourceLimit:<memory<*> vCores<*> finalMapResourceLimit:<memory:<*> vCores<*> finalReduceResourceLimit:<memory:<*> vCores<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>C<*>,1
+308485a6f5f07ea5790045a18b22e07b,completedMapPercent <*> totalResourceLimit:<memory<*> vCores<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>C<*>,31
+909a93068f2fab676252c078df1c0756,completedMapPercent <*> totalResourceLimit:<memory<*>Cores<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<<*>,50
+2edf2af90568ba44765085e1454113cb,completedMapPercent <*> totalResourceLimit:<memory<*>C<*> finalMapResourceLimit:<memory<*>Cores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<<*>,3
+15363216701ddd8876e3c593c2cdff38,Preempting <*>,1
+ea455fff7ed0ea46777d1d47bf97fdf9,Socket Reader #<*> for port <*>: readAndProcess from <*> threw exception [<*>Exception: An existing connection was forcibly closed by the remote host],1
+09d89daf1e8b1cb2b48c08610fd9d7ac,"completedMapPercent <*> totalResourceLimit:<memory<*>, vCores<*> finalMapResourceLimit:<memory:<*>, vCores<*> finalReduceResourceLimit:<memory:<*> vCores<*> netScheduledMapResource:<memory<*>C<*> netScheduledReduceResource:<memory<*>C<*>",1
+94f5ae1b3863b55e34dc76ff1caf1775,Reduce preemption successful <*>,1
+d73abd5211ba8a2afd2ef92155ba96fd,assigned 6 of <*> to <*> to <*>,3
+a7b46b5819519ff7d36fcf123f6cf642,"for url=<*>?job=<*>=<*>map=<*>,att<*>,att<*>att<*>,att<*> sent hash and received reply",2
+75fbfce5b657924b723fcf5b40be9ea4,Connection retry failed with <*> attempts in 180 seconds,1
+86fd018a0e1379481a3b8c2d80485ee5,Failed to connect to <*> with <*> map outputs,1
+0911ec938f130b3c0c10f8125ee6cfd5,Reporting fetch failure for <*> to jobtracker.,1
+1dd4ea849ca57975c914ca7f779347b6,"Slow ReadProcessor read fields took <*>ms (threshold=<*>); ack: <*>: <*> status: SUCCESS status: ERROR <*>AckTimeNanos: <*>, targets: [<*>]",4
+0f2129406515dda5a743d1e010519935,"Error Recovery for block <*> in pipeline <*>, <*>: <*> dat<*>",4
+56f1f7d93752adf5f37508cacb2e89c2,Error communicating with RM: Resource Manager doesn't recognize AttemptId: <*>,2
+fc7d7a7454f2ce7f1f3a91e4902a4f44,Notify RMCommunicator is<*>LastRetry: false,2
+65b266678e3c21138f6f0b568ab4c5dc,RMCommunicator notified that shouldUnregistered is: false,2
+d495a99ef6caaf290eea287bdb40b690,Notify J<*>H is<*>LastRetry: false,2
+19cee14f883f4c7d8846de6931661786,JobHistoryEventHandler notified that forceJobCompletion is false,2
+38a4352a5e82ed01a6fa6e6e406bd4fd,for url=<*>?job=<*>reduce=<*>map=<*>att<*>att<*> sent hash and received reply,7
+181c44ef67bd117238dc2f17fb033677,"for url=<*>?job=<*>reduce=<*>map=<*>,att<*>att<*>,att<*> sent hash and received reply",3
+d79f33504ba0db9422abcadc7f859880,assigned 3 of 3 to <*> to <*>,11
+44eb50c47a0727d8522e994b7c4b8514,for url=<*>?job<*>reduce=<*>map=<*> sent hash and received reply,19
+1f60822de93ec5bd522ae986300c52c2,Failed to renew lease for <*> for 48 seconds. Will retry shortly ...,2
+faa08ab9015d8cd9e4cd36d1e59e39b4,Error writing History Event: <*>CompletionEvent<*>,3
+2786c026e940f7891cc956e572761082,Found jobId <*> to have not been closed. Will close,2
+6a7bb0585c19b0801265bf6262640471,assigned 6 of 6 to <*> to <*>,5
+8ea6ccf777234fcf2cbc52c2dfe8f125,"for url=<*>?job=<*>=<*>map=<*>,att<*>,att<*>att<*>att<*>,att<*> sent hash and received reply",1
+cb312e08eb145133d3de65437c0f3b46,Communication exception: java.net.NoRouteToHostException: No Route to Host from <*> to <*> failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: <*>,10
+bdca8fec4e90ccd4a8269f4beff8d457,Process Thread Dump: Communication exception,5
+ecd92ac1e10a4abad5f8a5a0eef932cd,"Last retry, killing <*>",5
+9924e90ff6dc4d3d361da0fa5353ed93,fetcher#<*> about to shuffle output of map <*> decomp: <*> len: <*> to DISK,22
+c9c5a49bd6803bd7d2d66447ef9d67dd,Could not obtain <*> from any node: <*>Exception: No live nodes contain block <*> after checking nodes = <*> ignoredNodes = null No live nodes contain current block Block locations: <*> Dead nodes: <*>. Will get new block locations from n<*> and retry...,1
+ecf3afb3b4f08af5673ab3686a87bd1d,Processing the event EventType: CONTAINER<*> for <*> task<*>,3
+83ff726dc3fdeeeebb2b2feb84f507ec,"In stop, writing event TASK_FINISHED",2
+6d2020bcc747d7273f55bd0d5014ee56,"In stop, writing event JOB_FINISHED",3
+8374b1e56778db479b6b968b2c7d35a2,for url=<*>map=<*> sent hash and received reply,12
+28c608f9668b3cee71405bc16244d4d7,for url=<*>?<*>=<*>reduce=<*>map=<*> sent hash and received reply,19
+873c620591eb90dcf993977328c08595,assigned 3 of <*> to <*> to <*>,10
+ee09d908b2d8ecededee6778a0b05977,Diagnostics report from <*>: Error: <*>Exception: Could not find any valid local directory for <*>,2
+8e7d87d5d8e178fe8a99ec6e94e9463e,<*> TaskAttempt Transitioned from FAIL<*>UP to FAIL<*>AS<*>CLE<*>UP,5
+69aa1dd3b2e4415d42313af31ec02cad,"for url=<*>?job=<*>=<*>map=att<*>,att<*>att<*>att<*>att<*>,att<*> sent hash and received reply",1
+7d00eee3a5c8f1516b8038c73e941b47,<*> TaskAttempt Transitioned from NEW to FAILED,1
+41e13b7816e26f103057d031c2917da2,Ignoring exception during close for <*>,1
+8e8ef52577f2cd26692af7f04585e3f1,Exception running child : <*>ErrorException: Could not find any valid local directory for <*>,1
+c230342d5463e3dc4ad2091e601f60b5,for url=<*>?job<*>red<*>map=<*> sent hash and received reply,3
+d761847e3b8168075ae5595e87ff06a8,"for url=<*>?job=<*>red<*>=<*>map=att<*>,att<*>att<*>att<*> sent hash and received reply",1
+881f4d93c19e196936911fdb4653f0a2,"getResources() for <*>: <*>=<*> release= <*> newContainers=<*> finishedContainers=<*> resourcelimit=<memory:<*>, vCores<*> knownNMs=<*>",1
+ac8a054fe185a1415a2162764dd16340,<*> TaskAttempt Transitioned from SUCCESS<*>ER<*>CLEANUP to SUCCEEDED,6
+2fca293f30eb7b10d85e6ac4643a5039,"for url=<*>?job=<*>reduce=<*>map=<*>,att<*>att<*>att<*> sent hash and received reply",2
+d35d729b62b5c8abb2612c5151c04f12,fetcher#<*> about to shuffle output of <*> decomp: <*> len: <*> to DISK,1
+f5ee004ce70a4b1a6458a4854a9a1955,completedMapPercent <*> totalResourceLimit:<memory<*> vCores<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>Cores<*>,11
+830de1463efd74b7e3697e1680a00042,Task: <*> - failed due to <*>: java.<*>Exception: There is not enough space on the disk,2
+dd6bc46aae88083f91b5ae94d98d9c7c,<*> TaskAttempt Transitioned from RUNNING to FAIL<*>TAINER<*>CLEANUP,7
+f284931b16c24f793f3a909261ffcaab,Diagnostics report from <*>: Error: <*>Error: error in shuffle in <*>,2
+02e468f814ec0911955a218c6e15230d,completedMapPercent <*> totalResourceLimit:<memory<*> vCores<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*>Cores<*> netScheduledReduceResource:<memory<*>Cores<*>,139
+2a8c7578b984d413789daa08ef016deb,"Assigning container Container: [ContainerId: <*>, NodeId: <*>, NodeHttpAddress: <*>, Resource: <*> Priority: <*>, Token: <*> ] to fast fail map",8
+a275647a080b993d0798c8e416654a06,Assigned from earlierFailedMaps,8
+7c78deb66207fb5291ea144ba12d3fe9,Exception running child : <*>Error: error in shuffle in <*>,2
+33108ec9f5aea46ae5d6224dafe2c9fe,Task: <*> - exited : java.<*>.<*>Exception: There is not enough space on the disk,6
+2ac61605a371f95991014b22c70f6cab,Diagnostics report from <*>: Error: java.<*>.<*>Exception: There is not enough space on the disk,12
+2ceff2a1af978dc6a1d44c1f3f73ba99,Task: <*> - exited : java.<*>.IOException: Spill failed,3
+6a2951b37fa2d08b8453994f60a55f6f,Diagnostics report from <*>: Error: java.<*>.IOException: Spill failed,6
+7ef3f240309d5e7cde3e024821dff76c,<*> TaskAttempt Transitioned from FAIL<*>UP to FAIL<*>AS<*>UP,1
+58d48817d657f48e3717f3bd2e214c0d,"for url=<*>?job=<*>reduce=<*>map=<*>,att<*>,att<*>att<*>,att<*> sent hash and received reply",1
+23a63b1d2c1905ef4238f45d02841a57,"Unable to parse prior job history, aborting recovery",4
+72e1f0ad969419b628d5410c357a3355,Could not parse the old history file. Will not have old <*>os,4
+ea9b50fd4f53769e9e9a74ee1f237bd9,"Communication exception: java.<*>.IOException: Failed on local exception: java.<*>IOException: An existing connection was forcibly closed by the remote host; Host Details : local host is: <*>""; destination host is: <*>",5
+ffe7a96c2c03c3791dfa7301e95adca7,<*> TaskAttempt Transitioned from RUNNING to FAIL<*>CONTAINER<*>ANUP,3
+f9b422823f2f1b7b5073fd00634d8067,"getResources() for <*> ask=<*> release= <*> newContainers=<*> finishedContainers=<*> resourcelimit=<memory<*>, vCores<*> knownNMs=<*>",19
+f8166ae14b0dd7914e908b783138bbb4,<*> TaskAttempt Transitioned from RUNNING to SUCCESS<*>ER<*>CLEANUP,1
+bbdb154b7ec492bc29f2e0499f274870,for url=<*>?job=<*>red<*>map=<*> sent hash and received reply,4
+7b499e9ed6ce23c10bd740bfe89e5a5c,"for url=<*>?job=<*>reduce=<*>map=att<*>,att<*>att<*>,att<*> sent hash and received reply",3
+9500a59fd8302e8350fa9b3dfbfc9e7d,completedMapPercent <*> totalResourceLimit:<memory<*>Cores<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>Cores<*>,2
+d7d0c068cb174e1d0ced767b0cc8d255,Using Shuffle<*>Plugin: <*>,1
+06304c75583f76b286b67f03dbc21eaa,for url=<*>?job<*>map=<*> sent hash and received reply,3
+8610dd6841ab3a54c7e3cc4622c2dfd1,completedMapPercent <*> totalResourceLimit:<memory:<*> vCores<*> finalMapResourceLimit:<memory:<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*>Cores<*> netScheduledReduceResource:<memory<*>Cores<*>,1
+67062845d7d353d07283fb63c60706fe,"completedMapPercent <*> totalResourceLimit:<memory:<*> vCores<*> finalMapResourceLimit:<memory:<*>, vCores<*> finalReduceResourceLimit:<memory:<*> vCores<*> netScheduledMapResource:<memory<*>Cores<*> netScheduledReduceResource:<memory<*>Cores<*>",122
+6e4658caf424a686a62fbdb73ad19579,<*> TaskAttempt Transitioned from ASSIGNED to <*>ER<*>UP,1
+953f9de4425ae907ebb6f6632d33a1b3,Commit go/<*>-go request from <*>,3
+1120f9fa5ccb8f11c7427ba39c60154e,for url=<*>?job=<*>uce=<*>map=<*> sent hash and received reply,1
+ebfd3287addf2c2427d2aff19cc56547,Failed to renew lease for <*> for 360 seconds. Will retry shortly ...,1
+b267bb1b6463d6b9a32485c868eb942e,Error closing writer for JobID: <*>,1
+84f7f0e982eb4a3f3b9b49c434eb8065,for url=<*>?job=<*>red<*>=<*>map=<*>att<*> sent hash and received reply,1
+a4313c9ae746ee0c3a319bed577181e7,completedMapPercent <*> totalResourceLimit:<memory<*> vCores<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<<*>,1
+8d595a40ad3875b9b3f3c3bc85c45c1b,"for url=<*>?job=<*>=<*>map=<*>,att<*> sent hash and received reply",1
+5ad51fe6eb6d8c29a5ddb74edd7ac32e,for url=<*>?<*>=<*>red<*>map=<*> sent hash and received reply,2
+4efe5cbbb4525473c5627cf75fba98b3,"for url=<*>?job=<*>=<*>map=<*>,att<*>att<*>att<*>att<*>,att<*> sent hash and received reply",1
+f5c34169548b11814f4cb6631c6cd5b1,"for url=<*>?job=<*>=<*>map=<*>,att<*>,att<*>att<*>att<*>,att<*>,att<*> sent hash and received reply",1
+3bb2acf4ddd4fac3213fd015f20c8cec,completedMapPercent <*> totalResourceLimit:<memory<*>C<*> finalMapResourceLimit:<memory<*>Cores<*> finalReduceResourceLimit:<memory<*>C<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>Cores<*>,2
+98c09643a9839bc993545b9eb256bbdf,"getResources() for <*> ask=<*> release= <*> newContainers=<*> finishedContainers=<*> resourcelimit=<memory:<*>, vCores<*> knownNMs=<*>",2
+7bcc2c290c51dea236d45c3ca5969228,for url=<*>?job=<*>=<*>map=<*>att<*> sent hash and received reply,1
+fc521d5b712026ba11ea8c899d217dbd,completedMapPercent <*> totalResourceLimit:<memory<*>C<*> finalMapResourceLimit:<memory<*>C<*> finalReduceResourceLimit:<memory<*>C<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>C<*>,1
+0755a75a67fcc82b37a1eec08d6f9661,"for url=<*>?job=<*>reduce=<*>map=att<*>,att<*>,att<*>att<*>att<*>,att<*> sent hash and received reply",1
+ad073969d2f013aa50550c46b05e128c,for url=<*>?job=<*>=<*>map=<*>att<*>att<*> sent hash and received reply,2
+10520448fe60e05f3719796d837b2b1b,Processing the event EventType: CONTAINER<*>REM<*> for <*> taskAttempt <*>,20
+2c6f960a78371a659a75d051ef06a142,completedMapPercent <*> totalResourceLimit:<memory<*>C<*> finalMapResourceLimit:<memory<*>C<*> finalReduceResourceLimit:<memory<*>C<*> netScheduledMapResource:<<*> netScheduledReduceResource:<memory<*>C<*>,1
+9c3c9cf6e8cfa21d976b87d99311d596,Processing the event EventType: CONTAINER<*>AN<*> for <*> taskAttempt <*>,1
+a16b32b6ef9f2f96a4cf982febf22cd1,"IPC Server handler <*> on <*>, call statusUpdate(<*>, <*>), rpc version=<*>, client <*>=<*>, <*> Call<*> Retry<*>: output error",1
+a6e521e6ec69889e845f5871d9a52dd7,IPC Server handler <*> on <*> caught an exception,1
+e777a9f04148cf1210a265538f52ecb9,for url=<*>?job=<*>red<*>=<*>map=att<*>att<*>att<*> sent hash and received reply,2
+a75816835a50d2b10ed011258bdb3cea,"for url=<*>?job=<*>=<*>map=att<*>,att<*>att<*>att<*> sent hash and received reply",2
+2a7dfbb7dcfbaf5607fe7031abe82d1a,"for url=<*>?job=<*>reduce=<*>map=att<*>,att<*>att<*>att<*> sent hash and received reply",1
+791378051206216f8061bba9530a552d,"for url=<*>?job=<*>=<*>map=att<*>,att<*>att<*>att<*>att<*>att<*> sent hash and received reply",1
+21357987c1b3562d98a4c2b3d9df7ea8,"for url=<*>?job=<*>=<*>map=att<*>,att<*>,att<*>att<*>att<*>,att<*> sent hash and received reply",1
+b5611b36e765085dc0ba19551a9e9067,completedMapPercent <*> totalResourceLimit:<memory<*> vCores<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*> vCores<*> netScheduledMapResource:<<*> netScheduledReduceResource:<memory<*>Cores<*>,1
+8e5e7c478c1cddfa5d0a55cb05981fd4,completedMapPercent <*> totalResourceLimit:<memory<*>C<*> finalMapResourceLimit:<memory<*> vCores<*> finalReduceResourceLimit:<memory<*>Cores<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>C<*>,1
+4c56e9a617c7bc5500c75dd09784fa8e,<*> TaskAttempt Transitioned from SUCCESS<*>TAINER<*>ANUP to SUCCEEDED,3
+8eb846502d44e4010752e9424718f867,"for url=<*>?job=<*>reduce=<*>map=att<*>,att<*>,att<*>att<*>,att<*> sent hash and received reply",1
+4ef952d1d111189ef707cdbc50192502,"for url=<*>?job=<*>=<*>map=att<*>,att<*>,att<*>att<*>att<*>,att<*>,att<*> sent hash and received reply",1
+c78095d69b5e4018893fb832b025de4b,MapCompletionEvents request from <*> startIndex <*> maxEvents <*>,133
+32e5d5e13fc1d871c8e1a4dc75f59634,Diagnostics report from <*>: Error: <*>Error: error in shuffle in fet<*>,2
+2dfdac37d65f6165c9ee99ca5e866819,Shuffle failed : local error on this node: <*>,2
+d4ecaa97611fbc96b3ac33ac7894ee35,<*> freed by fet<*> in <*>ms,1
+f037a48ebf3790834f738568eec73432,<*> TaskAttempt Transitioned from FAIL<*> to FAIL<*>AS<*>UP,2
+afe25365ff86806da7a157336bf39a43,completedMapPercent <*> totalResourceLimit:<memory<*>C<*> finalMapResourceLimit:<memory<*>Cores<*> finalReduceResourceLimit:<memory<*>C<*> netScheduledMapResource:<memory<*> netScheduledReduceResource:<memory<*>C<*>,1
+f6b32d9b63ad63b0621e4e87d5cbfdde,completedMapPercent <*> totalResourceLimit:<memory<*>C<*> finalMapResourceLimit:<memory<*> finalReduceResourceLimit:<memory<*>C<*> netScheduledMapResource:<<*> netScheduledReduceResource:<<*>C<*>,1

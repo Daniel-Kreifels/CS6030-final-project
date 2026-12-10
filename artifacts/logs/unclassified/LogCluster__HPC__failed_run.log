@@ -1,0 +1,16 @@
+parseing result exist.
+
+=== Evaluation on HPC ===
+parsing time:  -1
+Evaluate on complex mode:  3
+length of filter templates:  3
+Start compute grouping accuracy
+  0%|          | 0/46 [00:00<?, ?it/s]100%|██████████| 46/46 [00:00<00:00, 3211.73it/s]
+Grouping_Accuracy (GA): 0.0000, FGA: 0.0000,
+Grouping Accuracy calculation done. [Time taken: 0.020]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.002]
+  0%|          | 0/148 [00:00<?, ?it/s]100%|██████████| 148/148 [00:00<00:00, 42855.16it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 14, Groundtruth : 3
+Template-level accuracy calculation done. [Time taken: 0.006]

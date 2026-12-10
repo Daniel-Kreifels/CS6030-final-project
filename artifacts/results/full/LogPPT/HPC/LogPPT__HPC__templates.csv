@@ -1,0 +1,94 @@
+,EventTemplate,Count
+6e0e5ae9495d15bf45a2426cecfa4f88,<*> failed to configure resource<*>mt subsystem err = <*>,50
+07b9d7a6d5c912ce3ff73b8d1c0108fb,wait (command <*>),12974
+9154a7f91f5e0485cbf022d8ffce6cb4,boot (command <*>),13404
+45d7d070e35cfcc6c9db83d11e9fcd7a,halt (command <*>),616
+7420bcff4af53032d137dfc991a92975,clusterAddMember (command <*>),264
+c4b885bcfd45935096e2e65eb583f5f0,risBoot (command <*>),268
+53a4d3c2eee09c1cc7e5dca79623b818,bootGenvmunix (command <*>),262
+10623973bb12e594ada9e1d5c8e04a02,member<*>delete (command <*>),15
+e194bf1dbc83ab36dcc2a90f69ac7095,haltcluster (command <*>),44
+a3986c2a105f976c0491a37b5b810322,boot (command <*>386),1
+af33ccd9b3964c5587b7ffa760e6b6b6,boot (command <*>644),8
+9ca6eb1eee493d48737439a4d439c81d,wait (command <*>644),8
+fa297960e1778d69f2a17624cc822b39,boot (command <*>128),1
+b4e25afc37f4136a7e5243731df6d50f,Command has completed successfully,1741
+0c9a99fa99de533e5469e0ad13cc5cca,Targeting domains:<*> and nodes:<*>,2108
+020e3c639cb7c223d305649ce3b14148,psu failure\ ambient=<*>,517
+870a1d8b607b28680d44ea98fb107d86,PSU status ( on off ),26
+b975407cba49e6fed37c981409760d06,PSU status ( off on ),21
+e4dbd82aae58663cf09a6f45f03471e7,ambient=<*> threshold exceeded,28
+df7b42cd107931827c1691f187fbd944,Temperature <*> exceeds warning threshold,941
+97e2eb74d5c88630935d14385e84b191,ClusterFileSystem: There is no server for ServerFileSystem domain <*>,5126
+b474ba8e7b1a7dda4608e396d16196b6,NIFF: node <*> detected a failed network connection on network <*> via interface <*>,1127
+6b6cbcf3bd6aa203a63eb6540ecd7ee5,ServerFileSystem: An ServerFileSystem domain panic has occurred on storage<*>,69
+a57f2cd6d643280c025ea791e6876a88,ServerFileSystem: An ServerFileSystem domain panic has occurred on root<*>,1
+27eab56839040e5257deaec1cbfd5f0e,Fan speeds ( <*> ),21772
+c786e6bed540a9947e53d5d1f408f3b5,fan failure\ ambient=<*>,2
+5452c51c818bac88209800ecac1a4f34,Command has been aborted,257
+3dff51fb60af39fd1315e7bda7758be1,Command Failed on: <*>,111
+d2a37318085609de92ef3c91446917f3,Command Failed on: node<*>,81
+bd82b62d12147893448bc695bec05930,Failed subcommands <*>,88
+c640943207518ff1d9ab227d64557b05,power/control ok,81
+e13d082a37d1822d01c5dbfcba0443e1,power/control problem,355
+36247cfea75c93bc8c69daaa4528199c,no recent update,61
+f971a90fa2ba3d9728443f709e7f06ea,update received,34
+ec4e03ec09193ec3f77d6334fc473916,Link error,4002
+db5aa7f94376a90c47b27957d474616e,Link in reset,2344
+641961b91b19670ae3518f6137d21057,Link ok,2257
+13afdb9739a7e43a1e374599c9c82916,Link error on broadcast tree <*>,1167
+a8108a6eb886432ce53fe1a1e96c7584,ServerFileSystem: ServerFileSystem domain <*> is full,2561
+1652f7ac1821145fe06a7f03f4e3066e,ServerFileSystem domain <*>domain is full,38
+bafedd1e2b53e32bd1431fdc9d048ae8,ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>,8143
+24dd821172e22a6ec76f500951d54613,ClusterFileSystem: ServerFileSystem domain domain<*> is no longer served by node <*>,9
+75101dcdfc88455bcafc9e53e0b06689,running,30064
+8cfafe98b59a9acd5caf597760b0c45f,configured out,19839
+61326117ed4a9ddf3f754e71e119e5b3,blocked,2286
+b02b974139f28db87b988c600d0ef6e0,not responding,12367
+1ee85f6c60017a7f0646ba8dc5824de6,starting,148
+3b38bec18c8edcf71c5f25e5f4fee0fc,closing,70
+dd1f1cf08a5ebb5fe996706669a8c0f6,inconsistent nodesets <*> <ok> <*> <ok>,761
+c76a5e84e4bdee527e274ea30c680d79,active,1263
+0918edc4a3e4271fe583159657e0e873,inconsistent nodesets <*>ok> <*> <ok>,6
+34569348e4dbca0352186cfc39345d4b,responding,181
+f0eddf4ebd8b679ae4c7dba7b818a444,inconsistent nodesets <*> <<*> <ok>,10
+32d3ba17ecc6f1d15b2bcbcd5652065f,inconsistent nodesets <*> <ok>,9
+935c679260a411c8ed389c83c569f814,inconsistent nodesets <*> <<*>> <*> <ok>,3
+ad921d60486366258809553a3db49a4a,unknown,55
+be1b30cfd19e0bf7145a4a191f457f96,inconsistent nodesets <*>ok<*> <ok>,5
+4ef93270815d47578c7444555349a0b5,inconsistent nodesets <*> <ok<*> <ok>,3
+7b83d3f08fa392b79e3f553b585971cd,warning,49741
+7e85bcb66fb9a809d5ab4f62a8b8bea8,critical,4629
+fea087517c26fadd409bd4b9dc642555,normal,45818
+28a9ef59f988f7d1fec3a181ea487617,ambient=<*>,54739
+878838c0c0500e8a1d2c6cd39ab1d190,boot (command <*>) Error: Unknown We failed to determine the state of this node,94
+6c9ec50a4e27883c59a1ee142397b4be,halt (command <*>) Error: timeout waiting for SRM prompt,9
+006619367e2ebbe4911e110c2dad76b7,boot (command <*>) Error: Console<*>Busy Port already in use,11
+9050ee256e5a6c595f075a02d058e1ea,Linkerror event interval expired,84894
+4ca780a18f83641ce75e32d276b6c1dd,clusterAddMember (command <*>) Error: cluster<*> failed unexpectedly\ check <*>log: <ABORT code errored: <*>: no such process>,1
+7eff77c0fcbf19286bed1f9d88a3d2e9,risBoot (command <*>) Error: Timed out while waiting for SRM prompt: <ABORT code completed>,5
+f2a96abcac6e3df1f719a1b3df1e705b,risBoot (command <*>) Error: failed to RIS boot: <ABORT code completed>,3
+6da994306fa07035dc99362de1e9253e,bootGenvmunix (command <*>) Error: Timeout waiting for system to come up: <ABORT code completed>,3
+e839f641c707e8a2cb614eaa8c81b68d,member<*>delete (command <*>) Error: <*> is NOT a member of cluster <*>,2
+c383bd9582065d3698d4fefbc497f34d,bootGenvmunix (command <*>) Error: node returned to <*> while booting: <ABORT code completed>,1
+b1f962e393de1a05c91a77b5c8c3f5da,boot (command <*>) Error: HALT asserted\ cannot continue,167
+df639fd33d77c15c0a0f15999c31b300,boot (command <*>) Error: timeout waiting for Loading LMF licenses,23
+b38fa951ce1bcef4a28975aaf6ad17b0,boot (command <*>) Error: timeout while booting.,3
+8c1777d179a2879d07830383fca7fb7e,boot (command <*>) Error: node went to SRM while trying to boot,25
+af97b31fe8b815af53c0db6d1eda3ce4,haltcluster (command <*>) Error: timeout waiting for SRM prompts,8
+0ed0c91474f518e47a3a19046e1cac41,Command Cancelled - cluster would lose quorum,1
+7bcf1faa8b64f51f5c07ef5b7f9f518c,halt (command <*>) Error: Couldn\<*> Connect to console (state = REFUSED),98
+550121b8d4a4cb3cd5681c75821f9ef2,clusterAddMember (command <*>) Error: Cannot run clusterAddMember<*> because <*> connection state is REFUSED and needs to be SRM,3
+40527fe9c3c2c035b629cfec5d94764a,boot (command <*>) Error: node went to SRM while booting,7
+6eff2f7fdaa8de35ae0dbf7330fca9d1,haltcluster (command <*>) Error: haltcluster: bad spawn id,6
+79dceaf40afb9b42154cec6ad76b0749,member<*>delete (command <*>) Error: node is up according to cluster<*>,1
+b0e9982eb6f0f2e1c67e1464dc0f9cd4,Command Failed on: <*>\ <*>,2
+551adf73095c8b202e145ded138b8173,link errors remain current,13645
+fd606a8b869ce76aabbe027807d4493d,boot (command <*>) Error: System could not find kernel,3
+529ccf6b1cd6c7f2e878a463f890a7f2,wait (command <*>) Error: Unknown We failed to determine the state of this node,1
+e4499d30c23bdb5669afb32212479c9e,boot (command <*>) Error: CMF<*>Port This node<*> port is not connected,1
+db836a0c0188aefa6a3c30dcc98668a7,wait (command <*>) Error: Console<*>Busy Port already in use,1
+1257c7990a919ce7fcbcc86cd75c5e42,NIFF: node <*> has detected an available network connection on network <*> via interface <*>,23121
+b7bb20dbebbaafb36efebc3fe4b0a160,Component State Change: Component <*> is in the available state (HWID=<*>),2512
+cd3fdb9cbc1234becf8fea4d6d0b70e1,Component State Change: Component <*>ID<*> is in the available state (HWID=<*>),356
+7f1d7e1480c99e407dfd281a452c15bf,Component State Change: Component <*>WWID<*> is in the available state (HWID=<*>),1

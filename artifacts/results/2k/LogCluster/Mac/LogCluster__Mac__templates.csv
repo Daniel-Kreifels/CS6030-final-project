@@ -1,0 +1,439 @@
+EventId,EventTemplate,Occurrences
+22773ff0,IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = 11 unplug = 0,17
+bb921c91,Thermal pressure state: 1 Memory pressure state: 0,19
+ae166fab,"*{1,1} dealloc",17
+a3ea6046,"ARPT: *{1,1} AirPort_Brcm43xx::syncPowerState: WWEN[enabled]",12
+1eb5447b,"ARPT: *{1,1} AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]",16
+1efcd8bb,mDNS_DeregisterInterface: Frequent transitions for interface awdl0 (FE80:0000:0000:0000:D8A5:90FF:FEF5:7FFF),2
+8790e460,"ARPT: *{1,1} IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': 0,",7
+b5a8fe64,"ARPT: *{1,1} wl0: wl_update_tcpkeep_seq: Original Seq: *{1,1} Ack: *{1,1} Win size: 4096",6
+2fc00479,"ARPT: *{1,1} ARPT: Wake Reason: Wake on Scan offload",9
+1ca51907,__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2,16
+92121a91,IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL,15
+9678e130,"ARPT: *{1,1} wl0: MDNS: 0 SRV Recs, 0 TXT Recs",9
+5b3c8ec6,AppleCamIn::systemWakeCall - messageType = 0xE0000340,53
+a23397bf,"setting hostname to ""authorMacBook-Pro.local""",5
+dac42be0,": scheduler_evaluate_activity told me to run this job; however, but the start time isn't for *{1,1} seconds. Ignoring.",161
+2fe4ad5c,CCIOReporterFormatter::addRegistryChildToChannelDictionary streams 7,7
+c5974151,"*{1,1} <<<< CRABS >>>> *{1,1} [0x7f961cf08cf0] Byte flume reports host *{1,2}",5
+005b6de9,AirPort: Link Down on awdl0. Reason 1 (Unspecified).,7
+04dc66af,"PM response took *{1,1} ms (54, powerd)",6
+51e1e615,"ARPT: *{1,1} wl0: Roamed or switched channel, reason *{1,1} bssid *{1,1} last RSSI *{1,1}",4
+e3370825,nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from 0x4 to 0x8000000000000000,7
+7c9ca2b5,"IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)",11
+8274cb77,"network_reachability_changed : network is not reachable, netbiosd is shutting down",1
+2d0d617f,CCFile::captureLogRun() Exiting CCFile::captureLogRun,22
+35c8959d,"*{1,1} deny network-outbound /private/var/run/mDNSResponder",29
+e91174d6,"ARPT: *{1,1} wl0: MDNS: IPV6 Addr: 2607:f140:6000:8:c6b3:1ff:fecd:467f",9
+5ab3dcf5,AirPort: Link Up on en0,4
+b0b568ad,"Sandbox: *{1,1} deny(1) network-outbound /private/var/run/mDNSResponder",29
+bd2aad66,"ARPT: *{1,1} AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]",12
+79153624,AirPort: Link Up on awdl0,9
+17952dd2,AppleThunderboltGenericHAL::earlyWake - complete - took 0 milliseconds,8
+dae05409,mDNS_DeregisterInterface: Frequent transitions for interface en0 (2607:F140:6000:0008:C6B3:01FF:FECD:467F),1
+f579543f,AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = 7,3
+6767ad42,"ARPT: *{1,1} wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq *{1,1} Ack *{1,1} Win size 278",8
+b7a2d271,en0::IO80211Interface::postMessage bssid changed,10
+f7c288b9,Thermal pressure state: 0 Memory pressure state: 0,20
+31fcada6,AppleThunderboltNHIType2::waitForOk2Go2Sx - intel_rp = 1 dlla_reporting_supported = 0,6
+8a1cede8,mDNS_RegisterInterface: Frequent transitions for interface en0 (FE80:0000:0000:0000:C6B3:01FF:FECD:467F),3
+016decae,AppleCamIn::wakeEventHandlerThread,20
+476c98d5,"ARPT: *{1,1} wl0: setup_keepalive: Local port: *{1,1} Remote port: 443",5
+ce8bd259,"-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) *{2,2} +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)",10
+22e58d08,en0: channel changed to 1,11
+0ea9e703,"ARPT: *{1,1} AQM agg results 0x8001 len hi/lo: 0x0 0x26 BAbitmap(0-3) 0 0 0 0",6
+c04b1c11,"CCFile::captureLog Received Capture notice id: *{1,1} reason = AuthFail:sts:5_rsn:0",15
+050de4e6,IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from AUTO to SUSPENDED,14
+75353338,Unrecognized attribute value: t:AbchPersonItemType,8
+92473079,"SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain= Code=1035 ""Account identity not set"" UserInfo={NSDescription=Account identity not set}",12
+37c8aee1,"CFPasteboardRef CFPasteboardCreate(CFAllocatorRef, CFStringRef) : failed to create global data",2
+409dc4a1,IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = 12 unplug = 0,19
+3d7e255e,"*{1,1} : BTLE scanner Powered On",8
+c5fb0953,button report: 0x8002be0,7
+4c518767,11:20:51.293 : BTLE discovered device with hash <01faa200 00000000 0000>,1
+48b41a73,"securityd_xpc_dictionary_handler cloudd[326] copy_matching Error Domain=NSOSStatusErrorDomain Code=-50 ""query missing class name"" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}",4
+ec6b9b15,Location icon should now be in state 'Inactive',20
+5d99a440,"ARPT: *{1,1} wl0: setup_keepalive: interval 900, retry_interval 30, retry_count 10",9
+f4f61afd,"ARPT: *{1,1} wl0: MDNS: IPV4 Addr:",4
+084fd47c,"__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! QQ.10018 *{2,2}",7
+fddcfc77,"Setting BTCoex Config: enable_2G:1, profile_2g:0, enable_5G:1, profile_5G:0",7
+c6b40f22,Captive: [CNInfoNetworkActive:1748] en0: SSID 'CalVisitor' making interface primary (cache indicates network not captive),3
+9f75f22f,IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from SUSPENDED to AUTO,6
+209c69a9,-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.,17
+144f5bac,"*{1,1} : *{2,2} hashes",4
+7434df3c,Captive: CNPluginHandler en0: Evaluating,4
+4fc479ce,tcp_connection_destination_perform_socket_connect 19110 connectx to 183.57.48.75:80@0 failed: [50] Network is down,1
+57ec2813,AirPort: Link Down on en0. Reason 8 (Disassociated because station leaving).,5
+1bf3d457,"USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3",12
+ee8ee29b,CCXPCService::setStreamEventHandler Registered for notification callback.,2
+c4d582a9,"*{1,1} Failed to read DnsConfig.",4
+d7a214f6,"Saw change in network reachability *{1,1}",4
+e9f3f528,[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (0x01),8
+6bef62c7,"en0: BSSID changed to *{1,1}",11
+ba8a2eb8,dnssd_clientstub ConnectToServer: connect()-> No of tries: 1,15
+f63e1b3f,-[NETClientConnection effectiveBundleID] using process name apsd as bundle ID (this is expected for daemons without bundle ID,9
+5a26f7af,"RTC: Maintenance *{2,2} sleep *{2,2}",5
+47cfe201,"en0: channel changed to 132,+1",4
+c5de5950,RTC: PowerByCalendarDate setting ignored,11
+1c4410e3,Location icon should now be in state 'Active',17
+2683ec19,dnssd_clientstub ConnectToServer: connect()-> No of tries: 2,15
+a7b0750e,"en0: 802.11d country code set to *{1,1}",5
+9145d1dd,en0: channel changed to 6,3
+b067a9f1,"ARPT: *{1,1} wl0: setup_keepalive: Seq: *{1,1} Ack: *{1,1} Win size: 4096",8
+3d441c49,QQ(10018) deny mach-lookup,6
+b5cffaa9,"[HID] [MT] *{1,1} entered",5
+aaf79c0c,[BluetoothHIDDeviceController] EventServiceDisconnectedCallback,1
+7a896c20,PMStats: Hibernate read took 197 ms,1
+1b7a983d,dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted,13
+e2f209de,"pages 1471315, wire 491253, act 449877, inact 3, cleaned 0 spec 5, zf 23, throt 0, compr 345876, xpmapped 40000",1
+3b5e5eaf,"VDCAssistant:  Found a camera (0x1430000005ac8290) , but was not able to start it up (0x0 -- (os/kern) successful)",1
+cf2ccffd,handle_will_sleep_auth_and_shield_windows: Reordering authw 0x7fa823a04400(2004) (lock state: 3),1
+54b60a13,button report: 0x8002bdf,6
+08d835ee,"2017-07-01 19:46:26.133 GoogleSoftwareUpdateAgent[31702/0x7000002a0000] [lvl=2] -[KSAgentApp(KeystoneThread) runKeystonesInThreadWithArg:] Checking with local engine: <KSUpdateEngine:0x100259c60 ticketStore=<KSPersistentTicketStore:0x100253770 store=<KSKeyedPersistentStore:0x100254d10 path=""/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/Keystone.ticketstore"" lockFile=<KSLockFile:0x100254d80 path=""/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/Keystone.ticketstore.lock"" locked=NO > >> processor=<KSActionProcessor:0x100259e70 delegate=<KSUpdateEngine:0x100259c60> isProcessing=NO actionsCompleted=0 progress=0.00 errors=0 currentActionErrors=0 events=0 currentActionEvents=0 actionQueue=( ) > delegate=(null) serverInfoStore=<KSServerPrivateInfoStore:0x1002594d0 path=""/Users/xpc/Library/Google/GoogleSoftwareUpdate/Servers""> errors=0 >",1
+934bb694,-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: 0x7f9950712080>.,7
+275e58f9,"-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: *{1,1}",13
+4d69df78,Error returned from iconservicesagent: (null),13
+657e7acf,"tcp_connection_tls_session_error_callback_imp *{1,1} __tcp_connection_tls_session_callback_write_block_invoke.434 error 22",8
+bceb4345,"SecOSStatusWith error:[-50] Error Domain=NSOSStatusErrorDomain Code=-50 ""query missing class name"" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}",5
+ca501184,send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.,26
+118b2bf7,WARNING: Type1 font data isn't in the correct format required by the Adobe Type 1 Font Format specification.,1
+2a6ba11c,"com.apple.ical.sync.x-coredata://DB05755C-483D-44B7-B93B-ED06E57FF420/CalDAVPrincipal/p11: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for 59 seconds.  Ignoring.",1
+fb7dc6f7,"device_generate_desktop_screenshot: authw 0x7fa823c89600(2000), shield 0x7fa8258cac00(2001)",2
+94f032f5,[] [Refusing to parse response to PROPPATCH because of content-type: [text/html; charset=UTF-8].],5
+46e4c33b,"NETWORK: requery, 0, 0, 0, 0, *{1,1} items, fQueryRetries, 0, fLastRetryTimestamp, *{1,1}",15
+9061729d,Previous sleep cause: 5,15
+2068da72,Wake reason: RTC (Alarm),5
+7340af86,AppleThunderboltNHIType2::prePCIWake - power up complete - took 2 us,4
+83029f6e,"network changed: *{1,1} v6(en0:2607:f140:6000:8:c6b3:1ff:fecd:467f) DNS! Proxy SMB",5
+ca84b1e1,hibernate_page_list_setall found pageCount 448015,1
+dc3856c1,[HID] [ATC] [Error] AppleDeviceManagementHIDEventService::start Could not make a string from out connection notification key,2
+df811d53,[IOBluetoothFamily][staticBluetoothTransportShowsUp] -- Received Bluetooth Controller register service notification -- 0x7000,1
+22f380e7,nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from 0x8000000000000000 to 0x4,8
+4c5bc85d,"2017-07-02 10:40:07.676 GoogleSoftwareUpdateAgent[32012/0x7000002a0000] [lvl=2] -[KSAgentApp updateProductWithProductID:usingEngine:] Checking for updates for ""com.google.Keystone"" using engine <KSUpdateEngine:0x100313e70 ticketStore=<KSPersistentTicketStore:0x100332a60 store=<KSKeyedPersistentStore:0x100315fa0 path=""/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/Keystone.ticketstore"" lockFile=<KSLockFile:0x1003176d0 path=""/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/Keystone.ticketstore.lock"" locked=NO > >> processor=<KSActionProcessor:0x1003143e0 delegate=<KSUpdateEngine:0x100313e70> isProcessing=NO actionsCompleted=0 progress=0.00 errors=0 currentActionErrors=0 events=0 currentActionEvents=0 actionQueue=( ) > delegate=(null) serverInfoStore=<KSServerPrivateInfoStore:0x100311a10 path=""/Users/xpc/Library/Google/GoogleSoftwareUpdate/Servers""> errors=0 >",1
+0f6a13bc,"*{2,2} | I | VoipWrapper | DAVEngineImpl.cpp:1400:Close | close video chat. llFriendUIN = *{1,1}",4
+6fb59f1f,"ARPT: *{1,1} IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': No, 'TimeRemaining': *{1,1}",6
+c86dfdd9,Bluetooth -- LE is supported - Disable LE meta event,11
+39021c75,12:15:23.005 : Discoverable mode changed to Off,1
+629ef969,"tcp_connection_handle_connect_conditions_bad *{1,1} failed: 3 - No network route",18
+d7911a0c,Captive: CNPluginHandler en0: Authenticated,7
+c97110e0,"ARPT: *{1,1} wl0: setup_keepalive: Local IP:",4
+b2869c7d,AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = 4,2
+44545874,TBT W (2): 0x0040 [x],4
+1efe32ce,network changed: DNS* Proxy,3
+e8fa39a0,mDNS_RegisterInterface: Frequent transitions for interface awdl0 (FE80:0000:0000:0000:D8A5:90FF:FEF5:7FFF),1
+0951627c,AppleThunderboltNHIType2::prePCIWake - power up complete - took 1 us,10
+b5dd3697,ASL Sender Statistics,9
+1212b17d,AppleCamIn::systemWakeCall - messageType = 0xE0000300,2
+a52eafe1,2017-07-02 15:46:40.516 GoogleSoftwareUpdateAgent[32432/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) launchedHelperTaskForToolPath:error:] KSOutOfProcessFetcher launched '/Users/xpc/Library/Google/GoogleSoftwareUpdate/GoogleSoftwareUpdate.bundle/Contents/MacOS/ksfetch' with process id: 32433,1
+abea44c6,"2017-07-02 15:46:40.697 GoogleSoftwareUpdateAgent[32432/0x7000002a0000] [lvl=2] -[KSUpdateEngine updateAllExceptProduct:] KSUpdateEngine updating all installed products, except:'com.google.Keystone'.",1
+ea7432a1,2017-07-02 15:46:41.445 ksfetch[32435/0x7fff79824000] [lvl=2] main() ksfetch fetching URL (<NSMutableURLRequest: 0x1005110b0> { URL: https://tools.google.com/service/update2?cup2hreq=53f725cf03f511fab16f19e789ce64aa1eed72395fc246e9f1100748325002f4&cup2key=7:1132320327 }) to folder:/tmp/KSOutOfProcessFetcher.YH2CjY1tnx/download,1
+9c80dc8f,"Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices//Contents/MacOS/ error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/",15
+a488dd59,"*{1,1} <<<< IQ-CA >>>> piqca_setUsePreQueue: *{1,1} rejecting report of layer being serviced - IQ has not yet begun to update",4
+f058a9f1,"*{1,1} itemasync_SetProperty signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches//Sources/CoreMedia//Prototypes/Player/FigPlayer_Async.c line 2306",5
+7562e40d,KeychainGetICDPStatus: keychain: -25300,14
+dedd4866,host connection <NSXPCConnection: 0x7fddbbb015c0> connection from pid 30298 invalidated,1
+75e6bfe2,Error in CoreDragRemoveReceiveHandler: -1856,1
+8e1489e9,"ARPT: *{1,1} wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.",9
+fdd9d3ad,"ARPT: 661552.832561: IOPMPowerSource Information: onWake,  SleepType: Normal Sleep,  'ExternalConnected': Yes, 'TimeRemaining': 0,",1
+a2a1722b,"ARPT: *{1,1} wl0: MDNS: IPV6 Addr: fe80:0:0:0:c6b3:1ff:fecd:467f",9
+5657cd9b,Captive: CNPluginHandler en0: Inactive,4
+5c00d213,"in6_unlink_ifa: IPv6 address *{1,1} has no prefix",9
+eb397cad,network changed: v4(en0:10.105.163.202) v6(en0+:2607:f140:6000:8:c6b3:1ff:fecd:467f) DNS! Proxy SMB,1
+df4606c8,dnssd_clientstub ConnectToServer: connect()-> No of tries: 3,14
+3cc7e5aa,"ARPT: *{1,1} wl0: MDNS: IPV6 Addr: *{1,1}",10
+764776f1,"PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1001 ""The request timed out."" UserInfo={NSUnderlyingError=0x7fe133460660 {Error Domain=kCFErrorDomainCFNetwork Code=-1001 ""The request timed out."" UserInfo={NSErrorFailingURLStringKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, NSErrorFailingURLKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, _kCFStreamErrorCodeKey=-2102, _kCFStreamErrorDomainKey=4, NSLocalizedDescription=The request timed out.}}, NSErrorFailingURLStringKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, NSErrorFailingURLKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, _kCFStreamErrorDomainKey=4, _kCFStreamErrorCodeKey=-2102, NSLocalizedDescription=The request timed out.}",1
+6b989043,AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = 5,3
+e2c9bd44,"-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) when=2017-07-03 *{1,1} +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319)",4
+fe738a75,"device_generate_lock_screen_screenshot: authw 0x7fa823962400(2000)[0, 0, 1440, 900] shield 0x7fa82d372000(2001), dev [1440,900]",1
+fb408d59,2017-07-02 20:50:47.457 ksfetch[32776/0x7fff79824000] [lvl=2] KSHelperReceiveAllData() KSHelperTool read 1926 bytes from stdin.,1
+a16cbbcf,"*{1,1} FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches//Sources/CoreMedia//Prototypes/LegibleOutput/FigAgglomerator.c line 92",11
+70eba409,"*{1,1} : BTLE scanner Powered Off",4
+d1ca79a2,"PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1009 ""The Internet connection appears to be offline."" UserInfo={NSUnderlyingError=0x7fe13512cf70 {Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""The Internet connection appears to be offline."" UserInfo={NSErrorFailingURLStringKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, NSErrorFailingURLKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=The Internet connection appears to be offline.}}, NSErrorFailingURLStringKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, NSErrorFailingURLKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=The Internet connection appears to be offline.}",1
+f5d28282,"ARPT: *{1,1} AQM agg params 0xfc0 maxlen hi/lo 0x0 0xffff minlen 0x0 adjlen 0x0",7
+3f143fab,Received Capture Event,15
+53e392bf,Sandbox: QQ(10018) deny(1) mach-lookup com.apple.networking.captivenetworksupport,3
+0eedd8c2,"*{1,1} <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification",23
+627ff77b,AppleThunderboltGenericHAL::earlyWake - complete - took 1 milliseconds,14
+ee527186,sigio_handler: sigio_handler_active != 0,2
+42e9195d,############################## _getSysMsgList,10
+ab7b088c,"Configuration Notice: ASL Module ""com.apple.performance"" claims selected messages. Those messages may not appear in standard system log files or in the ASL database.",1
+2177452d,"Wake reason: *{1,2}",6
+b8bd4ccf,"*{1,1} : Scanning mode Contacts Only",7
+55671a01,"ARPT: 671958.142550: wl0: setup_keepalive: Local port: 49791, Remote port: 5223",1
+dd490198,"*{1,1} : BTLE scanning *{1,1}",4
+cd91811b,wake time set +0.270003 s,1
+25276f0a,"ARPT: 672041.595629: wl0: setup_keepalive: interval 258, retry_interval 30, retry_count 10",1
+404af4a7,[HID] [MT] MTActuatorManagement::getActuatorRef Calling MTActuatorOpen() outside of MTTrackpadHIDManager.,1
+095b7fbc,"ARPT: 672113.005012: wl0: setup_keepalive: interval 258, retry_interval 30, retry_count 10",1
+42ce13c4,mDNS_DeregisterInterface: Frequent transitions for interface en0 (10.142.110.44),1
+a8d3ca76,wake time set -0.331349 s,1
+45b10d54,button report: 0x80039B7,6
+5d3b8c8e,AppleCamIn::handleWakeEvent_gated,15
+1004b1c5,AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = 6,2
+6ecadd3f,"IOPMrootDomain: idle cancel, state 1",3
+953472ac,08:21:18.004 : Discoverable mode changed to Off,1
+d2680f43,"ARPT: 673321.718258: wl0: setup_keepalive: Local port: 50542, Remote port: 5223",1
+3fc2d47f,ARPT: 673325.798753: ARPT: Wake Reason: Wake on TCP Timeout,1
+01be9be9,AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = 8,1
+5e645498,"ARPT: 673431.714836: wl0: setup_keepalive: Local port: 50601, Remote port: 5223",1
+306d9f84,"hibernate_alloc_pages act 173850, inact 24957, anon 891, throt 0, spec 73492, wire 527143, wireinit 39927",1
+fb1a3ee2,hibernate_teardown_pmap_structs done: last_valid_compact_indx 282563,1
+8b410412,sigio_handler: sigio_handler_active != 1,3
+63ba3186,enabling pid=30298 for plug-in com.apple.ncplugin.weather(1.0) 131FE7ED-87F7-471D-8797-C11107688DF7 /System/Library/CoreServices/Weather.app/Contents/PlugIns/com.apple.ncplugin.weather.appex,1
+65ad3f3e,"2017-07-03 10:40:41.730 GoogleSoftwareUpdateAgent[33263/0x700000323000] [lvl=2] -[KSAgentApp performSelfUpdateWithEngine:] Checking for self update with Engine: <KSUpdateEngine:0x10062de70 ticketStore=<KSPersistentTicketStore:0x1005206e0 store=<KSKeyedPersistentStore:0x1005282c0 path=""/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/Keystone.ticketstore"" lockFile=<KSLockFile:0x100510480 path=""/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/Keystone.ticketstore.lock"" locked=NO > >> processor=<KSActionProcessor:0x10062e060 delegate=<KSUpdateEngine:0x10062de70> isProcessing=NO actionsCompleted=0 progress=0.00 errors=0 currentActionErrors=0 events=0 currentActionEvents=0 actionQueue=( ) > delegate=(null) serverInfoStore=<KSServerPrivateInfoStore:0x10062d2d0 path=""/Users/xpc/Library/Google/GoogleSoftwareUpdate/Servers""> errors=0 >",1
+40ff4c36,2017-07-03 10:40:42.940 GoogleSoftwareUpdateAgent[33263/0x700000323000] [lvl=2] -[KSOmahaServer updateInfosForUpdateResponse:updateRequest:infoStore:upToDateTickets:updatedTickets:events:errors:] Response passed CUP validation.,1
+eec5a290,"*{1,1} itemasync_CopyProperty signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches//Sources/CoreMedia//Prototypes/Player/FigPlayer_Async.c line 2092",4
+7dd306d0,wake time set -0.855670 s,1
+899143a3,"Opened file /var/log/SleepWakeStacks.bin, size 172032, extents 1, maxio 2000000 ssd 1",2
+6861c1d5,"NETWORK: no response from server, reachability, 2, queryRetries, 0",1
+6802d2e8,"Unexpected payload found for message 9, dataLen 0",2
+4a019d20,CCFile::captureLog,17
+f38e7d12,"en0: Supported channels 1 2 3 4 5 6 7 8 9 10 11 12 13 36 40 44 48 52 56 60 64 100 104 108 112 116 120 124 128 132 136 140 144 149 153 157 161 *{0,1}",4
+7f8a3f5a,"ARPT: *{1,1} AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake",12
+49a3bab2,Internal name did not resolve to internal address!,1
+5109ec4c,Service exited with abnormal code: 1,1
+96eb1d68,"*{1,1} manager is not powered on",4
+af7c00d5,"CCFile::captureLogRun Skipping current file Dir file *{1,1} Current File *{1,1}",31
+538d015d,"CCFile::copyFile fileName is *{1,1} source *{1,1} dest *{1,1}",21
+d00929d2,ARPT: 682068.402171: framerdy 0x0 bmccmd 7 framecnt 1024,1
+d07514fb,<IMMacNotificationCenterManager: 0x7ff1b2e00ba0>:   DND Enabled: YES,1
+f0239841,13:55:56.094 : Starting AirDrop server for user 501 on wake,1
+04fd7f00,"ARPT: *{1,1} wl0: setup_keepalive: Remote IP:",8
+0b0bc9b3,"<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead: ByteStream read of 4812 bytes @ 358800 took 1.053312 secs. to complete, 5 reads >= 1 sec.",1
+7dea9215,network changed: v4(en0:10.105.160.237) v6(en0!:2607:f140:6000:8:f1dc:a608:863:19ad) DNS Proxy SMB,1
+ea92f231,CCIOReporterFormatter::refreshSubscriptionsFromStreamRegistry clearing out any previous subscriptions,9
+2d6a77e4,"*{1,1} Owner: , Name: *{1,1}",5
+55347804,"<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead: ByteStream read of 4321 bytes @ 48 took 0.607292 sec. to complete, 7 reads >= 0.5 sec.",1
+10937b58,network changed: v6(en0-:2607:f140:6000:8:d8d1:d506:6046:43e4) DNS- Proxy-,1
+ed44123b,"ARPT: *{1,1} framerdy 0x0 bmccmd 3 framecnt 1024",7
+e70e8554,"ARPT: *{1,1} wlc_dump_aggfifo:",6
+3b5e6977,ARPT: 682840.256116: AQM agg results 0x8001 len hi/lo: 0x0 0x30 BAbitmap(0-3) 0 0 0 0,1
+8d32efa4,"doSaveChannels@286: Will write to: *{1,1} - AuthFail:sts:5_rsn:0.xml",4
+839605f2,tcp_connection_destination_perform_socket_connect 21152 connectx to 203.205.147.206:8080@0 failed: [51] Network is unreachable,1
+40e24096,__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! NeteaseMusic.17988 tc9008 103.251.128.144:80,1
+22f1bf71,"[CardDAVPlugin-ERROR] -getPrincipalInfo:[_controller supportsRequestCompressionAtURL:https://13957525385%40163.com@p28-contacts.icloud.com/874161398/principal/] Error Domain=NSURLErrorDomain Code=-1001 ""The request timed out."" UserInfo={NSUnderlyingError=0x7f9af3646900 {Error Domain=kCFErrorDomainCFNetwork Code=-1001 ""The request timed out."" UserInfo={NSErrorFailingURLStringKey=https://13957525385%40163.com@p28-contacts.icloud.com/874161398/principal/, NSErrorFailingURLKey=https://13957525385%40163.com@p28-contacts.icloud.com/874161398/principal/, _kCFStreamErrorCodeKey=-2102, _kCFStreamErrorDomainKey=4, NSLocalizedDescription=The request timed out.}}, NSErrorFailingURLStringKey=https://13957525385%40163.com@p28-contacts.icloud.com/874161398/principal/, NSErrorFailingURLKey=https://13957525385%40163.com@p28-contacts.icloud.com/874161398/principal/, _kCFStreamErrorDomainKey=4, _kCFStreamErrorCodeKey=-2102, NSLocalizedDescription=The request timed out.}",1
+b2a94231,hibernate image path: /var/vm/sleepimage,2
+eefef650,hibernate_flush_memory: buffer_cache_gc freed up 13202 wired pages,1
+571fe9ec,"hibernate_machine_init pagesDone 455920 sum2 81cafc41, time: 185 ms, disk(0x20000) 847 Mb/s, comp bytes: 47288320 time: 32 ms 1369 Mb/s, crypt bytes: 158441472 time: 38 ms 3973 Mb/s",1
+83801e0d,ASSERTION FAILED: dvcAddrRef != ((void *)0) -[DriverServices getDeviceAddress:] line: 2789,4
+164db6d5,hibernate_machine_init reading,2
+8024aaca,assertion failed: 15G1510: com.apple.telemetry + 38574 [10D2E324-788C-30CC-A749-55AE67AEC7BC]: 0x7fc235807b90,3
+4f1e444b,hibernate_flush_memory: buffer_cache_gc freed up 3349 wired pages,1
+b55176d9,jemmytest,10
+1a7a0fdf,hibernate_setup(0) took 4429 ms,1
+bb044427,**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- calling IOBluetoothFamily's registerService() -- 0x5fd0 -- 0x9a00 -- 0x6800 ****,1
+15e691e2,**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- Connected to the transport successfully -- 0x5fd0 -- 0x9a00 -- 0x6800 ****,1
+820d392f,hciControllerOnline; HID devices? 0,1
+c17f6d5d,INIT -- Host controller is published,2
+ca177a76,"polled file major 1, minor 0, blocksize 4096, pollers 5",3
+7a8bda97,"BuildActDeviceEntry *{1,1}",4
+cf1e2745,__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! QQ.10018 tc21242 119.81.102.227:80,1
+e80f4573,mDNS_DeregisterInterface: Frequent transitions for interface en0 (10.105.162.32),1
+fbe02eef,"ARPT: 683604.474196: IOPMPowerSource Information: onSleep,  SleepType: Standby,  'ExternalConnected': No, 'TimeRemaining': 578,",1
+c26f8a37,AppleActuatorHIDEventDriver: message service is terminated,1
+0aa20a1f,"CCFile::captureLog Received Capture notice id: *{1,1} reason = *{1,1}",5
+47ab2462,payload Data 07 00,1
+15e13b33,WARNING: hibernate_page_list_setall skipped 11799 xpmapped pages,1
+fab80546,"hibernate_teardown: wired_pages 544767, free_pages 3578340, active_pages 40000, inactive_pages 0, speculative_pages 0, cleaned_pages 0, compressor_pages 112",1
+1947e181,"pages 554018, wire 418692, act 40000, inact 0, cleaned 0 spec 0, zf 0, throt 0, compr 112, xpmapped 40000",1
+23320c25,[BluetoothHIDDeviceController] EventServiceConnectedCallback,2
+27c6ad78,**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- calling IOBluetoothFamily's registerService() -- 0x5fd0 -- 0x9a00 -- 0xc800 ****,1
+34fb4af9,hibernate_rebuild_pmap_structs done: last_valid_compact_indx 285862,1
+2e7a9140,(ImportBailout.Error:1331) Asked to exit for Diskarb,1
+ad53728f,2017-07-03 20:25:13.378 GoogleSoftwareUpdateAgent[33847/0x7000002a0000] [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction starting update check for ticket(s): {( <KSTicket:0x10053b310 productID=com.google.Keystone version=1.2.8.57 xc=<KSPathExistenceChecker:0x10053ac30 path=/Users/xpc/Library/Google/GoogleSoftwareUpdate/GoogleSoftwareUpdate.bundle> url=https://tools.google.com/service/update2 creationDate=2017-02-18 15:41:17 ticketVersion=1 > )} Using server: <KSOmahaServer:0x100248090 engine=<KSUpdateEngine:0x1007249c0> >,1
+7a123c93,KeychainGetICDPStatus: status: off,8
+c3f9cdf7,"NETWORK: requery, 0, 0, 0, 0, 320, items, fQueryRetries, 1, fLastRetryTimestamp, 520841203.7",1
+fd421b18,"ARPT: *{1,1} AirPort_Brcm43xx::powerChange: System Sleep",17
+135dfb40,tcp_connection_tls_session_error_callback_imp 2210 tcp_connection_tls_session_handle_read_error.790 error 60,1
+8d60a944,Checking iCDP status for DSID 874161398 (checkWithServer=0),1
+75c9af11,ARPT: 698501.213099: ARPT: Wake Reason: Wake on TCP Timeout,1
+7193725f,"PM response took 1999 ms (54, powerd)",3
+3112f272,AppleThunderboltNHIType2::prePCIWake - power up complete - took 5 us,1
+37be85e3,network changed: v4(en0-:10.105.162.105) v6(en0-:2607:f140:6000:8:c6b3:1ff:fecd:467f) DNS- Proxy-,1
+4993069f,"com.apple.Safari.SafeBrowsing.Update: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for 6 seconds.  Ignoring.",1
+a21373d4,network changed: DNS*,1
+ec8a1081,"NETWORK: requery, 0, 0, 0, 0, 320, items, fQueryRetries, 1, fLastRetryTimestamp, 520871064.1",1
+f3c3a8eb,en0: BSSID changed to 5c:50:15:4c:18:13,5
+2144a667,network changed: v4(en0:10.105.162.105) v6(en0+:2607:f140:6000:8:c6b3:1ff:fecd:467f) DNS! Proxy SMB,1
+a12da3d7,"2017-07-04 09:42:57.924 GoogleSoftwareUpdateAgent[34603/0x700000323000] [lvl=2] +[KSCodeSigningVerification verifyBundle:applicationId:error:] KSCodeSigningVerification verifying code signing for '/Users/xpc/Library/Google/GoogleSoftwareUpdate/GoogleSoftwareUpdate.bundle/Contents/MacOS/GoogleSoftwareUpdateDaemon' with the requirement 'anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] exists and certificate leaf[field.1.2.840.113635.100.6.1.13] exists and certificate leaf[subject.OU]=""EQHXZ8M8AV"" and (identifier=""com.google.Keystone"")'",1
+e0a369be,2017-07-04 09:42:58.121 ksfetch[34604/0x7fff79824000] [lvl=2] main() ksfetch done fetching.,1
+a3f1f8da,network changed: v4(en0!:10.105.162.105) DNS+ Proxy+ SMB,1
+5477f666,"*{1,1} parser:didStartElement:namespaceURI:qualifiedName:attributes:] Type not found in EWSItemType for ExchangePersonIdGuid (t:ExchangePersonIdGuid)",4
+a8c48dc7,extension com.apple.ncplugin.WorldClock -> (null),1
+dbaf37fb,"[Accounts] Current connection, <NSXPCConnection: 0x7fda74805bf0> connection from pid 487, doesn't have account access.",1
+3098c1cb,"[Accounts] Failed to update account with identifier 76FE6715-3D27-4F21-AA35-C88C1EA820E8, error: Error Domain=ABAddressBookErrorDomain Code=1002 ""(null)""",2
+dc30adf1,Session 101921 created,1
+51444d8f,"2017-07-04 15:03:53.270 GoogleSoftwareUpdateAgent[35018/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) helperDidTerminate:] KSOutOfProcessFetcher fetch ended for URL: ""https://tools.google.com/service/update2?cup2hreq=a70d6372a4e45a6cbba61cd7f057c79bf73c79db1b1951dc17c605e870f0419b&cup2key=7:934679018""",1
+28f62078,kern_open_file_for_direct_io took 6 ms,1
+1d0be15d,17:13:03.545 : Starting AirDrop server for user 501 on wake,1
+95341dc8,"com.apple.suggestions.harvest: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for 40 seconds.  Ignoring.",1
+0707189f,"ARPT: 712221.085635: wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq 70582765, Ack 3488103719, Win size 358",1
+a870d2f1,AppleCamIn::systemWakeCall - messageType = 0xE0000320,1
+8ed355c3,CGXDisplayDidWakeNotification [712572581805245]: posting kCGSDisplayDidWake,1
+2e0d8fc1,"ARPT: 712997.981881: IOPMPowerSource Information: onWake,  SleepType: Normal Sleep,  'ExternalConnected': Yes, 'TimeRemaining': 0,",1
+f2cfb555,"com.apple.Safari.SafeBrowsing.Update: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for 132 seconds.  Ignoring.",1
+919b8422,"NETWORK: no response from server, reachability, 2, queryRetries, 1",1
+0a237d9d,"PM response took 113 ms (24144, WeChat)",1
+430fef1f,"device_generate_lock_screen_screenshot: authw 0x7fa824145a00(2000)[0, 0, 1440, 900] shield 0x7fa825dafc00(2001), dev [1440,900]",1
+f4cefcb6,"Cocoa scripting error for *{1,1} four character codes must be four characters long.",71
+b8893af4,.sdef warning for argument '' of command 'can continue previous list' in suite 'Microsoft Word Suite': '4023' is not a valid type name.,1
+5f6d7f98,objc[35391]: Class TSUAtomicLRUCache is implemented in both /Library/QuickLook/iWork.qlgenerator/Contents/MacOS/iWork and /System/Library/PrivateFrameworks/OfficeImport.framework/Versions/A/OfficeImport. One of the two will be used. Which one is undefined.,1
+681abeff,Invalidating watch set.,1
+b1e764c1,objc[35448]: Class TSUCustomFormatData is implemented in both /Library/QuickLook/iWork.qlgenerator/Contents/MacOS/iWork and /System/Library/PrivateFrameworks/OfficeImport.framework/Versions/A/OfficeImport. One of the two will be used. Which one is undefined.,1
+db7410e2,"<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead: ByteStream read of 21335 bytes @ 5481561 took 0.501237 sec. to complete, 16 reads >= 0.5 sec.",1
+ee007fa5,button report: 0X80076ED,1
+2267459e,-_continuousScroll is deprecated for NSScrollWheel. Please use -hasPreciseScrollingDeltas.,1
+3d88db85,-deviceDeltaY is deprecated for NSScrollWheel. Please use -scrollingDeltaY.,1
+36c79d70,[00:28:42.167] (Fig) signalled err=-12871,1
+5fed01c8,[00:29:04.085] <<<< CRABS >>>> crabsWaitForLoad: [0x7fbc7ac683a0] Wait time out - -1001 (msRequestTimeout -1),1
+7d3cd53e,"Configuration Notice: ASL Module ""com.apple.corecdp.osx.asl"" claims selected messages. Those messages may not appear in standard system log files or in the ASL database.",1
+3522fd2b,"PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1001 ""The request timed out."" UserInfo={NSUnderlyingError=0x7fb7ed616c80 {Error Domain=kCFErrorDomainCFNetwork Code=-1001 ""The request timed out."" UserInfo={NSErrorFailingURLStringKey=https://gs-loc.apple.com/clls/wloc, NSErrorFailingURLKey=https://gs-loc.apple.com/clls/wloc, _kCFStreamErrorCodeKey=-2102, _kCFStreamErrorDomainKey=4, NSLocalizedDescription=The request timed out.}}, NSErrorFailingURLStringKey=https://gs-loc.apple.com/clls/wloc, NSErrorFailingURLKey=https://gs-loc.apple.com/clls/wloc, _kCFStreamErrorDomainKey=4, _kCFStreamErrorCodeKey=-2102, NSLocalizedDescription=The request timed out.}",1
+5539b1d8,"NETWORK: no response from server, reachability, 2, queryRetries, 2",2
+db8fe793,Failed to stop a scan - central is not powered on: 4,1
+b212c983,"device_generate_desktop_screenshot: authw 0x7fa82407ea00(2000), shield 0x7fa82435f400(2001)",1
+13750862,**** [BroadcomBluetoothHostControllerUSBTransport][start] -- Completed (matched on Device) -- 0x6000 ****,1
+de7860f0,"hibernate_newruntime_map time: 0 ms, IOPolledFilePollersOpen(), ml_get_interrupts_enabled 0",2
+2f2aac06,"hibernate_machine_init pagesDone 451550 sum2 4886d9d9, time: 197 ms, disk(0x20000) 799 Mb/s, comp bytes: 40017920 time: 27 ms 1412 Mb/s, crypt bytes: 160550912 time: 39 ms 3904 Mb/s",1
+58631be9,vm_compressor_fastwake_warmup (581519 - 591525) - starting,1
+fab7ac1f,"<IMMacNotificationCenterManager: 0x7ff1b2e00ba0>: Updating enabled: YES   (Topics: ( ""com.apple.private.alloy.icloudpairing"", ""com.apple.private.alloy.continuity.encryption"", ""com.apple.private.alloy.continuity.activity"", ""com.apple.ess"", ""com.apple.private.ids"", ""com.apple.private.alloy.phonecontinuity"", ""com.apple.madrid"", ""com.apple.private.ac"", ""com.apple.private.alloy.phone.auth"", ""com.apple.private.alloy.keychainsync"", ""com.apple.private.alloy.fmf"", ""com.apple.private.alloy.sms"", ""com.apple.private.alloy.screensharing"", ""com.apple.private.alloy.maps"", ""com.apple.private.alloy.thumper.keys"", ""com.apple.private.alloy.continuity.tethering"" ))",1
+7061b5f9,"2017-07-05 10:52:15.982 GoogleSoftwareUpdateAgent[35861/0x700000323000] [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) helperDidTerminate:] KSOutOfProcessFetcher fetch ended for URL: ""https://tools.google.com/service/update2?cup2hreq=d297a7e5b56d6bd4faa75860fff6e485c301bf4e943a561afff6c8b3707ce948&cup2key=7:2988503627""",1
+3e53ffb3,2017-07-05 10:52:16.779 ksfetch[35863/0x7fff79824000] [lvl=2] main() Fetcher received a request: <NSMutableURLRequest: 0x100501610> { URL: https://tools.google.com/service/update2?cup2hreq=a7873a51b1cb55518e420d20dff47d463781ed3f7aa83c3153129eefb148070b&cup2key=7:2501762722 },1
+82b9999e,2017-07-05 10:52:16.977 GoogleSoftwareUpdateAgent[35861/0x700000323000] [lvl=2] -[KSPrefetchAction performAction] KSPrefetchAction no updates to prefetch.,1
+df0c1822,<IMMacNotificationCenterManager: 0x7fdcc9d16380>: notification observer: com.apple.FaceTime   notification: __CFNotification 0x7fdcc9d19110 {name = _NSDoNotDisturbEnabledNotification},1
+5722d0e3,CCProfileMonitor::freeResources done,1
+4fe8ff29,tcp_connection_destination_perform_socket_connect 44073 connectx to 123.125.50.30:143@0 failed: [50] Network is down,1
+01e3c96e,<IMMacNotificationCenterManager: 0x7ff1b2d17980>:    NC Disabled: NO,3
+586cf28d,<IMMacNotificationCenterManager: 0x7ff1b2d17980>:   DND Enabled: NO,1
+0a2ead24,CGXDisplayDidWakeNotification [723587602857832]: posting kCGSDisplayDidWake,1
+da7b2b1a,<IMMacNotificationCenterManager: 0x7ff1b2e00ba0>:   DND Enabled: NO,1
+98709a6a,Daemon connection invalidated!,1
+4072d31c,"doSaveChannels@286: Will write to: /Library/Logs/CrashReporter/CoreCapture/IOReporters/[2017-07-05_14,04,24.831957] - AssocFail:sts:5_rsn:0.xml",1
+0aa86f21,"ARPT: 724869.297011: IOPMPowerSource Information: onWake,  SleepType: Normal Sleep,  'ExternalConnected': No, 'TimeRemaining': 4551,",1
+e194959f,IOHibernatePollerOpen(0),2
+9e81b724,"hibernate_machine_init: state 2, image pages 446175, sum was d4e6c0b2, imageSize 0x2aea6000, image1Size 0x215a4000, conflictCount 5848, nextFree 5887",1
+cc394499,hibernate_rebuild completed - took 10042450943433 msecs,1
+f4221777,"*{1,1} Entered",4
+7d46a626,hibernate_page_list_setall found pageCount 488653,1
+9e150be2,"bitmap_size 0x7f0fc, previewSize 0x4028, writing 488299 pages @ 0x97144",1
+e5d5eae1,en0: manual intervention required!,1
+af2a27cf,"DB Error: 1 ""no such table: tb_c2cMsg_2658655094""",2
+7b7248ca,"2017-07-05 16:18:06.450 GoogleSoftwareUpdateAgent[36128/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher beginFetchWithDelegate:] KSOutOfProcessFetcher fetching from URL: ""https://tools.google.com/service/update2?cup2hreq=ac844e04cbb398fcef4cf81b4ffc44a3ebc863e89d19c0b5d39d02d78d26675b&cup2key=7:677488741""",1
+50813ef0,<IMMacNotificationCenterManager: 0x7fdcc9d16380>: Updating enabled: NO   (Topics: ( )),1
+a4c391c2,"device_generate_lock_screen_screenshot: authw 0x7fa82502bc00(2000)[0, 0, 0, 0] shield 0x7fa823930c00(2001), dev [1440,900]",1
+96b6a4db,"setting hostname to ""calvisitor-10-105-163-9.calvisitor.1918.berkeley.edu""",1
+620278c6,"PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1009 ""The Internet connection appears to be offline."" UserInfo={NSUnderlyingError=0x7fe13530fc60 {Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""The Internet connection appears to be offline."" UserInfo={NSErrorFailingURLStringKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, NSErrorFailingURLKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=The Internet connection appears to be offline.}}, NSErrorFailingURLStringKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, NSErrorFailingURLKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=The Internet connection appears to be offline.}",1
+824571a9,"arp_client_transmit(en0) failed, Network is down (50)",1
+af59350d,"-[NETClientConnection evaluateCrazyIvan46] CI46 - Perform CrazyIvan46! QQ.10018 *{1,1} :80",4
+c9b791a4,-[NETClientConnection effectiveBundleID] using process name CalendarAgent as bundle ID (this is expected for daemons without bundle ID,4
+9ac7bbe1,could discard act 242131 inact 107014 purgeable 254830 spec 128285 cleaned 0,1
+f4da48e8,"booter start at 1251 ms smc 0 ms, [18, 0, 0] total 367 ms, dsply 0, 0 ms, tramp 1080 ms",1
+d9fb4ec2,"hostControllerOnline - Number of Paired devices = 1, List of Paired devices = ( ""84-41-67-32-db-e1"" )",1
+c604463e,"pages 1401204, wire 544128, act 416065, inact 0, cleaned 0 spec 3, zf 25, throt 0, compr 266324, xpmapped 40000",1
+99df43f7,could discard act 74490 inact 9782 purgeable 34145 spec 56242 cleaned 0,1
+0a106606,"bitmap_size 0x7f0fc, previewSize 0x4028, writing 485676 pages @ 0x97144",1
+1074638d,**** [BroadcomBluetoothHostController][SetupController] -- Delay HCI Reset by 300ms  ****,1
+a041eae4,AppleActuatorHIDEventDriver: stop,2
+63d578f5,**** [IOBluetoothHostControllerUSBTransport][start] -- completed -- result = TRUE -- 0xb000 ****,1
+94b92341,2017-07-06 00:30:37.064 ksfetch[36439/0x7fff79824000] [lvl=2] main() Fetcher is exiting.,1
+8c9851ab,"2017-07-06 00:30:37.071 GoogleSoftwareUpdateAgent[36436/0x7000002a0000] [lvl=2] -[KSUpdateEngine updateAllExceptProduct:] KSUpdateEngine updating all installed products, except:'com.google.Keystone'.",1
+45bea0ba,"Google Chrome He[36456] triggered unnest of range 0x7fff93c00000->0x7fff93e00000 of DYLD shared region in VM map 0x77c9114550458e7b. While not abnormal for debuggers, this increases system memory footprint until the target exits.",1
+52b8576e,WARNING: hibernate_page_list_setall skipped 19622 xpmapped pages,1
+5f2ed233,"hibernate_alloc_pages act 107794, inact 10088, anon 460, throt 0, spec 58021, wire 572831, wireinit 39927",1
+493b9254,hibernate_page_list_setall(preflight 1) start,1
+bda6f598,hibernate_page_list_setall time: 603 ms,1
+ce18263c,IOPolledFilePollersOpen(0) 6 ms,1
+8e3606c3,hibernate_teardown completed - discarded 93932,1
+ef25fa86,"pages 1418325, wire 548641, act 438090, inact 2, cleaned 0 spec 12, zf 30, throt 0, compr 254881, xpmapped 40000",1
+04f2c3ab,"Opened file /var/vm/sleepimage, size 1073741824, extents 3, maxio 2000000 ssd 1",1
+da7ac207,[IOBluetoothHostController::setConfigState] calling registerService,1
+8a497a76,"[CardDAVPlugin-ERROR] -getPrincipalInfo:[_controller supportsRequestCompressionAtURL:https://13957525385%40163.com@p28-contacts.icloud.com/874161398/principal/] Error Domain=NSURLErrorDomain Code=-1009 ""The Internet connection appears to be offline."" UserInfo={NSUnderlyingError=0x7f8de0c0dc70 {Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""The Internet connection appears to be offline."" UserInfo={NSErrorFailingURLStringKey=https://13957525385%40163.com@p28-contacts.icloud.com/874161398/principal/, NSErrorFailingURLKey=https://13957525385%40163.com@p28-contacts.icloud.com/874161398/principal/, _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=The Internet connection appears to be offline.}}, NSErrorFailingURLStringKey=https://13957525385%40163.com@p28-contacts.icloud.com/874161398/principal/, NSErrorFailingURLKey=https://13957525385%40163.com@p28-contacts.icloud.com/874161398/principal/, _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=The Internet connection appears to be offline.}",1
+f6b506b5,Unable to start NetBIOS name service:,2
+71b9734e,Got an XPC error: Connection invalid,1
+ee3bf258,-[SFLListManager(ServiceReplyProtocol) notifyChanges:toListWithIdentifier:] Notified of item changes to list with identifier com.apple.LSSharedFileList.RecentApplications,1
+54b4668a,2017-07-06 09:24:14.417 ksfetch[36728/0x7fff79824000] [lvl=2] main() ksfetch fetching URL (<NSMutableURLRequest: 0x100602220> { URL: https://tools.google.com/service/update2?cup2hreq=f5e83ec64ff3fc5533a3c206134a6517e274f9e1cb53df857e15049b6e4c9f8e&cup2key=7:1721929288 }) to folder:/tmp/KSOutOfProcessFetcher.aPWod5QMh1/download,1
+e38c8417,2017-07-06 09:24:14.733 GoogleSoftwareUpdateAgent[36726/0x7000002a0000] [lvl=2] -[KSMultiUpdateAction performAction] KSPromptAction had no updates to apply.,1
+5ede7912,no sleep images for WillPowerOffWithImages,1
+96f4868d,ChromeExistion main isUndetectWithCommand = 1,2
+bea419cc,after trim url = https://www.google.com/_/chrome/newtab?rlz=1C5CHFA_enHK732HK732&espv=2&ie=UTF-8,1
+2408d977,"ChromeExistion main strSendMsg = {""websitekey"":false,""commandkey"":true,""browserkey"":true}",1
+8e618c6b,url host = www.baidu.com,1
+19741130,the url = http://baike.baidu.com/item/%E8%93%9D%E9%87%87%E5%92%8C/462624?fr=aladdin,1
+47f20fb5,"en0: channel changed to 36,+1",2
+982c5a59,[com.apple.calendar.store.log.caldav.queue] [Adding [<CalDAVAccountRefreshQueueableOperation: 0x7fa11d67f3b0; Sequence: 0>] to failed operations.],2
+d72954ad,network changed: v6(en0-:2607:f140:6000:8:c6b3:1ff:fecd:467f) DNS- Proxy-,1
+6e83adc3,tcp_connection_destination_perform_socket_connect 45238 connectx to 123.125.50.30:993@0 failed: [50] Network is down,1
+f356f9c1,hibernate_rebuild started,1
+ba8c5f20,"Service ""com.apple.xpc.launchd.unmanaged.loginwindow.94"" tried to hijack endpoint ""com.apple.tsm.uiserver"" from owner: com.apple.SystemUIServer.agent",3
+169c71dc,2017-07-06 14:57:16.261 ksfetch[37061/0x7fff79824000] [lvl=2] KSHelperReceiveAllData() KSHelperTool read 1999 bytes from stdin.,1
+693af7bf,"2017-07-06 14:57:16.661 GoogleSoftwareUpdateAgent[37059/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) helperDidTerminate:] KSOutOfProcessFetcher fetch ended for URL: ""https://tools.google.com/service/update2?cup2hreq=37fbcb7ab6829be04567976e3212d7a67627aef11546f8b7013d4cffaf51f739&cup2key=7:4200177539""",1
+e94c49ec,2017-07-06 14:57:16.667 GoogleSoftwareUpdateAgent[37059/0x7000002a0000] [lvl=2] -[KSAgentApp(KeystoneDelegate) updateEngineFinishedWithErrors:] Keystone finished: errors=0,1
+0f7b58c4,__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! QQ.10018 tc24283 119.81.102.227:80,1
+b595b3a4,"ARPT: 740631.402908: IOPMPowerSource Information: onWake,  SleepType: Normal Sleep,  'ExternalConnected': No, 'TimeRemaining': 5802,",1
+47327a0c,Sandbox: com.apple.WebKit(9854) deny(1) file-read-data /private/etc/hosts,1
+540ddad4,2017-07-06 06:22:57.163367 PM [AirPlayUIAgent] BecomingInactive: NSWorkspaceWillSleepNotification,1
+739ff9d6,full wake request (reason 2) 30914 ms,1
+8f7d765f,kern_open_file_for_direct_io(0),1
+fabd8e90,"ARPT: 744593.160590: wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq 1529267953, Ack 4054195714, Win size 380",1
+7b985a7d,"PM response took 129 ms (10018, QQ)",1
+503a0e3b,[com.apple.calendar.store.log.caldav.queue] [Adding [<CalDAVAccountRefreshQueueableOperation: 0x7fa11d73f960; Sequence: 0>] to failed operations.],1
+3b9a5a91,"2017-07-06 20:46:03.869 GoogleSoftwareUpdateAgent[37316/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher beginFetchWithDelegate:] KSOutOfProcessFetcher start fetch from URL: ""https://tools.google.com/service/update2?cup2hreq=5e15fbe422c816bef7c133cfffdb516e16923579b9be2dfae4d7d8d211b25017&cup2key=7:780377214""",1
+75040252,"Page bounds {{0, 0}, {400, 400}}",2
+2c09f7e8,Failed to connect (titleField) outlet from (MMSessionPickerChoosenRowView) to (NSTextField): missing setter or instance variable,1
+9e573a87,[com.apple.calendar.store.log.caldav.queue] [Account xpc_ben@163.com@https://caldav.163.com/caldav/principals/users/xpc_ben%40163.com/ timed out when executing operation: <CalDAVAccountRefreshQueueableOperation: 0x7fa11f9f2290; Sequence: 0>],1
+a3b5ab51,"[com.apple.calendar.store.log.caldav.queue] [Account refresh failed with error: Error Domain=CoreDAVHTTPStatusErrorDomain Code=502 ""(null)"" UserInfo={AccountName=163, CalDAVErrFromRefresh=YES, CoreDAVHTTPHeaders=<CFBasicHash 0x7fa11fe7a810 [0x7fff7abc1440]>{type = immutable dict, count = 5, entries => 0 : Connection = <CFString 0x7fff7ab1aea0 [0x7fff7abc1440]>{contents = ""keep-alive""} 3 : Content-Type = text/html 4 : Content-Length = 166 5 : Server = nginx 6 : Date = <CFString 0x7fa11ac2ab80 [0x7fff7abc1440]>{contents = ""Fri, 07 Jul 2017 05:32:43 GMT""} } }]",1
+61b6e6aa,Sandbox: SpotlightNetHelp(352) deny(1) ipc-posix-shm-read-data CFPBS:186A7:,1
+b44aa1a7,"no application identifier provided, can't use provisioning profiles [pid=37563]",1
+c12475a9,tcp_connection_destination_handle_tls_close_notify 111 closing socket due to TLS CLOSE_NOTIFY alert,1
+24e0fa9d,CFNetwork SSLHandshake failed (-9802),1
+adc0051a,"Unable to simultaneously satisfy constraints: ( ""<NSLayoutConstraint:0x7f8efa7db140 H:[NSImageView:0x7f8efa7db900(38)]>"", ""<NSLayoutConstraint:0x7f8efa7cbe00 H:|-(14)-[NSImageView:0x7f8efa7db900]   (Names: PageItemCell:0x7f8efa7cb450, '|':PageItemCell:0x7f8efa7cb450 )>"", ""<NSLayoutConstraint:0x7f8f17556f20 'NSView-Encapsulated-Layout-Width' H:[PageItemCell(73)]   (Names: PageItemCell:0x7f8efa7cb450 )>"", ""<NSLayoutConstraint:0x7f8efa7dc1c0 H:[NSImageView:0x7f8efa7db900]-(10)-[NSTextField:0x7f8efa7da9a0]>"", ""<NSLayoutConstraint:0x7f8efa7cbf70 H:[NSTextField:0x7f8f02f1da90]-(14)-|   (Names: PageItemCell:0x7f8efa7cb450, '|':PageItemCell:0x7f8efa7cb450 )>"", ""<NSLayoutConstraint:0x7f8efa7dc350 H:[NSTextField:0x7f8efa7da9a0]-(>=NSSpace(8))-[NSTextField:0x7f8f02f1da90]>"" )  Will attempt to recover by breaking constraint <NSLayoutConstraint:0x7f8efa7db140 H:[NSImageView:0x7f8efa7db900(38)]>  Set the NSUserDefault NSConstraintBasedLayoutVisualizeMutuallyExclusiveConstraints to YES to have -[NSWindow visualizeConstraints:] automatically called when this happens.  And/or, break on objc_exception_throw to catch this in the debugger.",1
+ebc8a534,"Unable to simultaneously satisfy constraints: ( ""<NSLayoutConstraint:0x7f8efb89e920 H:[NSImageView:0x7f8efb89d5d0(38)]>"", ""<NSLayoutConstraint:0x7f8efb89aac0 H:|-(14)-[NSImageView:0x7f8efb89d5d0]   (Names: PageItemCell:0x7f8efb898930, '|':PageItemCell:0x7f8efb898930 )>"", ""<NSLayoutConstraint:0x7f8f071a6c20 'NSView-Encapsulated-Layout-Width' H:[PageItemCell(73)]   (Names: PageItemCell:0x7f8efb898930 )>"", ""<NSLayoutConstraint:0x7f8efb89d8a0 H:[NSImageView:0x7f8efb89d5d0]-(10)-[NSTextField:0x7f8efb89d250]>"", ""<NSLayoutConstraint:0x7f8efb8980e0 H:[NSTextField:0x7f8efb89e7a0]-(14)-|   (Names: PageItemCell:0x7f8efb898930, '|':PageItemCell:0x7f8efb898930 )>"", ""<NSLayoutConstraint:0x7f8efb89ba20 H:[NSTextField:0x7f8efb89d250]-(>=NSSpace(8))-[NSTextField:0x7f8efb89e7a0]>"" )  Will attempt to recover by breaking constraint <NSLayoutConstraint:0x7f8efb89e920 H:[NSImageView:0x7f8efb89d5d0(38)]>  Set the NSUserDefault NSConstraintBasedLayoutVisualizeMutuallyExclusiveConstraints to YES to have -[NSWindow visualizeConstraints:] automatically called when this happens.  And/or, break on objc_exception_throw to catch this in the debugger.",1
+83ef9153,"Configuration Notice: ASL Module ""com.apple.authkit.osx.asl"" sharing output destination ""/var/log/Accounts"" with ASL Module ""com.apple.Accounts"". Output parameters from ASL Module ""com.apple.Accounts"" override any specified in ASL Module ""com.apple.authkit.osx.asl"".",1
+2d398384,<IMMacNotificationCenterManager: 0x7fdcc9d16380>:    NC Disabled: NO,2
+1006c11b,(DiskStore.Normal:2382) 20cb04f 1.000086,1
+26a7ecdc,"2017-07-07 01:47:40.090 GoogleSoftwareUpdateAgent[37644/0x7000002a0000] [lvl=2] -[KSOutOfProcessFetcher beginFetchWithDelegate:] KSOutOfProcessFetcher start fetch from URL: ""https://tools.google.com/service/update2?cup2hreq=c30943ccd5e0a03e93b6be3e2b7e2127989f08f1bde99263ffee091de8b8bc39&cup2key=7:1039900771""",1
+87c0c275,Unrecognized XSSimpleTypeDefinition: OneOff,2
+5d2a5cd8,DB Path: /Users/xpc/Library/Containers/com.tencent.qq/Data/Documents/contents/916639562/QQ.db,1
+fc819c42,Could not get event name for stream/token: com.apple.xpc.activity/4505: 132: Request for stale data,1
+4e4b388d,2017-07-07 10:54:41.296 ksfetch[37925/0x7fff79824000] [lvl=2] KSHelperReceiveAllData() KSHelperTool read 1926 bytes from stdin.,1
+cb97f916,2017-07-07 10:54:41.875 GoogleSoftwareUpdateAgent[37924/0x7000002a0000] [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction starting update check for ticket(s): {( <KSTicket:0x100365950 productID=com.google.Chrome version=59.0.3071.115 xc=<KSPathExistenceChecker:0x10036e950 path=/Applications/Google Chrome.app> serverType=Omaha url=https://tools.google.com/service/update2 creationDate=2017-02-18 15:41:18 tagPath=/Applications/Google Chrome.app/Contents/Info.plist tagKey=KSChannelID brandPath=/Users/xpc/Library/Google/Google Chrome Brand.plist brandKey=KSBrandID versionPath=/Applications/Google Chrome.app/Contents/Info.plist versionKey=KSVersion cohort=1:1y5: cohortName=Stable ticketVersion=1 > )} Using server: <KSOmahaServer:0x100243f20 engine=<KSUpdateEngine:0x1007161b0> >,1
+63464d45,Error in CoreDragRemoveTrackingHandler: -1856,1
+7ad20c16,"ARPT: 770226.223664: IOPMPowerSource Information: onWake,  SleepType: Normal Sleep,  'ExternalConnected': Yes, 'TimeRemaining': 0,",1
+ffe84640,Session 101800 destroyed,1
+8260f5ed,"doSaveChannels@286: Will write to: /Library/Logs/CrashReporter/CoreCapture/IOReporters/[2017-07-07_13,38,22.072050] - AssocFail:sts:2_rsn:0.xml",1
+28a8a0ee,-[NETClientConnection evaluateCrazyIvan46] CI46 - Perform CrazyIvan46! NeteaseMusic.17988 tc12042 103.251.128.144:80,1
+e7cda991,"PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1009 ""The Internet connection appears to be offline."" UserInfo={NSUnderlyingError=0x7fb7f0035dc0 {Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""The Internet connection appears to be offline."" UserInfo={NSErrorFailingURLStringKey=https://gs-loc.apple.com/clls/wloc, NSErrorFailingURLKey=https://gs-loc.apple.com/clls/wloc, _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=The Internet connection appears to be offline.}}, NSErrorFailingURLStringKey=https://gs-loc.apple.com/clls/wloc, NSErrorFailingURLKey=https://gs-loc.apple.com/clls/wloc, _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=The Internet connection appears to be offline.}",1
+1ce033bf,CGXDisplayDidWakeNotification [771797848593539]: posting kCGSDisplayDidWake,1
+3af4bb40,Session 102106 destroyed,1
+789c8910,Sandbox: QuickLookSatelli(38418) deny(1) mach-lookup com.apple.networkd,1
+b1079ab7,"nw_path_evaluator_start_helper_connection net_helper_path_evaluation_start failed, dumping backtrace: [x86_64] libnetcore-583.50.1 0   libsystem_network.dylib             0x00007fff92fabde9 __nw_create_backtrace_string + 123 1   libsystem_network.dylib             0x00007fff92fc289f nw_path_evaluator_start_helper_connection + 196 2   libdispatch.dylib                   0x00007fff980fa93d _dispatch_call_block_and_release + 12 3   libdispatch.dylib                   0x00007fff980ef40b _dispatch_client_callout + 8 4   libdispatch.dylib                   0x00007fff980f403b _dispatch_queue_drain + 754 5   libdispatch.dylib                   0x00007fff980fa707 _dispatch_queue_invoke + 549 6   libdispatch.dylib                   0x00007fff980f2d53 _dispatch_root_queue_drain + 538 7   libdispatch.dylib                   0x00007fff980f2b00 _dispatch_worker_thread3 + 91 8   libsystem_pthread.dylib             0x00007fff8ebc44de _pthread_wqthread + 1129 9   libsystem_pthread.dylib             0x00007fff8ebc2341 start_wqthread + 13",1
+a9d25eb5,"CoreAnimation: warning, deleted thread with uncommitted CATransaction; set CA_DEBUG_TRANSACTIONS=1 in environment to log backtraces.",1
+17a5eb4f,"com.apple.Safari.SafeBrowsing.Update: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for 40 seconds.  Ignoring.",1
+a0304b7e,full wake promotion (reason 1) 374 ms,1
+adf6af98,"NSURLSession/NSURLConnection HTTP load failed (kCFStreamErrorDomainSSL, -9806)",1
+aa72a07c,"[QL] No sandbox token for request <QLThumbnailRequest vmware-usbarb-25037.log>, it will probably fail",1
+6b8dcc2e,"schedule invalidation <DYTransport 0x7f89e8c00520, error: lost transport connection (31)>",1
+979a12e0,[21:22:43.147] mv_LowLevelCheckIfVideoPlayableUsingDecoder signalled err=-12956 (kFigMediaValidatorError_VideoCodecNotSupported) (video codec 1) at  line 1921,1
+fef4db13,<<<< MediaValidator >>>> mv_LookupCodecSupport: Unrecognized codec 1,1
+b1ad7755,<<<< MediaValidator >>>> mv_ValidateRFC4281CodecId: Unrecognized codec 1.(null). Failed codec specific check.,1
+0b27452f,CoreAnimation: timed out fence 5fe83,1
+4db5cdfb,Failed to connect (view) outlet from (NSApplication) to (NSColorPickerGridView): missing setter or instance variable,1
+6fbbc46f,21:58:33.765 ERROR:    177: timed out after 15.000s (0 0); mMajorChangePending=0,1
+c35492ee,efi pagecount 72,2
+42d59793,**** [BroadcomBluetoothHostControllerUSBTransport][start] -- Completed (matched on Device) -- 0x3800 ****,1
+65e50fe9,did discard act 12083 inact 17640 purgeable 20264 spec 28635 cleaned 0,1
+150c5164,"DB Error: 1 ""no such table: tb_c2cMsg_2909288299""",1
+84874d72,**** [BroadcomBluetoothHostControllerUSBTransport][start] -- Completed (matched on Device) -- 0x8800 ****,1
+f81e9894,Host controller terminated,1
+3f809e95,hibernate_setup(0) took 8471 ms,1
+62a029a2,[BluetoothHIDDeviceController]ERROR: Could not find the disconnected object,2
+2bcb0d76,**** [IOBluetoothHostControllerUSBTransport][start] -- completed -- result = TRUE -- 0x2800 ****,1
+da2e8595,"setting hostname to ""calvisitor-10-105-162-124.calvisitor.1918.berkeley.edu""",1
+df06bb31,hibernate_teardown_pmap_structs done: last_valid_compact_indx 315096,1
+88439c38,vm_compressor_fastwake_warmup completed - took 12461 msecs,1
+276fef99,"[Accounts] Current connection, <NSXPCConnection: 0x7fda72614240> connection from pid 30318, doesn't have account access.",1
+d6951990,"Unable to simultaneously satisfy constraints: ( ""<NSAutoresizingMaskLayoutConstraint:0x7f9d574e5370 h=-&- v=-&- V:[NSScrollView:0x7f9d64abe480]-(11)-|   (Names: '|':NSView:0x7f9d6a9cc340 )>"", ""<NSAutoresizingMaskLayoutConstraint:0x7f9d7561a270 h=-&- v=-&- V:|-(45)-[NSScrollView:0x7f9d64abe480]   (Names: '|':NSView:0x7f9d6a9cc340 )>"", ""<NSAutoresizingMaskLayoutConstraint:0x7f9d6aa2cf10 h=-&- v=--& V:[NSView:0x7f9d53160e30(0)]>"", ""<NSAutoresizingMaskLayoutConstraint:0x7f9d75652870 h=-&- v=-&- V:|-(0)-[NSView:0x7f9d6a9cc340]   (Names: '|':NSView:0x7f9d53160e30 )>"", ""<NSAutoresizingMaskLayoutConstraint:0x7f9d77ef8f50 h=-&- v=-&- V:[NSView:0x7f9d6a9cc340]-(0)-|   (Names: '|':NSView:0x7f9d53160e30 )>"" )  Will attempt to recover by breaking constraint <NSAutoresizingMaskLayoutConstraint:0x7f9d7561a270 h=-&- v=-&- V:|-(45)-[NSScrollView:0x7f9d64abe480]   (Names: '|':NSView:0x7f9d6a9cc340 )>  Set the NSUserDefault NSConstraintBasedLayoutVisualizeMutuallyExclusiveConstraints to YES to have -[NSWindow visualizeConstraints:] automatically called when this happens.  And/or, break on objc_exception_throw to catch this in the debugger.",1
+81437d63,2017-07-08 06:26:32.364 GoogleSoftwareUpdateAgent[39159/0x7000002a0000] [lvl=2] -[KSAgentApp(KeystoneDelegate) updateEngineFinishedWithErrors:] Keystone finished: errors=0,1
+571f2aee,2017-07-08 06:26:32.365 GoogleSoftwareUpdateAgent[39159/0x7000002a0000] [lvl=2] -[KSAgentApp(KeystoneThread) runKeystonesInThreadWithArg:] About to run checks for any other apps.,1
+d936b6d4,"Arranged view frame: {{0, 0}, {260, 877}}",1
+baac63ed,CCProfileMonitor::setStreamEventHandler,1
+2bc6deed,Telling CSI to go low power.,1

@@ -1,0 +1,45 @@
+{
+  "run_id": "run_0010",
+  "created_at": "2026-12-08T01:55:47+00:00",
+  "config_file": "/home/danie/projects/CS6030-final-project/configs/master.json",
+  "config": {
+    "parsers": [
+      "AEL",
+      "Drain",
+      "IPLoM",
+      "LenMa",
+      "LFA",
+      "LogCluster",
+      "LogLSHD",
+      "LogMine",
+      "Logram",
+      "LogSig",
+      "MoLFI",
+      "SHISO",
+      "SLCT",
+      "Spell"
+    ],
+    "datasets": [
+      "Proxifier",
+      "Linux",
+      "Apache",
+      "Zookeeper",
+      "Hadoop",
+      "HealthApp",
+      "OpenStack",
+      "HPC",
+      "Mac",
+      "OpenSSH",
+      "Spark",
+      "Thunderbird",
+      "BGL",
+      "HDFS"
+    ],
+    "dataset_type": "full"
+  },
+  "rpr_path": "$LOGHUB_RPR",
+  "python_executable": "<Python executable used for this run>",
+  "requested_combinations": [
+    "full::LenMa::Hadoop"
+  ]
+}

@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+Apache,54.10,35,29,0.568,0.031,0.781,0.229,0.276,0.250

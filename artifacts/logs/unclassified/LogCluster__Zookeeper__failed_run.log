@@ -1,0 +1,16 @@
+parseing result exist.
+
+=== Evaluation on Zookeeper ===
+parsing time:  -1
+Evaluate on complex mode:  3
+length of filter templates:  3
+Start compute grouping accuracy
+  0%|          | 0/89 [00:00<?, ?it/s] 72%|███████▏  | 64/89 [00:00<00:00, 633.30it/s]100%|██████████| 89/89 [00:00<00:00, 581.88it/s]
+Grouping_Accuracy (GA): 0.0855, FGA: 0.0101,
+Grouping Accuracy calculation done. [Time taken: 0.176]
+Parsing_Accuracy (PA): 0.0000
+Parsing Accuracy calculation done. [Time taken: 0.002]
+  0%|          | 0/1044 [00:00<?, ?it/s]100%|██████████| 1044/1044 [00:00<00:00, 47867.31it/s]
+PTA: 0.0000, RTA: 0.0000 FTA: 0.0000
+Identify : 195, Groundtruth : 3
+Template-level accuracy calculation done. [Time taken: 0.041]

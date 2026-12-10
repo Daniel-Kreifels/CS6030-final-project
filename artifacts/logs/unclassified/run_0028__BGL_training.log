@@ -1,0 +1,279 @@
+12/09/2026 19:37:36 - INFO - __main__ - Distributed environment: NO
+Num processes: 1
+Process index: 0
+Local process index: 0
+Device: cuda
+
+Mixed precision type: no
+
+loading configuration file /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base/config.json
+Model config RobertaConfig {
+  "_name_or_path": "/home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base",
+  "architectures": [
+    "RobertaForMaskedLM"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": 0,
+  "classifier_dropout": null,
+  "eos_token_id": 2,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "layer_norm_eps": 1e-05,
+  "max_position_embeddings": 514,
+  "model_type": "roberta",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "position_embedding_type": "absolute",
+  "transformers_version": "4.46.3",
+  "type_vocab_size": 1,
+  "use_cache": true,
+  "vocab_size": 50265
+}
+
+Could not locate the tokenizer configuration file, will try to use the model config instead.
+loading configuration file /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base/config.json
+Model config RobertaConfig {
+  "_name_or_path": "/home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base",
+  "architectures": [
+    "RobertaForMaskedLM"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": 0,
+  "classifier_dropout": null,
+  "eos_token_id": 2,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "layer_norm_eps": 1e-05,
+  "max_position_embeddings": 514,
+  "model_type": "roberta",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "position_embedding_type": "absolute",
+  "transformers_version": "4.46.3",
+  "type_vocab_size": 1,
+  "use_cache": true,
+  "vocab_size": 50265
+}
+
+loading file vocab.json
+loading file merges.txt
+loading file tokenizer.json
+loading file added_tokens.json
+loading file special_tokens_map.json
+loading file tokenizer_config.json
+loading configuration file /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base/config.json
+Model config RobertaConfig {
+  "_name_or_path": "/home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base",
+  "architectures": [
+    "RobertaForMaskedLM"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": 0,
+  "classifier_dropout": null,
+  "eos_token_id": 2,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "layer_norm_eps": 1e-05,
+  "max_position_embeddings": 514,
+  "model_type": "roberta",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "position_embedding_type": "absolute",
+  "transformers_version": "4.46.3",
+  "type_vocab_size": 1,
+  "use_cache": true,
+  "vocab_size": 50265
+}
+
+loading configuration file /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base/config.json
+Model config RobertaConfig {
+  "architectures": [
+    "RobertaForMaskedLM"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": 0,
+  "classifier_dropout": null,
+  "eos_token_id": 2,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "layer_norm_eps": 1e-05,
+  "max_position_embeddings": 514,
+  "model_type": "roberta",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "position_embedding_type": "absolute",
+  "transformers_version": "4.46.3",
+  "type_vocab_size": 1,
+  "use_cache": true,
+  "vocab_size": 50265
+}
+
+loading weights file /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base/pytorch_model.bin
+Some weights of the model checkpoint at /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base were not used when initializing RobertaForMaskedLM: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+- This IS expected if you are initializing RobertaForMaskedLM from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaForMaskedLM from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+All the weights of RobertaForMaskedLM were initialized from the model checkpoint at /home/danie/projects/loghub-2.0/benchmark/LogPPT/pretrained_models/roberta-base.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use RobertaForMaskedLM for predictions without further training.
+You're using a RobertaTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You are resizing the embedding layer without providing a `pad_to_multiple_of` parameter. This means that the new embedding dimension will be 50266. This might induce some performance reduction as *Tensor Cores* will not be available. For more details about this, or help on choosing the correct value for resizing, refer to this guide: https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html#requirements-tc
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+/home/danie/projects/CS6030-final-project/scripts/logppt_train.py:270: FutureWarning: load_metric is deprecated and will be removed in the next major version of datasets. Use 'evaluate.load' instead, from the new library 🤗 Evaluate: https://huggingface.co/docs/evaluate
+  metric = load_metric("logppt/evaluation/seqeval_metric.py", trust_remote_code=True)
+12/09/2026 19:37:39 - INFO - __main__ - ***** Running training *****
+12/09/2026 19:37:39 - INFO - __main__ -   Num examples = 32
+12/09/2026 19:37:39 - INFO - __main__ -   Num Epochs = 50
+12/09/2026 19:37:39 - INFO - __main__ -   Instantaneous batch size per device = 8
+12/09/2026 19:37:39 - INFO - __main__ -   Total train batch size (w. parallel, distributed & accumulation) = 8
+12/09/2026 19:37:39 - INFO - __main__ -   Gradient Accumulation steps = 1
+12/09/2026 19:37:39 - INFO - __main__ -   Total optimization steps = 200
+ori label: {'i-val': []}
+label to id: {'o': 0, 'i-val': 1}
+id to label: {0: 'o', 1: 'i-val'}
+label token map: {'i-val': 'i-val'}
+label token to id: {'i-val': 50265}
+label token id to label: {50265: 'i-val'}
+{'train': Dataset({
+    features: ['input_ids', 'attention_mask', 'labels', 'ori_labels'],
+    num_rows: 32
+}), 'validation': Dataset({
+    features: ['input_ids', 'attention_mask', 'labels', 'ori_labels'],
+    num_rows: 2000
+})}
+['ERT', 'Ġfile', 'port', '005', 'apps', '245', 'home', 'rans']
+['ERT', 'Ġfile', 'port', '005', 'apps', '245', 'home', 'rans']
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+  0%|          | 1/200 [00:00<00:47,  4.23it/s]
+Loss: 16.15055274963379:   0%|          | 1/200 [00:00<00:47,  4.23it/s]
+Loss: 11.222357749938965:   1%|          | 2/200 [00:00<00:46,  4.23it/s]
+Loss: 11.222357749938965:   2%|▏         | 3/200 [00:00<00:27,  7.27it/s]
+Loss: 14.363847732543945:   2%|▏         | 3/200 [00:00<00:27,  7.27it/s]
+Loss: 14.363847732543945:   2%|▏         | 4/200 [00:00<00:31,  6.18it/s]
+Loss: 9.9902925491333:   2%|▏         | 4/200 [00:00<00:31,  6.18it/s]   
+Loss: 9.9902925491333:   2%|▎         | 5/200 [00:00<00:28,  6.95it/s]
+Loss: 10.960122108459473:   2%|▎         | 5/200 [00:00<00:28,  6.95it/s]
+Loss: 10.960122108459473:   3%|▎         | 6/200 [00:00<00:25,  7.48it/s]
+Loss: 5.942334175109863:   3%|▎         | 6/200 [00:00<00:25,  7.48it/s] 
+Loss: 5.942334175109863:   4%|▎         | 7/200 [00:00<00:24,  7.84it/s]
+Loss: 9.443808555603027:   4%|▎         | 7/200 [00:01<00:24,  7.84it/s]
+Loss: 9.443808555603027:   4%|▍         | 8/200 [00:01<00:28,  6.74it/s]
+Loss: 8.035961151123047:   4%|▍         | 8/200 [00:01<00:28,  6.74it/s]
+Loss: 8.035961151123047:   4%|▍         | 9/200 [00:01<00:35,  5.43it/s]
+Loss: 7.648344039916992:   4%|▍         | 9/200 [00:01<00:35,  5.43it/s]
+Loss: 7.648344039916992:   5%|▌         | 10/200 [00:01<00:38,  4.97it/s]
+Loss: 7.112748146057129:   5%|▌         | 10/200 [00:01<00:38,  4.97it/s]
+Loss: 7.112748146057129:   6%|▌         | 11/200 [00:01<00:34,  5.45it/s]
+Loss: 4.468908309936523:   6%|▌         | 11/200 [00:01<00:34,  5.45it/s]
+Loss: 4.468908309936523:   6%|▌         | 12/200 [00:01<00:30,  6.13it/s]
+Loss: 4.869494915008545:   6%|▌         | 12/200 [00:02<00:30,  6.13it/s]
+Loss: 4.869494915008545:   6%|▋         | 13/200 [00:02<00:31,  5.99it/s]
+Loss: 4.627167701721191:   6%|▋         | 13/200 [00:02<00:31,  5.99it/s]
+Loss: 4.627167701721191:   7%|▋         | 14/200 [00:02<00:31,  5.91it/s]
+Loss: 4.823572158813477:   7%|▋         | 14/200 [00:02<00:31,  5.91it/s]
+Loss: 4.823572158813477:   8%|▊         | 15/200 [00:02<00:32,  5.68it/s]
+Loss: 5.07348108291626:   8%|▊         | 15/200 [00:02<00:32,  5.68it/s] 
+Loss: 5.07348108291626:   8%|▊         | 16/200 [00:02<00:35,  5.20it/s]
+Loss: 4.462265491485596:   8%|▊         | 16/200 [00:02<00:35,  5.20it/s]
+Loss: 4.462265491485596:   8%|▊         | 17/200 [00:02<00:30,  6.04it/s]
+Loss: 3.755194664001465:   8%|▊         | 17/200 [00:02<00:30,  6.04it/s]
+Loss: 3.755194664001465:   9%|▉         | 18/200 [00:03<00:31,  5.86it/s]
+Loss: 3.37370228767395:   9%|▉         | 18/200 [00:03<00:31,  5.86it/s] 
+Loss: 3.37370228767395:  10%|▉         | 19/200 [00:03<00:32,  5.50it/s]
+Loss: 3.3932344913482666:  10%|▉         | 19/200 [00:03<00:32,  5.50it/s]
+Loss: 3.3932344913482666:  10%|█         | 20/200 [00:03<00:34,  5.26it/s]
+Loss: 3.131091356277466:  10%|█         | 20/200 [00:03<00:34,  5.26it/s] 
+Loss: 3.131091356277466:  10%|█         | 21/200 [00:03<00:29,  6.06it/s]
+Loss: 2.759551525115967:  10%|█         | 21/200 [00:03<00:29,  6.06it/s]
+Loss: 2.759551525115967:  11%|█         | 22/200 [00:03<00:26,  6.75it/s]
+Loss: 2.240670680999756:  11%|█         | 22/200 [00:03<00:26,  6.75it/s]
+Loss: 2.240670680999756:  12%|█▏        | 23/200 [00:03<00:29,  6.06it/s]
+Loss: 1.874233365058899:  12%|█▏        | 23/200 [00:04<00:29,  6.06it/s]
+Loss: 1.874233365058899:  12%|█▏        | 24/200 [00:04<00:32,  5.38it/s]
+Loss: 1.840034008026123:  12%|█▏        | 24/200 [00:04<00:32,  5.38it/s]
+Loss: 1.840034008026123:  12%|█▎        | 25/200 [00:04<00:32,  5.34it/s]
+Loss: 1.4116780757904053:  12%|█▎        | 25/200 [00:04<00:32,  5.34it/s]
+Loss: 1.4116780757904053:  13%|█▎        | 26/200 [00:04<00:31,  5.57it/s]
+Loss: 1.3118014335632324:  13%|█▎        | 26/200 [00:04<00:31,  5.57it/s]
+Loss: 1.3118014335632324:  14%|█▎        | 27/200 [00:04<00:29,  5.80it/s]
+Loss: 1.1869686841964722:  14%|█▎        | 27/200 [00:04<00:29,  5.80it/s]
+Loss: 1.1869686841964722:  14%|█▍        | 28/200 [00:04<00:31,  5.38it/s]
+Loss: 1.2267107963562012:  14%|█▍        | 28/200 [00:04<00:31,  5.38it/s]
+Loss: 1.2267107963562012:  14%|█▍        | 29/200 [00:04<00:28,  5.98it/s]
+Loss: 1.1368497610092163:  14%|█▍        | 29/200 [00:04<00:28,  5.98it/s]
+Loss: 1.1368497610092163:  15%|█▌        | 30/200 [00:05<00:28,  5.96it/s]
+Loss: 0.7893252968788147:  15%|█▌        | 30/200 [00:05<00:28,  5.96it/s]
+Loss: 0.7893252968788147:  16%|█▌        | 31/200 [00:05<00:31,  5.43it/s]
+Loss: 0.6966592669487:  16%|█▌        | 31/200 [00:05<00:31,  5.43it/s]   
+Loss: 0.6966592669487:  16%|█▌        | 32/200 [00:05<00:27,  6.17it/s]
+Loss: 0.6072449684143066:  16%|█▌        | 32/200 [00:05<00:27,  6.17it/s]
+Loss: 0.6072449684143066:  16%|█▋        | 33/200 [00:05<00:24,  6.86it/s]
+Loss: 0.5397583246231079:  16%|█▋        | 33/200 [00:05<00:24,  6.86it/s]
+Loss: 0.5397583246231079:  17%|█▋        | 34/200 [00:05<00:25,  6.54it/s]
+Loss: 0.5765247941017151:  17%|█▋        | 34/200 [00:05<00:25,  6.54it/s]
+Loss: 0.5765247941017151:  18%|█▊        | 35/200 [00:05<00:28,  5.74it/s]
+Loss: 0.36401134729385376:  18%|█▊        | 35/200 [00:05<00:28,  5.74it/s]
+Loss: 0.36401134729385376:  18%|█▊        | 36/200 [00:06<00:24,  6.57it/s]
+Loss: 0.5709737539291382:  18%|█▊        | 36/200 [00:06<00:24,  6.57it/s] 
+Loss: 0.5709737539291382:  18%|█▊        | 37/200 [00:06<00:23,  7.08it/s]
+Loss: 0.30726441740989685:  18%|█▊        | 37/200 [00:06<00:23,  7.08it/s]
+Loss: 0.30726441740989685:  19%|█▉        | 38/200 [00:06<00:23,  6.94it/s]
+Loss: 0.4102367162704468:  19%|█▉        | 38/200 [00:06<00:23,  6.94it/s] 
+Loss: 0.4102367162704468:  20%|█▉        | 39/200 [00:06<00:27,  5.82it/s]
+Loss: 0.303175151348114:  20%|█▉        | 39/200 [00:06<00:27,  5.82it/s] 
+Loss: 0.303175151348114:  20%|██        | 40/200 [00:06<00:26,  5.96it/s]
+Loss: 0.23813128471374512:  20%|██        | 40/200 [00:06<00:26,  5.96it/s]
+Loss: 0.23813128471374512:  20%|██        | 41/200 [00:06<00:24,  6.45it/s]
+Loss: 0.25653478503227234:  20%|██        | 41/200 [00:06<00:24,  6.45it/s]
+Loss: 0.25653478503227234:  21%|██        | 42/200 [00:07<00:27,  5.78it/s]
+Loss: 0.19354677200317383:  21%|██        | 42/200 [00:07<00:27,  5.78it/s]
+Loss: 0.19354677200317383:  22%|██▏       | 43/200 [00:07<00:23,  6.59it/s]
+Loss: 0.29173389077186584:  22%|██▏       | 43/200 [00:07<00:23,  6.59it/s]
+Loss: 0.29173389077186584:  22%|██▏       | 44/200 [00:07<00:22,  7.00it/s]
+Loss: 0.29657843708992004:  22%|██▏       | 44/200 [00:07<00:22,  7.00it/s]
+Loss: 0.29657843708992004:  22%|██▎       | 45/200 [00:07<00:22,  6.96it/s]
+Loss: 0.18588240444660187:  22%|██▎       | 45/200 [00:07<00:22,  6.96it/s]
+Loss: 0.18588240444660187:  23%|██▎       | 46/200 [00:07<00:22,  6.92it/s]
+Loss: 0.1807815283536911:  23%|██▎       | 46/200 [00:07<00:22,  6.92it/s] 
+Loss: 0.1807815283536911:  24%|██▎       | 47/200 [00:07<00:25,  5.90it/s]
+Loss: 0.2315669059753418:  24%|██▎       | 47/200 [00:07<00:25,  5.90it/s]
+Loss: 0.2315669059753418:  24%|██▍       | 48/200 [00:07<00:24,  6.19it/s]
+Loss: 0.19968242943286896:  24%|██▍       | 48/200 [00:07<00:24,  6.19it/s]
+Loss: 0.19968242943286896:  24%|██▍       | 49/200 [00:08<00:23,  6.42it/s]
+Loss: 0.13305962085723877:  24%|██▍       | 49/200 [00:08<00:23,  6.42it/s]
+Loss: 0.13305962085723877:  25%|██▌       | 50/200 [00:08<00:26,  5.63it/s]
+Loss: 0.14394181966781616:  25%|██▌       | 50/200 [00:08<00:26,  5.63it/s]
+Loss: 0.14394181966781616:  26%|██▌       | 51/200 [00:08<00:29,  5.03it/s]
+Loss: 0.1782946139574051:  26%|██▌       | 51/200 [00:08<00:29,  5.03it/s] 
+Loss: 0.1782946139574051:  26%|██▌       | 52/200 [00:08<00:27,  5.44it/s]
+Loss: 0.15333420038223267:  26%|██▌       | 52/200 [00:08<00:27,  5.44it/s]
+Loss: 0.15333420038223267:  26%|██▋       | 53/200 [00:08<00:24,  5.97it/s]
+Loss: 0.11866515129804611:  26%|██▋       | 53/200 [00:08<00:24,  5.97it/s]
+Loss: 0.11866515129804611:  27%|██▋       | 54/200 [00:08<00:25,  5.83it/s]
+Loss: 0.13260625302791595:  27%|██▋       | 54/200 [00:09<00:25,  5.83it/s]
+Loss: 0.13260625302791595:  28%|██▊       | 55/200 [00:09<00:28,  5.13it/s]
+Loss: 0.14683592319488525:  28%|██▊       | 55/200 [00:09<00:28,  5.13it/s]
+Loss: 0.14683592319488525:  28%|██▊       | 56/200 [00:09<00:27,  5.30it/s]
+Loss: 0.09667451679706573:  28%|██▊       | 56/200 [00:09<00:27,  5.30it/s]
+Loss: 0.09667451679706573:  28%|██▊       | 57/200 [00:09<00:26,  5.49it/s]
+Loss: 0.11398086696863174:  28%|██▊       | 57/200 [00:09<00:26,  5.49it/s]
+Loss: 0.11398086696863174:  29%|██▉       | 58/200 [00:09<00:24,  5.78it/s]
+Loss: 0.10477158427238464:  29%|██▉       | 58/200 [00:09<00:24,  5.78it/s]
+Loss: 0.10477158427238464:  30%|██▉       | 59/200 [00:09<00:27,  5.21it/s]
+Loss: 0.08932171761989594:  30%|██▉       | 59/200 [00:10<00:27,  5.21it/s]
+Loss: 0.08932171761989594:  30%|███       | 60/200 [00:10<00:26,  5.33it/s]

@@ -1,0 +1,1659 @@
+EventId,EventTemplate,Occurrences
+04f0e432,AppleThunderboltNHIType2::prePCIWake - power up complete - took <*> us,1019
+a5714044,AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds,1019
+005b6de9,AirPort: Link Down on awdl0. Reason 1 (Unspecified).,532
+c24299f2,ARPT: <*> wl0: wl_update_tcpkeep_seq: Original Seq: <*> Ack: <*> Win size: <*>,442
+c86dfdd9,Bluetooth -- LE is supported - Disable LE meta event,532
+0753c14d,ARPT: <*> wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*> Ack <*> Win size <*>,440
+22950b1c,ARPT: <*> wl0: leaveModulePoweredForOffloads: Wi-Fi will <*> <*>,532
+46365224,ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[enable],531
+8f8ef862,ARPT: <*> AirPort_Brcm43xx::syncPowerState: WWEN[enabled],531
+fea8a7f7,IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = <*> unplug = 0,1764
+fea8a7f7,AppleCamIn::systemWakeCall - messageType = <*>,1764
+dff6d2b2,AppleThunderboltNHIType2::waitForOk2Go2Sx - intel_rp = 1 dlla_reporting_supported = 0,2679
+31fcada6,AppleThunderboltNHIType2::waitForOk2Go2Sx - retries = <*>,532
+e3b61a44,Wake reason: <*>,532
+53faf4a2,AppleCamIn::wakeEventHandlerThread,213
+dff6d2b2,RTC: PowerByCalendarDate setting ignored,2679
+016decae,Previous sleep cause: 5,1064
+c5de5950,TBT W (2): 0x0040 [x],252
+9061729d,AirPort: Link Down on en0. Reason <*> (Disassociated <*> <*> <*>,532
+04f0e432,en0: channel changed to <*>,1019
+a5714044,en0::IO80211Interface::postMessage bssid changed,1019
+fea8a7f7,en0: 802.11d country code set to <*>,1764
+fea8a7f7,en0: Supported channels 1 2 3 4 5 6 7 8 9 10 11 12 13 36 40 44 48 52 56 60 64 100 104 108 112 116 120 124 128 132 136 140 144 149 153 157 161 <*>,1764
+44545874,-[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.,532
+6c59fc08,ARPT: <*> ARPT: Wake Reason: Wake on <*> <*>,225
+86f9b3d4,AirPort: Link Up on <*>,1510
+b7a2d271,setting hostname to <*>,600
+7437a69c,"USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3",448
+f5d08b65,ARPT: <*> AirPort_Brcm43xx::platformWoWEnable: WWEN[disable],445
+209c69a9,[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: <*> <*>,746
+86f9b3d4,nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from <*> to <*>,1510
+98cfb00f,"<*> scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.",410
+de1b8e5e,network changed: <*> <*> DNS! Proxy SMB,757
+91eeaa24,in6_unlink_ifa: IPv6 address <*> has no prefix,356
+1bf3d457,<*> Could not write data to client <*> because of error - aborting connection,532
+98cfb00f,"<*> DNSServiceCreateConnection: 0 registered records, 1 kDNSServiceFlagsShareConnection operation <*>",410
+39189f14,-> DNSServiceGetAddrInfo 0x4000D000 0 v4v6 . <*>,532
+dff6d2b2,-[NETClientConnection evaluateCrazyIvan46] CI46 - Perform CrazyIvan46! <*> <*> <*>,2679
+016decae,Saw change in network reachability <*>,1064
+6995a7cd,network changed: <*> DNS- Proxy-,589
+f09b7e9d,Captive: CNPluginHandler en0: Inactive,414
+0d7e00fb,<*> <<<< CRABS >>>> <*> <*> Byte flume reports host <*> <*>,7711
+0d7e00fb,__42-[NETClientConnection evaluateCrazyIvan46]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>,7711
+0d7e00fb,-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID,7711
+0d7e00fb,__73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2,7711
+7674dda1,<*> Failed to read DnsConfig.,364
+df7d7c2a,"PM response took <*> ms (54, powerd)",715
+c374523c,"Setting BTCoex Config: enable_2G:1, profile_2g:0, enable_5G:1, profile_5G:0",9
+a2e6d24b,<*> : BTLE scanner Powered <*>,9
+1b75f808,"network_reachability_changed : network is not reachable, netbiosd is shutting down",4
+8b905e1d,-[UABestAppSuggestionManager notifyBestAppChanged:type:options:bundleIdentifier:activityType:dynamicIdentifier:when:confidence:deviceName:deviceIdentifier:deviceType:] (null) UASuggestedActionType=0 (null)/(null) opts=(null) <*> <*> +0000 confidence=1 from=(null)/(null) (UABestAppSuggestionManager.m #319),483
+b58d6d06,IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>,362
+0581bc42,"IO80211AWDLPeerManager::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(true)",157
+5657cd9b,ARPT: <*> wlc_dump_aggfifo:,181
+92be8ff4,ARPT: <*> framerdy 0x0 bmccmd <*> framecnt 1024,434
+086cf4fa,ARPT: <*> AQM agg params <*> maxlen hi/lo 0x0 <*> minlen <*> adjlen 0x0,449
+9a054d77,ARPT: <*> AQM agg results <*> len hi/lo: 0x0 <*> BAbitmap(0-3) 0 0 0 0,769
+1ca51907,Received Capture Event,503
+47bc472f,CCFile::captureLog,185
+70e478c0,CCFile::captureLog Received Capture notice id: <*> reason = <*>,629
+fddcfc77,CCFile::copyFile fileName is <*> source <*> dest <*>,388
+b4bf6097,CCIOReporterFormatter::refreshSubscriptionsFromStreamRegistry clearing out any previous subscriptions,528
+b4bf6097,CCIOReporterFormatter::addRegistryChildToChannelDictionary streams 7,528
+8274cb77,CCFile::captureLogRun Skipping current file Dir file <*> Current File <*>,179
+47bc472f,CCFile::captureLogRun() Exiting CCFile::captureLogRun,185
+cb6d7ba7,doSaveChannels@286: Will write to: <*> - <*>,533
+df7d7c2a,AppleCamIn::handleWakeEvent_gated,715
+6a6d7984,en0: BSSID changed to <*>,1070
+7c9ca2b5,Captive: [CNInfoNetworkActive:1748] en0: SSID <*> making interface primary (cache indicates network not captive),535
+f09b7e9d,network changed: DNS* <*>,414
+9cf261a8,Captive: en0: Not probing <*> (cache indicates not captive),418
+91ae3b89,network changed: <*> DNS+ Proxy+ SMB,416
+76911d51,Unexpected payload found for message <*> dataLen <*>,418
+ec92d509,IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL,418
+3f143fab,<*> deny mach-lookup,959
+4a019d20,############################## _getSysMsgList,968
+60a574ff,AOSKit ERROR: XPC CLIENT: Connection [0x7fa11ad29e00] event handler received event with type: [XPC_TYPE_ERROR].  Description: [Connection interrupted],969
+3f143fab,Thermal pressure state: <*> Memory pressure state: 0,959
+4a019d20,FA||Url||taskID[2019352994] dealloc,968
+60a574ff,ASL Sender Statistics,969
+b8b74f3f,"ARPT: <*> wl0: Roamed or switched channel, reason <*> bssid <*> last RSSI <*>",1283
+ea92f231,<*> Frequent transitions for interface <*> <*>,472
+2fe4ad5c,FA||Url||taskID[2019352995] dealloc,472
+f1885a0f,"ARPT: <*> wl0: setup_keepalive: interval <*> retry_interval 30, retry_count 10",1254
+2d0d617f,ARPT: <*> wl0: setup_keepalive: Local IP:,1242
+b8b74f3f,ARPT: <*> wl0: setup_keepalive: Local port: <*> Remote port: <*>,1283
+f1885a0f,ARPT: <*> wl0: setup_keepalive: Seq: <*> Ack: <*> Win size: <*>,1254
+2d0d617f,ARPT: <*> wl0: MDNS: IPV4 Addr:,1242
+3f143fab,ARPT: <*> wl0: MDNS: IPV6 Addr: <*>,959
+4a019d20,"ARPT: <*> wl0: MDNS: 0 SRV Recs, 0 TXT Recs",968
+60a574ff,ARPT: <*> AirPort_Brcm43xx::powerChange: System Sleep,969
+b8b74f3f,"ARPT: <*> IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': <*> 'TimeRemaining': <*>",1283
+f1885a0f,Unable to start NetBIOS name service:,1254
+2d0d617f,tcp_connection_handle_connect_conditions_bad <*> failed: 3 - No network route,1242
+1ca51907,FA||Url||taskID[2019352996] dealloc,503
+8dc94ec9,CCProfileMonitor::freeResources done,419
+5d3b8c8e,Got an XPC error: Connection invalid,701
+de1b8e5e,"CCDataTap::profileRemoved, Owner: , Name: <*>",757
+3a8476ad,"CCLogTap::profileRemoved, Owner: , Name: <*>",1118
+86f9b3d4,Location icon should now be in state <*>,1510
+b7a2d271,"NETWORK: requery, 0, 0, 0, 0, <*> items, fQueryRetries, <*> fLastRetryTimestamp, <*>",600
+cace4a18,mDNS_DeregisterInterface: Frequent transitions for interface <*> <*>,181
+d704a1a5,"PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1009 ""The Internet connection appears to be offline."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""The Internet connection appears to be offline."" <*> <*> <*> <*> NSLocalizedDescription=The Internet connection appears to be offline.}}, <*> <*> <*> <*> NSLocalizedDescription=The Internet connection appears to be offline.}",140
+209c69a9,"NETWORK: no response from server, reachability, 2, queryRetries, <*>",746
+699a9e89,network changed: <*> <*> Proxy SMB,181
+7a2c8a00,FA||Url||taskID[2019352997] dealloc,179
+91eeaa24,FA||Url||taskID[2019352998] dealloc,356
+7437a69c,tcp_connection_destination_perform_socket_connect <*> connectx to <*> failed: <*> Network is <*>,448
+f5d08b65,AutoSubmitPreference is 0,445
+246a8684,[] [Refusing to parse response to PROPPATCH because of content-type: [text/html; charset=UTF-8].],243
+7674dda1,FA||Url||taskID[2019352999] dealloc,364
+fddcfc77,FA||Url||taskID[2019353000] dealloc,388
+b58d6d06,-[NETClientConnection effectiveBundleID] using process name  as bundle ID (this is expected for daemons without bundle ID,362
+1ca51907,FA||Url||taskID[2019353001] dealloc,503
+6a6d7984,CCProfileMonitor::profileCallback Entered token:1,1070
+92121a91,CCProfileMonitor::setStreamEventHandler,521
+92be8ff4,CCXPCService::setStreamEventHandler Registered for notification callback.,434
+f8136d9f,FA||Url||taskID[2019353002] dealloc,135
+0d7e00fb,FA||Url||taskID[2019353003] dealloc,7711
+0d7e00fb,"wifi scan failed with error: Error Domain= <*> ""(null)""",7711
+0d7e00fb,->  DNSServiceQueryRecord      0x0000D000  0 . (PTR) PID[53](),7711
+0d7e00fb,FA||Url||taskID[2019353004] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353005] dealloc,7711
+0d7e00fb,"SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain= Code=1035 ""Account identity not set"" UserInfo={NSDescription=Account identity not set}",7711
+42e9195d,dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>,343
+0d7e00fb,<*> deny network-outbound /private/var/run/mDNSResponder,7711
+0d7e00fb,dnssd_clientstub ConnectToServer: connect() failed path:/var/run/mDNSResponder Socket:4 Err:-1 Errno:1 Operation not permitted,7711
+0d7e00fb,Sandbox: <*> deny(1) network-outbound /private/var/run/mDNSResponder,7711
+a3869b8c,Unrecognized attribute value: t:AbchPersonItemType,1
+0d7e00fb,<*> parser:didStartElement:namespaceURI:qualifiedName:attributes:] Type not found in EWSItemType for ExchangePersonIdGuid (t:ExchangePersonIdGuid),7711
+0d7e00fb,FA||Url||taskID[2019353006] dealloc,7711
+0d7e00fb,ARPT: <*> ARPT: Wake Reason: Wake on Scan offload; Disconnect reason: Class 3 frame received from nonassociated STA,7711
+0d7e00fb,FA||Url||taskID[2019353007] dealloc,7711
+b7aaf5db,tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.434 error 22,1859
+0d7e00fb,FA||Url||taskID[2019353008] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353009] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353010] dealloc,7711
+b7aaf5db,"PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1003 ""A server with the specified hostname could not be found."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1003 ""A server with the specified hostname could not be found."" <*> <*> _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=A server with the specified hostname could not be found.}}, <*> <*> _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=A server with the specified hostname could not be found.}",1859
+0d7e00fb,FA||Url||taskID[2019353011] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353012] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353013] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353014] dealloc,7711
+bf6f5aee,FA||Url||taskID[2019353015] dealloc,1
+0d7e00fb,FA||Url||taskID[2019353016] dealloc,7711
+b7aaf5db,(DiskStore.Normal:2382) 91a8 1.000050,1859
+0d7e00fb,FA||Url||taskID[2019353017] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353018] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353019] dealloc,7711
+b7aaf5db,(DiskStore.Normal:2382) 20cb04f <*>,1859
+0d7e00fb,Stream <*> is sending an event before being opened,7711
+0d7e00fb,Wake reason: RTC (Alarm),7711
+0d7e00fb,RTC: Maintenance 2017/7/1 <*> sleep 2017/7/1 <*>,7711
+0d7e00fb,"arp_client_transmit(en0) failed, Network is down (50)",7711
+6a6d7984,"DHCP en0: ARP detect <*> failed, arp_client_transmit(en0) failed, Network is down (50)",1070
+7c9ca2b5,[bootp_transmit.c:213] bootp_transmit(): bpf_write(en0) failed: Network is down (50),535
+b5dd3697,DHCP en0: <*> transmit failed,643
+0d7e00fb,FA||Url||taskID[2019353020] dealloc,7711
+8f5dffe0,FA||Url||taskID[2019353021] dealloc,150
+3a8476ad,(DiskStore.Normal:2382) 12001 <*>,1118
+86f9b3d4,full wake <*> (reason 1) <*> ms,1510
+b7a2d271,Telling CSI to exit low power.,600
+209c69a9,send_datagram_available_ping: pid 445 failed to act on a ping it dequeued before timing out.,746
+6a6d7984,CGXDisplayDidWakeNotification <*> posting kCGSDisplayDidWake,1070
+92121a91,handle_will_sleep_auth_and_shield_windows: Reordering authw <*> (lock state: 3),521
+209c69a9,handle_will_sleep_auth_and_shield_windows: err 0x0,746
+a65ff77f,<*> : Starting AirDrop server for user 501 on wake,353
+4a6452b4,<*> : Scanning mode Contacts Only,1
+a0672ef8,button report: <*>,445
+504860c9,Couldn't find a requirement string for masquerading client ,445
+a91f5e42,FA||Url||taskID[2019353022] dealloc,445
+efbe60c3,AIDA Notification plugin running,445
+c838ef28,Checking iCDP status for DSID 874161398 (checkWithServer=0),445
+55561498,"XPC Error while checking if iCDP is enabled for DSID 874161398: Error Domain=NSCocoaErrorDomain Code=4099 ""The connection to service named  was invalidated."" UserInfo={NSDebugDescription=The connection to service named  was invalidated.}",1325
+55561498,Daemon connection invalidated!,1325
+55561498,"CFPasteboardRef CFPasteboardCreate(CFAllocatorRef, CFStringRef) : failed to create global data",1325
+8d0bbd5d,Sandbox: SpotlightNetHelp(352) deny(1) ipc-posix-shm-read-data CFPBS:186A7:,445
+70e478c0,Sandbox: SpotlightNetHelp(352) deny(1) file-read-data <*> <*>,629
+e61842f1,CGSConnectionByID: 0 is not a valid connection ID.,532
+f713d2b6,SpotlightNetHelp(352) deny ipc-posix-shm-read-data CFPBS:186A7:,475
+dff6d2b2,enabling pid=30298 for plug-in (1.0) <*> <*>,2679
+04f0e432,Endpoint has been activated through legacy launch(3) APIs. Please switch to XPC or bootstrap_check_in(): ,1019
+a5714044,Session <*> <*>,1019
+005b6de9,"securityd_xpc_dictionary_handler cloudd[326] copy_matching Error Domain=NSOSStatusErrorDomain Code=-50 ""query missing class name"" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}",532
+c24299f2,"SecOSStatusWith error:[-50] Error Domain=NSOSStatusErrorDomain Code=-50 ""query missing class name"" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}",442
+0753c14d,"ignored is_io_service_close(0x100000420,IOHIDParamUserClient)",440
+22950b1c,FA||Url||taskID[2019353023] dealloc,532
+c86dfdd9,Error in <*> -1856,532
+46365224,plugin  invalidated,531
+8f8ef862,host connection <NSXPCConnection: <*> connection from pid <*> invalidated,531
+fea8a7f7,Unable to simultaneously satisfy constraints:,1764
+fea8a7f7,tcp_connection_destination_handle_tls_close_notify <*> closing socket due to TLS CLOSE_NOTIFY alert,1764
+dff6d2b2,tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.434 error 32,2679
+31fcada6,"Path not allowed in target domain: type = pid, path = /System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices//Contents/MacOS/ error = 147: The specified service did not ship in the requestor's bundle, origin = /System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/",532
+e3b61a44,KeychainGetICDPStatus: keychain: -25300,532
+53faf4a2,KeychainGetICDPStatus: status: off,213
+dff6d2b2,<*> : Started generating hashes,2679
+016decae,<*> : Adding my hashes manually,1064
+c5de5950,<*> : Finished generating hashes,252
+9061729d,FA||Url||taskID[2019353024] dealloc,532
+04f0e432,ASSERTION FAILED: dvcAddrRef != ((void *)0) -[DriverServices getDeviceAddress:] line: 2789,1019
+df7d7c2a,FA||Url||taskID[2019353025] dealloc,715
+a5714044,CFNetwork SSLHandshake failed <*>,1019
+fea8a7f7,FA||Url||taskID[2019353026] dealloc,1764
+fea8a7f7,FA||Url||taskID[2019353027] dealloc,1764
+44545874,FA||Url||taskID[2019353028] dealloc,532
+a65ff77f,Failed to <*> a scan - central is not powered on: <*>,353
+86f9b3d4,<*> <*> <*> [AirPlayUIAgent] BecomingInactive: NSWorkspaceWillSleepNotification,1510
+98cfb00f,<*> manager is not powered on,410
+6c59fc08,<*> <*> | I | VoipWrapper | DAVEngineImpl.cpp:1400:Close | close video chat. llFriendUIN = <*>,225
+86f9b3d4,device_generate_desktop_screenshot: authw <*> shield 0x7fa823bad000(2001),1510
+b7a2d271,"device_generate_lock_screen_screenshot: authw <*> 0, 0, 0] shield <*> dev [1440,900]",600
+209c69a9,no sleep images for WillPowerOffWithImages,746
+de1b8e5e,"Service """" tried to hijack endpoint """" from owner: ",757
+7437a69c,"CoreAnimation: warning, deleted thread with uncommitted CATransaction; set CA_DEBUG_TRANSACTIONS=1 in environment to log backtraces.",448
+f5d08b65,kern_open_file_for_direct_io(0),445
+a65ff77f,kern_open_file_for_direct_io took <*> ms,353
+91eeaa24,Opened file <*> size <*> extents <*> maxio 2000000 ssd 1,356
+fddcfc77,"polled file major 1, minor 0, blocksize 4096, pollers 5",388
+7674dda1,FA||Url||taskID[2019353029] dealloc,364
+b4bf6097,FA||Url||taskID[2019353030] dealloc,528
+1bf3d457,FA||Url||taskID[2019353031] dealloc,532
+a65ff77f,FA||Url||taskID[2019353032] dealloc,353
+a65ff77f,FA||Url||taskID[2019353033] dealloc,353
+98cfb00f,<*> <*> <*> [lvl=2] -[KSAgentApp setupLoggerOutput] Agent settings: <*> bundleID= <*> <*> +0000 checkInterval=18000.000000 uiDisplayInterval=604800.000000 sleepInterval=1800.000000 jitterInterval=900 maxRunInterval=0.000000 isConsoleUser=1 ticketStorePath=/Users/xpc/Library/Google/GoogleSoftwareUpdate/TicketStore/Keystone.ticketstore runMode=3 daemonUpdateEngineBrokerServiceName= daemonAdministrationServiceName= logEverything=0 logBufferSize=2048 alwaysPromptForUpdates=0 productIDToUpdate=(null) lastUIDisplayed=(null) alwaysShowStatusItem=0 updateCheckTag=(null) printResults=NO userInitiated=NO>,410
+39189f14,FA||Url||taskID[2019353034] dealloc,532
+dff6d2b2,"no application identifier provided, can't use provisioning profiles <*>",2679
+6a6d7984,FA||Url||taskID[2019353035] dealloc,1070
+7c9ca2b5,FA||Url||taskID[2019353036] dealloc,535
+016decae,<*> : BTLE discovered device with hash <*> <*> 0000>,1064
+6995a7cd,FA||Url||taskID[2019353037] dealloc,589
+0d7e00fb,FA||Url||taskID[2019353038] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353039] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353040] dealloc,7711
+0d7e00fb,"device_generate_desktop_screenshot: authw 0x7fa823a04400(2000), shield 0x7fa823c33000(2001)",7711
+cb6d7ba7,"device_generate_lock_screen_screenshot: authw <*> 0, 1440, 900] shield <*> dev [1440,900]",533
+df7d7c2a,FA||Url||taskID[2019353041] dealloc,715
+f09b7e9d,FA||Url||taskID[2019353042] dealloc,414
+b58d6d06,FA||Url||taskID[2019353043] dealloc,362
+5657cd9b,FA||Url||taskID[2019353044] dealloc,181
+8b905e1d,FA||Url||taskID[2019353045] dealloc,483
+086cf4fa,-[ABAddressBook save] failed. (<ABAddressBook: <*>,449
+92be8ff4,FA||Url||taskID[2019353046] dealloc,434
+8274cb77,FA||Url||taskID[2019353047] dealloc,179
+1ca51907,FA||Url||taskID[2019353048] dealloc,503
+f09b7e9d,FA||Url||taskID[2019353049] dealloc,414
+0581bc42,(DiskStore.Normal:2382) c001 <*>,157
+9a054d77,FA||Url||taskID[2019353050] dealloc,769
+47bc472f,FA||Url||taskID[2019353051] dealloc,185
+1ca51907,FA||Url||taskID[2019353052] dealloc,503
+9a054d77,FA||Url||taskID[2019353053] dealloc,769
+de1b8e5e,FA||Url||taskID[2019353054] dealloc,757
+3a8476ad,FA||Url||taskID[2019353055] dealloc,1118
+86f9b3d4,FA||Url||taskID[2019353056] dealloc,1510
+b7a2d271,FA||Url||taskID[2019353057] dealloc,600
+209c69a9,Wake reason: <*> (Maintenance),746
+7437a69c,<IMMacNotificationCenterManager: <*> notification observer: notification: __CFNotification <*> {name = <*>,448
+f5d08b65,<IMMacNotificationCenterManager: <*> NC Disabled: NO,445
+246a8684,<*> : Purged contact hashes,243
+5d3b8c8e,<*> : Discoverable mode changed to <*> <*>,701
+fddcfc77,<*> : BTLE scanning stopped,388
+6a6d7984,<IMMacNotificationCenterManager: <*> DND Enabled: <*>,1070
+92121a91,<IMMacNotificationCenterManager: <*> Updating enabled: <*> (Topics: (,521
+cace4a18,FA||Url||taskID[2019353058] dealloc,181
+d704a1a5,magsafeStateChanged state changed old <*> new <*>,140
+699a9e89,Sandbox: storeaccountd(345) deny(1) file-write-create <*>,181
+7a2c8a00,storeaccountd(345) deny file-write-create <*>,179
+f09b7e9d,FA||Url||taskID[2019353059] dealloc,414
+b58d6d06,FA||Url||taskID[2019353060] dealloc,362
+1ca51907,<INFO> RQD: create user info for daily using,503
+92be8ff4,<WORKFLOW>: sdk send an request to server[http:///analytics/rqdsync] with <*> and <*> for <*> <*>,434
+8b905e1d,<INFO> RQD:  UserInfoUploadHandler success finish request with 1 records,483
+f8136d9f,<INFO> RQD: UserInfoUploadHandler clean  1 records,135
+8b905e1d,<INFO> RQD: Persist userinfo data with count 0,483
+5d3b8c8e,FA||Url||taskID[2019353061] dealloc,701
+f6b506b5,FA||Url||taskID[2019353062] dealloc,57
+7674dda1,Wake reason: EC.SleepTimer (SleepTimer),364
+086cf4fa,"IOPMrootDomain: idle cancel, state <*>",449
+086cf4fa,"ARPT: <*> IOPMPowerSource Information: onSleep, SleepType: Standby, 'ExternalConnected': No, 'TimeRemaining': <*>",449
+54c05f44,hibernate image path: /var/vm/sleepimage,888
+54c05f44,efi pagecount 72,888
+f09b7e9d,hibernate_page_list_setall(preflight <*> start,414
+91eeaa24,hibernate_page_list_setall time: <*> ms,356
+1ca51907,"pages <*> wire <*> act <*> inact <*> cleaned 0 spec <*> zf <*> throt 0, compr <*> xpmapped 40000",503
+0d7e00fb,<*> discard act <*> inact <*> purgeable <*> spec <*> cleaned 0,7711
+0d7e00fb,WARNING: hibernate_page_list_setall skipped <*> xpmapped pages,7711
+0d7e00fb,hibernate_page_list_setall preflight pageCount <*> est comp <*> setfile <*> min 1073741824,7711
+0d7e00fb,vm_compressor_flush - starting,7711
+0d7e00fb,<*> completed - took <*> msecs,7711
+0d7e00fb,hibernate_flush_memory: buffer_cache_gc freed up <*> wired pages,7711
+42e9195d,"hibernate_alloc_pages act <*> inact <*> anon <*> throt 0, spec <*> wire <*> wireinit 39927",343
+0d7e00fb,hibernate_setup(0) took <*> ms,7711
+b7aaf5db,hibernate_teardown started,1859
+0d7e00fb,"hibernate_teardown: wired_pages <*> free_pages <*> active_pages <*> inactive_pages <*> speculative_pages 0, cleaned_pages 0, compressor_pages <*>",7711
+0d7e00fb,<*> done: last_valid_compact_indx <*>,7711
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, 56222, 34712",7711
+b7aaf5db,hibernate_teardown completed - discarded <*>,1859
+0d7e00fb,hibernate_page_list_setall found pageCount <*>,7711
+0d7e00fb,"IOHibernatePollerOpen, ml_get_interrupts_enabled 0",7711
+0d7e00fb,IOHibernatePollerOpen(0),7711
+0d7e00fb,encryptStart 14020,7711
+0d7e00fb,"bitmap_size 0x7f0fc, previewSize <*> writing <*> pages @ <*>",7711
+0d7e00fb,hibernate_rebuild started,7711
+0d7e00fb,"booter start at <*> ms smc 0 ms, <*> 0, 0] total <*> ms, dsply 0, 0 ms, tramp <*> ms",7711
+1ec752b3,"hibernate_machine_init: state 2, image pages <*> sum was <*> imageSize <*> image1Size <*> conflictCount <*> nextFree <*>",1
+0d7e00fb,"hibernate_newruntime_map time: 0 ms, IOPolledFilePollersOpen(), ml_get_interrupts_enabled 0",7711
+0d7e00fb,IOPolledFilePollersOpen(0) <*> ms,7711
+b7aaf5db,hibernate_machine_init reading,1859
+0d7e00fb,PMStats: Hibernate read took <*> ms,7711
+0d7e00fb,"hibernate_machine_init pagesDone <*> sum2 <*> time: <*> ms, disk(0x20000) <*> Mb/s, comp bytes: <*> time: <*> ms <*> Mb/s, crypt bytes: <*> time: <*> ms <*> Mb/s",7711
+0d7e00fb,Previous shutdown cause: 3,7711
+b7aaf5db,[HID] [MT] <*> entered,1859
+0d7e00fb,AppleActuatorHIDEventDriver: message service is terminated,7711
+0d7e00fb,AppleActuatorDeviceUserClient::stop Entered,7711
+0d7e00fb,AppleActuatorDevice::stop Entered,7711
+0d7e00fb,AppleActuatorHIDEventDriver: stop,7711
+5722d0e3,Host controller terminated,55
+71b9734e,[BluetoothHIDDeviceController] EventServiceDisconnectedCallback,55
+fa5d40a3,[BluetoothHIDDeviceController]ERROR: Could not find the disconnected object,110
+f13d0d44,BuildActDeviceEntry enter,165
+f13d0d44,AppleActuatorDevice::start Entered,165
+f13d0d44,[HID] [ATC] [Error] AppleDeviceManagementHIDEventService::start Could not make a string from out <*> notification key,165
+fa5d40a3,BuildActDeviceEntry exit,110
+6a6d7984,[BluetoothHIDDeviceController] EventServiceConnectedCallback,1070
+7c9ca2b5,Error: [AppleBluetoothHIDDeviceGen2][_setEventService:]Couldn't copy BD_ADDR,535
+6a6d7984,AppleActuatorDeviceUserClient::start Entered,1070
+92121a91,[HID] [MT] MTActuatorManagement::getActuatorRef Calling MTActuatorOpen() outside of MTTrackpadHIDManager.,521
+3813df52,"CFPasteboardCopyDataReturn __CFPasteboardCopyData(CFPasteboardRef, CFIndex, CFIndex, CFStringRef, Boolean, Boolean) : Lock timeout",1382
+a12012c8,CFPasteboardBeginGenerationReturn CFPasteboardBeginGeneration(CFPasteboardRef) : Lock timeout,658
+a0672ef8,"int32_t CFPasteboardSetData(CFPasteboardRef, CFIndex, CFIndex, CFStringRef, CFDataRef, CFOptionFlags) : Lock timeout",445
+504860c9,IOBluetoothUSBDFU::probe,445
+a91f5e42,IOBluetoothUSBDFU::probe avoid Bluetooth automatic firmware update because USB Bluetooth active,445
+efbe60c3,**** [IOBluetoothHostControllerUSBTransport][start] -- completed -- result = TRUE -- <*> ****,445
+c838ef28,**** [BroadcomBluetoothHostControllerUSBTransport][start] -- Completed (matched on Device) -- <*> ****,445
+55561498,[IOBluetoothFamily][staticBluetoothTransportShowsUp] -- Received Bluetooth Controller register service notification -- <*>,1325
+55561498,**** [BroadcomBluetoothHostController][SetupController] -- Delay HCI Reset by 300ms  ****,1325
+55561498,"VDCAssistant:  Found a camera (0x1430000005ac8290) , but was not able to start it up (0x0 -- (os/kern) successful)",1325
+8d0bbd5d,[IOBluetoothHostController::setConfigState] calling registerService,445
+1e62c609,**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- calling IOBluetoothFamily's registerService() -- 0x5fd0 -- 0x9a00 -- <*> ****,150
+70e478c0,**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- Connected to the transport successfully -- 0x5fd0 -- 0x9a00 -- <*> ****,629
+e61842f1,INIT -- Host controller is published,532
+f713d2b6,hciControllerOnline; HID devices? 0,475
+dff6d2b2,"hostControllerOnline - Number of Paired devices = 1, List of Paired devices = (",2679
+04f0e432,CoreAnimation: timed out fence <*>,1019
+a5714044,"hibernate_teardown: mark_as_unneeded_pages 4096, 56262, 34702",1019
+005b6de9,did discard act <*> inact <*> purgeable <*> spec <*> cleaned 0,532
+c24299f2,hibernate_rebuild_pmap_structs done: last_valid_compact_indx <*>,442
+c86dfdd9,FA||Url||taskID[2019353063] dealloc,532
+0753c14d,"hibernate_teardown: mark_as_unneeded_pages 4096, 56197, 34692",440
+22950b1c,Wake reason: <*> (User),532
+46365224,vm_compressor_fastwake_warmup <*> - <*> - starting,531
+8f8ef862,<IMMacNotificationCenterManager: <*> DND Enabled: NO,531
+fea8a7f7,<*> : BTLE scanning started,1764
+dff6d2b2,FA||Url||taskID[2019353064] dealloc,2679
+31fcada6,"[] [Sync report for calendar home iCloud, failed with error Error Domain=NSURLErrorDomain <*> <*> <*> {Error Domain=kCFErrorDomainCFNetwork <*> <*> UserInfo={NSErrorFailingURLStringKey=https://13957525385%40163.com@/874161398/calendars/, NSErrorFailingURLKey=https://13957525385%40163.com@/874161398/calendars/, <*> <*> <*> NSErrorFailingURLStringKey=https://13957525385%40163.com@/874161398/calendars/, NSErrorFailingURLKey=https://13957525385%40163.com@/874161398/calendars/, <*> <*> <*>",532
+e3b61a44,[] [Adding [<CalDAVAccountRefreshQueueableOperation: <*> Sequence: 0>] to failed operations.],532
+53faf4a2,"<*> <*> 30311, <*> [LogMessageLogging]: <*> - Request to send LogMessages of count <*> failed with Error: Error Domain=NSURLErrorDomain Code=-1009 ""The Internet connection appears to be offline."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""The Internet connection appears to be offline."" UserInfo={NSErrorFailingURLStringKey=https:///a/v2/use, NSErrorFailingURLKey=https:///a/v2/use, _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=The Internet connection appears to be offline.}}, NSErrorFailingURLStringKey=https:///a/v2/use, NSErrorFailingURLKey=https:///a/v2/use, _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=The Internet connection appears to be offline.}",213
+dff6d2b2,(DiskStore.Normal:2382) 20cb1bc <*>,2679
+016decae,"DB Error: 1 ""no such table: <*>",1064
+9061729d,"DB Query: select * from <*> where flag = 1 and type != 109 and bubbleid > 0 order by time desc, msgRelatedFlag asc, msgId desc limit 1",532
+04f0e432,DB Path: /Users/xpc/Library/Containers//Data/Documents/contents/916639562/QQ.db,1019
+a5714044,FA||Url||taskID[2019353065] dealloc,1019
+fea8a7f7,FA||Url||taskID[2019353066] dealloc,1764
+fea8a7f7,Internal name did not resolve to internal address!,1764
+44545874,-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>,532
+86f9b3d4,Error returned from iconservicesagent: (null),1510
+98cfb00f,Invalid Connection ID 0,410
+6c59fc08,"In -[NSApplication(NSQuietSafeQuit) _updateCanQuitQuietlyAndSafely], _LSSetApplicationInformationItem(NSCanQuitQuietlyAndSafely) returned error -50",225
+86f9b3d4,<*> <*> <*> [lvl=2] -[KSAgentApp(KeystoneThread) runKeystonesInThreadWithArg:] Starting engine thread,1510
+b7a2d271,<*> <*> <*> [lvl=2] -[KSAgentApp(KeystoneThread) runKeystonesInThreadWithArg:] No functional system update engine detected. Only user tickets will be processed.,600
+209c69a9,<*> <*> <*> [lvl=2] -[KSAgentApp(KeystoneThread) runKeystonesInThreadWithArg:] Checking with local engine: <*>,746
+de1b8e5e,<*> <*> <*> [lvl=2] -[KSAgentApp performSelfUpdateWithEngine:] Checking for self update with Engine: <*>,757
+7437a69c,"<*> <*> <*> [lvl=2] -[KSAgentApp performSelfUpdateWithEngine:] This process may be killed if self-update is necessary. In such cases, sub-processes may still be running to complete the self-update.",448
+f5d08b65,"<*> <*> <*> [lvl=2] -[KSAgentApp updateProductWithProductID:usingEngine:] Checking for updates for """" using engine <*>",445
+df7d7c2a,"<*> <*> <*> [lvl=2] -[KSUpdateEngine updateProductID:] KSUpdateEngine updating product ID: """"",715
+91eeaa24,<*> <*> <*> [lvl=2] -[KSCheckAction performAction] KSCheckAction checking 1 ticket(s).,356
+7674dda1,<*> <*> <*> [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction starting update check for ticket(s): {(,364
+1bf3d457,"<*> <*> <*> [lvl=2] +[KSCodeSigningVerification verifyBundle:applicationId:error:] KSCodeSigningVerification verifying code signing for '/Users/xpc/Library/Google/GoogleSoftwareUpdate/GoogleSoftwareUpdate.bundle/Contents/MacOS/GoogleSoftwareUpdateDaemon' with the requirement 'anchor apple generic and certificate 1[] exists and certificate leaf[] exists and certificate leaf[subject.OU]=""EQHXZ8M8AV"" and (identifier="""")'",532
+b4bf6097,2017-07-01 <*> GoogleSoftwareUpdateAgent[31702/0x7000002a0000] [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction running KSServerUpdateRequest: <*>,528
+6a6d7984,<*> <*> <*> [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) launchedHelperTaskForToolPath:error:] KSOutOfProcessFetcher launched '/Users/xpc/Library/Google/GoogleSoftwareUpdate/GoogleSoftwareUpdate.bundle/Contents/MacOS/ksfetch' with process id: <*>,1070
+7c9ca2b5,<*> <*> <*> [lvl=2] -[KSOutOfProcessFetcher beginFetchWithDelegate:] KSOutOfProcessFetcher fetching from URL: <*>,535
+cb6d7ba7,<*> <*> <*> [lvl=2] KSHelperReceiveAllData() KSHelperTool read <*> bytes from stdin.,533
+98cfb00f,<*> <*> <*> [lvl=2] main() Fetcher received a request: <NSMutableURLRequest: <*> { URL: <*> },410
+39189f14,<*> <*> <*> [lvl=2] main() Fetcher received a download path: <*>,532
+dff6d2b2,<*> <*> <*> [lvl=2] main() ksfetch fetching URL (<NSMutableURLRequest: <*> { URL: <*> }) to <*>,2679
+016decae,<*> <*> <*> [lvl=2] main() Setting up download file handles...,1064
+6995a7cd,<*> <*> <*> [lvl=2] -[FetchDelegate fetcher:finishedWithData:] Fetcher downloaded successfully data of length: 0,589
+0d7e00fb,<*> <*> <*> [lvl=2] main() ksfetch done fetching.,7711
+0d7e00fb,<*> <*> <*> [lvl=2] main() Fetcher is exiting.,7711
+0d7e00fb,<*> <*> <*> [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) helperErrorAvailable:] KSOutOfProcessFetcher helper tool raw STDERR:,7711
+0d7e00fb,<*> <*> <*> [lvl=2] -[KSOutOfProcessFetcher(PrivateMethods) helperDidTerminate:] KSOutOfProcessFetcher fetch ended for URL: <*>,7711
+df7d7c2a,2017-07-01 <*> GoogleSoftwareUpdateAgent[31702/0x7000002a0000] [lvl=2] -[KSUpdateCheckAction(KSServerUpdateRequestDelegate) serverRequest:fetchedWithResponse:] KSUpdateCheckAction received KSServerUpdateResponse: <*>,715
+f09b7e9d,<*> <*> <*> [lvl=2] -[KSOmahaServer updateInfosForUpdateResponse:updateRequest:infoStore:upToDateTickets:updatedTickets:events:errors:] Response passed CUP validation.,414
+8b905e1d,<*> <*> <*> [lvl=2] -[KSUpdateCheckAction(PrivateMethods) finishAction] KSUpdateCheckAction found updates: {( )},483
+a38de5bb,<*> <*> <*> [lvl=2] -[KSPrefetchAction performAction] KSPrefetchAction no updates to prefetch.,66
+086cf4fa,<*> <*> <*> [lvl=2] -[KSMultiUpdateAction performAction] KSSilentUpdateAction had no updates to apply.,449
+5657cd9b,<*> <*> <*> [lvl=2] -[KSAgentApp(KeystoneDelegate) updateEngineFinishedWithErrors:] Keystone finished: errors=0,181
+a38de5bb,<*> <*> <*> [lvl=2] -[KSUpdateEngine(PrivateMethods) updateFinish] KSUpdateEngine update processing complete.,66
+1b3b24d2,<*> <*> <*> [lvl=2] -[KSAgentApp updateProductWithProductID:usingEngine:] Done checking for updates for <*> <*> using engine <*>,91
+f09b7e9d,<*> <*> <*> [lvl=2] -[KSAgentApp performSelfUpdateWithEngine:] Finished self update check.,414
+b58d6d06,<*> <*> <*> [lvl=2] -[KSAgentApp(KeystoneThread) runKeystonesInThreadWithArg:] About to run checks for any other apps.,362
+8274cb77,"<*> <*> <*> [lvl=2] -[KSAgentApp updateProductWithProductID:usingEngine:] Checking for updates for ""All Products"" using engine <*>",179
+1ca51907,"<*> <*> <*> [lvl=2] -[KSUpdateEngine updateAllExceptProduct:] KSUpdateEngine updating all installed products, except:''.",503
+fddcfc77,"<*> <*> <*> [lvl=2] +[KSCodeSigningVerification verifyBundle:applicationId:error:] KSCodeSigningVerification verifying code signing for '/Applications/Google Chrome.app' with the requirement 'anchor apple generic and certificate 1[] exists and certificate leaf[] exists and certificate leaf[subject.OU]=""EQHXZ8M8AV"" and (identifier="""")'",388
+de1b8e5e,<*> <*> <*> [lvl=2] -[KSAgentUploader fetcher:finishedWithData:] Successfully uploaded stats to <NSMutableURLRequest: <*> { URL: https:///service/update2 },757
+3a8476ad,"<*> <*> <*> [lvl=2] -[KSAgentApp uploadStats:] Successfully uploaded stats <*> path=""/Users/xpc/Library/Google/GoogleSoftwareUpdate/Stats/Keystone.stats"", <*> stats={",1118
+86f9b3d4,<*> <*> <*> [lvl=2] -[KSAgentApp(KeystoneThread) runKeystonesInThreadWithArg:] Finished with engine thread,1510
+b7a2d271,<*> <*> <*> [lvl=2] -[KSAgentApp checkForUpdates] Finished update check.,600
+209c69a9,Error -60005 creating authorization,746
+7437a69c,FA||Url||taskID[2019353067] dealloc,448
+f5d08b65,Actually performing action comment for 22589429328,445
+246a8684,Performing context menu action,243
+0581bc42,FA||Url||taskID[2019353068] dealloc,157
+54c05f44,-[SFLListManager(ServiceReplyProtocol) notifyChanges:toListWithIdentifier:] Notified of item changes to list with identifier ,888
+54c05f44,FA||Url||taskID[2019353069] dealloc,888
+92be8ff4,Triggering diganostics messages cleanup,434
+9a054d77,Could not find access page in directory /Applications/PyCharm CE.app/Contents/Resources/PY.help,769
+9a054d77,Removed expired problem report: <*>,769
+9a054d77,Cleaning up expired diagnostic messages database at path: /var/log/DiagnosticMessages/,769
+a38de5bb,FA||Url||taskID[2019353070] dealloc,66
+1b3b24d2,FA||Url||taskID[2019353071] dealloc,91
+70e478c0,FA||Url||taskID[2019353072] dealloc,629
+47bc472f,Service exited with abnormal code: 1,185
+cace4a18,Could not signal service : 113: Could not find specified service,181
+d704a1a5,FA||Url||taskID[2019353073] dealloc,140
+699a9e89,<*> fragManifold_PushBytes signalled err=-16046 (kFigManifoldError_UnexpectedInitData) (Second 'ftyp' atom encountered) at /Library/Caches//Sources/CoreMedia//Prototypes/FormatHandlers/Movie/FigMovieFragmentManifold.c line 1680,181
+7a2c8a00,FA||Url||taskID[2019353074] dealloc,179
+6a6d7984,FA||Url||taskID[2019353075] dealloc,1070
+92121a91,FA||Url||taskID[2019353076] dealloc,521
+f09b7e9d,FA||Url||taskID[2019353077] dealloc,414
+b58d6d06,FA||Url||taskID[2019353078] dealloc,362
+92be8ff4,FA||Url||taskID[2019353079] dealloc,434
+1ca51907,FA||Url||taskID[2019353080] dealloc,503
+8b905e1d,jemmytest,483
+f8136d9f,WARNING: Type1 font data isn't in the correct format required by the Adobe Type 1 Font Format specification.,135
+8b905e1d,"Page bounds {{0, 0}, {400, 400}}",483
+3813df52,Sandbox: (646) deny(1) mach-lookup ,1382
+b7bc9e8d,FA||Url||taskID[2019353081] dealloc,20
+7674dda1,FA||Url||taskID[2019353082] dealloc,364
+f09b7e9d,<*> CMSampleBufferCallForEachSample signalled err=1 (err) ([aborting loop early due to error from callback]) at /Library/Caches//Sources/CoreMedia_frameworks//Sources/Core/FigSampleBuffer/FigSampleBuffer.c line 3678,414
+1ca51907,FA||Url||taskID[2019353083] dealloc,503
+5d3b8c8e,FA||Url||taskID[2019353084] dealloc,701
+086cf4fa,FA||Url||taskID[2019353085] dealloc,449
+086cf4fa,FA||Url||taskID[2019353086] dealloc,449
+54c05f44,FA||Url||taskID[2019353087] dealloc,888
+54c05f44,FA||Url||taskID[2019353088] dealloc,888
+91eeaa24,FA||Url||taskID[2019353089] dealloc,356
+0d7e00fb,FA||Url||taskID[2019353090] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353091] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353092] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353093] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353094] dealloc,7711
+0d7e00fb,device_generate_desktop_screenshot: authw <*> shield 0x7fa8258cac00(2001),7711
+0d7e00fb,handle_will_sleep_auth_and_shield_windows: Deferring.,7711
+0d7e00fb,FA||Url||taskID[2019353095] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353096] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353097] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353098] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353099] dealloc,1859
+0d7e00fb,"[CardDAVPlugin-ERROR] -getPrincipalInfo:[_controller <*> Error Domain=CoreDAVErrorDomain Code=1 ""(null)""",7711
+0d7e00fb,"[CardDAVPlugin-ERROR] Exception caught while running sync with server: Error Domain=CoreDAVErrorDomain Code=1 ""(null)""",7711
+b7aaf5db,"[Accounts] Current connection, <NSXPCConnection: <*> connection from pid <*> doesn't have account access.",1859
+0d7e00fb,"[Accounts] Failed to update account with identifier <*> error: Error Domain=ABAddressBookErrorDomain Code=1002 ""(null)""",7711
+0d7e00fb,FA||Url||taskID[2019353100] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353101] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353102] dealloc,7711
+42e9195d,"PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1001 ""The request timed out."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1001 ""The request timed out."" <*> <*> _kCFStreamErrorCodeKey=-2102, _kCFStreamErrorDomainKey=4, NSLocalizedDescription=The request timed out.}}, <*> <*> _kCFStreamErrorDomainKey=4, _kCFStreamErrorCodeKey=-2102, NSLocalizedDescription=The request timed out.}",343
+f207428d,FA||Url||taskID[2019353103] dealloc,1
+0d7e00fb,FA||Url||taskID[2019353104] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353105] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353106] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353107] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353108] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353109] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353110] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353111] dealloc,7711
+0d7e00fb,"device_generate_desktop_screenshot: authw 0x7fa82414b800(2000), shield 0x7fa82421ac00(2001)",7711
+0d7e00fb,FA||Url||taskID[2019353112] dealloc,7711
+6a6d7984,RTC: Maintenance 2017/7/2 <*> sleep 2017/7/2 <*>,1070
+7c9ca2b5,FA||Url||taskID[2019353113] dealloc,535
+0d7e00fb,vm_compressor_record_warmup (564226 - 575469),7711
+8f5dffe0,"hibernate_teardown: mark_as_unneeded_pages 4096, 55973, 34655",150
+3a8476ad,Failed to start scanning,1118
+86f9b3d4,"<*> : SDWormholeServer::failedToStartScanningWithError Error Domain=NSMachErrorDomain Code=8 ""(os/kern) no access"" UserInfo={NSLocalizedDescription=wirelessproxd can't start scanning at this time.}",1510
+b7a2d271,"hibernate_teardown: mark_as_unneeded_pages 4096, 55975, 34653",600
+209c69a9,"hibernate_teardown: mark_as_unneeded_pages 4096, 55920, 34647",746
+6a6d7984,FA||Url||taskID[2019353114] dealloc,1070
+92121a91,***** Received request to scan at 30ms/60ms *****,521
+fddcfc77,[] [WARNING: CalDAVAccountRefreshQueueableOperation :: <*> refresh failed],388
+209c69a9,-[WebSocketNetWork webSocketDidOpen:],746
+a0672ef8,-[WebSocketNetWork webSocket:didReceiveMessage:],445
+504860c9,FA||Url||taskID[2019353115] dealloc,445
+a91f5e42,ERROR | -[LWBuiltInScreenLockAuthLion <*> | Attempted to <*> an observer when <*> observing,445
+efbe60c3,FA||Url||taskID[2019353116] dealloc,445
+c838ef28,FA||Url||taskID[2019353117] dealloc,445
+55561498,FA||Url||taskID[2019353118] dealloc,1325
+55561498,FA||Url||taskID[2019353119] dealloc,1325
+55561498,FA||Url||taskID[2019353120] dealloc,1325
+8d0bbd5d,2017-07-02 <*> <*> [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction running KSServerUpdateRequest: <*>,445
+70e478c0,2017-07-02 <*> <*> [lvl=2] -[KSUpdateCheckAction(KSServerUpdateRequestDelegate) serverRequest:fetchedWithResponse:] KSUpdateCheckAction received KSServerUpdateResponse: <*>,629
+e61842f1,"<*> <*> <*> [lvl=2] -[KSAgentApp updateProductWithProductID:usingEngine:] Done checking for updates for '""All Products""' using engine <*>",532
+f713d2b6,FA||Url||taskID[2019353121] dealloc,475
+dff6d2b2,FA||Url||taskID[2019353122] dealloc,2679
+04f0e432,FA||Url||taskID[2019353123] dealloc,1019
+a5714044,FA||Url||taskID[2019353124] dealloc,1019
+c86dfdd9,FA||Url||taskID[2019353125] dealloc,532
+005b6de9,FA||Url||taskID[2019353126] dealloc,532
+c24299f2,FA||Url||taskID[2019353127] dealloc,442
+0753c14d,FA||Url||taskID[2019353128] dealloc,440
+22950b1c,FA||Url||taskID[2019353129] dealloc,532
+46365224,FA||Url||taskID[2019353130] dealloc,531
+8f8ef862,FA||Url||taskID[2019353131] dealloc,531
+fea8a7f7,FA||Url||taskID[2019353132] dealloc,1764
+fea8a7f7,"blued: unable to relinquishBluetoothPagingLockAndReply Error Domain= Code=8 ""(null)""",1764
+dff6d2b2,"device_generate_desktop_screenshot: authw 0x7fa824526c00(2000), shield 0x7fa82417c000(2001)",2679
+31fcada6,FA||Url||taskID[2019353133] dealloc,532
+e3b61a44,nw_path_query_lqm Tried to query LQM on path with no interfaces,532
+53faf4a2,FA||Url||taskID[2019353134] dealloc,213
+dff6d2b2,FA||Url||taskID[2019353135] dealloc,2679
+016decae,sigio_handler: sigio_handler_active != <*>,1064
+b5dd3697,FA||Url||taskID[2019353136] dealloc,643
+c5de5950,FA||Url||taskID[2019353137] dealloc,252
+9061729d,FA||Url||taskID[2019353138] dealloc,532
+04f0e432,FA||Url||taskID[2019353139] dealloc,1019
+df7d7c2a,FA||Url||taskID[2019353140] dealloc,715
+a5714044,FA||Url||taskID[2019353141] dealloc,1019
+fea8a7f7,FA||Url||taskID[2019353142] dealloc,1764
+fea8a7f7,FA||Url||taskID[2019353143] dealloc,1764
+44545874,FA||Url||taskID[2019353144] dealloc,532
+86f9b3d4,FA||Url||taskID[2019353145] dealloc,1510
+98cfb00f,FA||Url||taskID[2019353146] dealloc,410
+6c59fc08,FA||Url||taskID[2019353147] dealloc,225
+86f9b3d4,(9854) deny file-read-data /private/etc/hosts,1510
+b7a2d271,FA||Url||taskID[2019353148] dealloc,600
+209c69a9,Extension remained dirty for too long after trying to exit. Killing.,746
+de1b8e5e,"2017-07-02 14:03:09.378, 30311, 33443f20, [NetworkDefaults]: Error updating network defaults: Error Domain=NSURLErrorDomain Code=-1001 ""The request timed out."" UserInfo={NSUnderlyingError=0x7fe13356d730 {Error Domain=kCFErrorDomainCFNetwork Code=-1001 ""(null)"" UserInfo={_kCFStreamErrorCodeKey=-2102, _kCFStreamErrorDomainKey=4}}, NSErrorFailingURLStringKey=https:///configurations/pep/config/geo/, NSErrorFailingURLKey=https:///configurations/pep/config/geo/, _kCFStreamErrorDomainKey=4, _kCFStreamErrorCodeKey=-2102, NSLocalizedDescription=The request timed out.}",757
+7437a69c,FA||Url||taskID[2019353149] dealloc,448
+f5d08b65,FA||Url||taskID[2019353150] dealloc,445
+fddcfc77,FA||Url||taskID[2019353151] dealloc,388
+7674dda1,XPC Activity invoked with state=2,364
+91eeaa24,Running <*> periodic task.,356
+1bf3d457,Killing auth hosts,532
+b4bf6097,Session <*> destroyed,528
+b4bf6097,hfs: mounted Recovery HD on device disk0s3,528
+6a6d7984,(Volume.Normal:2464) <*> ********** Bootstrapped Creating a default store:0 SpotLoc:(null) SpotVerLoc:(null) occlude:0 /Volumes/Recovery HD,1070
+7c9ca2b5,(ImportBailout.Error:1331) Asked to exit for Diskarb,535
+cb6d7ba7,Logging disabled completely for device:1: /Volumes/Recovery HD,533
+98cfb00f,hfs: unmount initiated on Recovery HD on device disk0s3,410
+39189f14,<*> System Policy: deny file-write-create /Volumes/Recovery HD/.Trashes/501,532
+dff6d2b2,FA||Url||taskID[2019353152] dealloc,2679
+016decae,"-[NETAWDManager reportStats:metricID:] AWDServerConnection newMetricContainerWithIdentifier failed for metric 2686985, server 0x7faf937117d0, not reporting:",1064
+6995a7cd,moduleFromLegacyDefaults: <ScreenSaverDefaults: 0x7ffcb0730c10>,589
+0d7e00fb,Attempted search for modules of unknown type (4),7711
+0d7e00fb,"Application App:""loginwindow"" asn:0x0-1001 pid:94 <*> @ 0x7fac18f024b0 tried to be brought forward, but isn't in fPermittedFrontApps ( ( ""LSApplication:0x0-0x1b37b36 pid=32360 ""ScreenSaverEngine"""")), so denying. : LASSession.cp #1531 SetFrontApplication() q=LSSession 100007/0x186a7 queue",7711
+0d7e00fb,"[cps/setfront] Failed setting the front application to loginwindow, psn 0x0-0x1001, securitySessionID=0x186a7, err=-13066",7711
+0d7e00fb,SecTaskLoadEntitlements failed <*>,7711
+df7d7c2a,FA||Url||taskID[2019353153] dealloc,715
+5657cd9b,FA||Url||taskID[2019353154] dealloc,181
+b58d6d06,<*> <*> PM [AirPlayUIAgent] BecomingInactive: NSWorkspaceWillSleepNotification,362
+92be8ff4,"device_generate_desktop_screenshot: authw 0x7fa823be7c00(2000), shield 0x7fa8260a3c00(2001)",434
+8274cb77,FA||Url||taskID[2019353155] dealloc,179
+1ca51907,FA||Url||taskID[2019353156] dealloc,503
+de1b8e5e,<*> <<< FigDiskCacheRepository >>> fdcr_GetFileStats: stat failed for <*> err = 2,757
+3a8476ad,<*> FigAgglomeratorSetObjectForKey signalled err=-16020 (kFigStringConformerError_ParamErr) (NULL key) at /Library/Caches//Sources/CoreMedia//Prototypes/LegibleOutput/FigAgglomerator.c line 92,1118
+86f9b3d4,<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification,1510
+b7a2d271,<*> <*> signalled err=-12785 (kFigBaseObjectError_Invalidated) (invalidated) at /Library/Caches//Sources/CoreMedia//Prototypes/Player/FigPlayer_Async.c line <*>,600
+209c69a9,FA||Url||taskID[2019353157] dealloc,746
+0581bc42,FA||Url||taskID[2019353158] dealloc,157
+9a054d77,FA||Url||taskID[2019353159] dealloc,769
+47bc472f,FA||Url||taskID[2019353160] dealloc,185
+7437a69c,FA||Url||taskID[2019353161] dealloc,448
+f5d08b65,FA||Url||taskID[2019353162] dealloc,445
+246a8684,FA||Url||taskID[2019353163] dealloc,243
+cace4a18,FA||Url||taskID[2019353164] dealloc,181
+d704a1a5,FA||Url||taskID[2019353165] dealloc,140
+699a9e89,FA||Url||taskID[2019353166] dealloc,181
+7a2c8a00,"device_generate_desktop_screenshot: authw 0x7fa82789bc00(2000), shield <*>",179
+b58d6d06,handle_will_sleep_auth_and_shield_windows: NULL shield_window (lock state: 1),362
+92be8ff4,FA||Url||taskID[2019353167] dealloc,434
+1ca51907,FA||Url||taskID[2019353168] dealloc,503
+54c05f44,FA||Url||taskID[2019353169] dealloc,888
+f09b7e9d,FA||Url||taskID[2019353170] dealloc,414
+6a6d7984,FA||Url||taskID[2019353171] dealloc,1070
+92121a91,FA||Url||taskID[2019353172] dealloc,521
+f8136d9f,FA||Url||taskID[2019353173] dealloc,135
+8b905e1d,FA||Url||taskID[2019353174] dealloc,483
+1ca51907,FA||Url||taskID[2019353175] dealloc,503
+7674dda1,FA||Url||taskID[2019353176] dealloc,364
+91eeaa24,FA||Url||taskID[2019353177] dealloc,356
+f09b7e9d,FA||Url||taskID[2019353178] dealloc,414
+1ca51907,FA||Url||taskID[2019353179] dealloc,503
+086cf4fa,FA||Url||taskID[2019353180] dealloc,449
+54c05f44,FA||Url||taskID[2019353181] dealloc,888
+5d3b8c8e,FA||Url||taskID[2019353182] dealloc,701
+0d7e00fb,FA||Url||taskID[2019353183] dealloc,7711
+0d7e00fb,GVA warning: addNewReferenceEntry_MMCO mmcoFunc1 not found requested <*> curr = <*>,7711
+0d7e00fb,GVA warning: addNewReferenceEntry_MMCO force release <*>,7711
+0d7e00fb,<*> (9854) deny(1) file-read-data <*>,7711
+0d7e00fb,FA||Url||taskID[2019353184] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353185] dealloc,7711
+42e9195d,FA||Url||taskID[2019353186] dealloc,343
+0d7e00fb,"NSURLSession/NSURLConnection HTTP load failed (kCFStreamErrorDomainSSL, <*>",7711
+0d7e00fb,"<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead: ByteStream read of <*> bytes @ <*> took <*> secs. to complete, <*> reads >= 1 sec.",7711
+0d7e00fb,<*> <<<< IQ-CA >>>> piqca_setUsePreQueue: <*> rejecting report of layer being serviced - IQ has not yet begun to update,7711
+7e760521,Failed to connect <*> outlet from <*> to <*> missing setter or instance variable,1
+0d7e00fb,<*> deny ipc-posix-sem SandboxingDetectionTest,7711
+b7aaf5db,FA||Url||taskID[2019353187] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353188] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353189] dealloc,7711
+0d7e00fb,<*> vtDecompressionDuctCreate signalled err=-12913 (err) (Could not select and open decoder instance) at /Library/Caches//Sources/CoreMedia_frameworks//Sources/VideoToolbox/VTDecompressionSession.c line 1296,7711
+b7aaf5db,FA||Url||taskID[2019353190] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353191] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353192] dealloc,7711
+0d7e00fb,Sandbox: (32544) deny(1) ipc-posix-sem SandboxingDetectionTest,7711
+0d7e00fb,FA||Url||taskID[2019353193] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353194] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353195] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353196] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353197] dealloc,7711
+0d7e00fb,"device_generate_desktop_screenshot: authw 0x7fa823962400(2000), shield 0x7fa82d372000(2001)",7711
+b7aaf5db,"<*> <<<< CRABS >>>> crabsFlumeConnectionToHostLost: <*> Byte flume reports connection to host lost. No error specified, using kCFURLErrorCannotConnectToHost.",1859
+0d7e00fb,FA||Url||taskID[2019353198] dealloc,7711
+0d7e00fb,RTC: Maintenance 2017/7/3 <*> sleep 2017/7/3 <*>,7711
+0d7e00fb,SysAdmChk: Throttling activity execution. memFlags:0x0 thermalLevel:0x1,7711
+0d7e00fb,FA||Url||taskID[2019353199] dealloc,7711
+6a6d7984,FA||Url||taskID[2019353200] dealloc,1070
+7c9ca2b5,FA||Url||taskID[2019353201] dealloc,535
+8f5dffe0,FA||Url||taskID[2019353202] dealloc,150
+3a8476ad,FA||Url||taskID[2019353203] dealloc,1118
+86f9b3d4,FA||Url||taskID[2019353204] dealloc,1510
+b7a2d271,FA||Url||taskID[2019353205] dealloc,600
+209c69a9,FA||Url||taskID[2019353206] dealloc,746
+6a6d7984,FA||Url||taskID[2019353207] dealloc,1070
+92121a91,"[CardDAVPlugin-ERROR] <*> Error Domain=NSURLErrorDomain Code=-1001 ""The request timed out."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1001 ""The request timed out."" <*> <*> <*> <*> NSLocalizedDescription=The request timed out.}}, <*> <*> <*> <*> NSLocalizedDescription=The request timed out.}",521
+fddcfc77,"[CardDAVPlugin-ERROR] -getPrincipalInfo:[_controller <*> Error Domain=NSURLErrorDomain Code=-1005 ""The network connection was lost."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1005 ""The network connection was lost."" UserInfo={NSErrorFailingURLStringKey=https://xpcben%40gmail.com@/carddav/v1/principals/xpcben%40gmail.com/, NSErrorFailingURLKey=https://xpcben%40gmail.com@/carddav/v1/principals/xpcben%40gmail.com/, _kCFStreamErrorCodeKey=-4, _kCFStreamErrorDomainKey=4, NSLocalizedDescription=The network connection was lost.}}, NSErrorFailingURLStringKey=https://xpcben%40gmail.com@/carddav/v1/principals/xpcben%40gmail.com/, NSErrorFailingURLKey=https://xpcben%40gmail.com@/carddav/v1/principals/xpcben%40gmail.com/, _kCFStreamErrorDomainKey=4, _kCFStreamErrorCodeKey=-4, NSLocalizedDescription=The network connection was lost.}",388
+209c69a9,FA||Url||taskID[2019353208] dealloc,746
+0d7e00fb,[CardDAVPlugin-ERROR] -getHomeInfo:[_controller containersAtURLs:{(,7711
+a0672ef8,FA||Url||taskID[2019353209] dealloc,445
+504860c9,DEAD_PROCESS: <*> ttys000,445
+a91f5e42,FA||Url||taskID[2019353210] dealloc,445
+efbe60c3,FA||Url||taskID[2019353211] dealloc,445
+c838ef28,FA||Url||taskID[2019353212] dealloc,445
+55561498,FA||Url||taskID[2019353213] dealloc,1325
+55561498,enabling <*> for plug-in (2.0) 70D2E722-FF86-4FD7-AF47-62316F3AAEA2 /Applications/Dropbox.app/Contents/PlugIns/garcon.appex,1325
+55561498,Connecting to Dropbox on '',1325
+8d0bbd5d,Connected to Dropbox on ''.,445
+70e478c0,Garcon is ready (1 alive).,629
+e61842f1,Invalidating watch set.,532
+f713d2b6,Watch set is now: {(,475
+dff6d2b2,Garcon destroyed (0 alive).,2679
+04f0e432,client <*> plug-in election := 1,1019
+a5714044,"[QL] After retry, preview was from a different type for <QLPreview 0x7fbd57d7c1b0 131963 file:///Users/xpc/Desktop/%E6%96%87%E6%A1%A36.docx>",1019
+005b6de9,FA||Url||taskID[2019353214] dealloc,532
+c86dfdd9,<*> (Fig) signalled err=-12871,532
+c24299f2,<*> <*> signalled <*> (err) <*> failed) at <*> line <*>,442
+0753c14d,<*> <*> signalled <*> (err) (FigSampleGeneratorCreateSampleBufferAtCursor failed) at <*> line <*>,440
+22950b1c,FA||Url||taskID[2019353215] dealloc,532
+46365224,FA||Url||taskID[2019353216] dealloc,531
+8f8ef862,FA||Url||taskID[2019353217] dealloc,531
+fea8a7f7,FA||Url||taskID[2019353218] dealloc,1764
+fea8a7f7,FA||Url||taskID[2019353219] dealloc,1764
+dff6d2b2,FA||Url||taskID[2019353220] dealloc,2679
+31fcada6,FA||Url||taskID[2019353221] dealloc,532
+e3b61a44,FA||Url||taskID[2019353222] dealloc,532
+53faf4a2,FA||Url||taskID[2019353223] dealloc,213
+dff6d2b2,_CGXRemoveWindowFromWindowMovementGroup: window <*> is not attached to window <*>,2679
+016decae,<<<< MediaValidator >>>> mv_ValidateRFC4281CodecId: Unrecognized codec <*> Failed codec specific check.,1064
+c5de5950,<<<< MediaValidator >>>> mv_LookupCodecSupport: Unrecognized codec <*>,252
+9061729d,<*> mv_LowLevelCheckIfVideoPlayableUsingDecoder signalled err=-12956 (kFigMediaValidatorError_VideoCodecNotSupported) (video codec <*> at line 1921,532
+04f0e432,FA||Url||taskID[2019353224] dealloc,1019
+a5714044,FA||Url||taskID[2019353225] dealloc,1019
+c405e5b2,device_generate_desktop_screenshot: authw <*> shield 0x7fa82502bc00(2001),224
+fea8a7f7,FA||Url||taskID[2019353226] dealloc,1764
+fea8a7f7,FA||Url||taskID[2019353227] dealloc,1764
+44545874,FA||Url||taskID[2019353228] dealloc,532
+86f9b3d4,FA||Url||taskID[2019353229] dealloc,1510
+98cfb00f,FA||Url||taskID[2019353230] dealloc,410
+6c59fc08,FA||Url||taskID[2019353231] dealloc,225
+86f9b3d4,FA||Url||taskID[2019353232] dealloc,1510
+b7a2d271,FA||Url||taskID[2019353233] dealloc,600
+209c69a9,FA||Url||taskID[2019353234] dealloc,746
+de1b8e5e,FA||Url||taskID[2019353235] dealloc,757
+7437a69c,FA||Url||taskID[2019353236] dealloc,448
+f5d08b65,payload Data <*> 00,445
+df7d7c2a,[EAPOLControl.c:180] EAPOLControlAuthInfoIsValid(): Ignoring SaveCredentialsOnSuccessfulAuthentication since no credentials were specified,715
+fddcfc77,en0 START uid 501 gid 20,388
+7674dda1,en0: 802.1X User Mode,364
+91eeaa24,network changed: v4(en0-:) <*> DNS- Proxy-,356
+b4bf6097,FA||Url||taskID[2019353237] dealloc,528
+6a6d7984,en0 EAP-PEAP: successfully authenticated,1070
+7c9ca2b5,AirPort: RSN handshake complete on en0,535
+1bf3d457,FA||Url||taskID[2019353238] dealloc,532
+98cfb00f,"CoreText: *** Unmapped ""\u1000\u1064\u102C"" <CTFont: <*> = HelveticaNeue-Bold, size = 16.000000, matrix = 0x0, descriptor = <CTFontDescriptor: <*> = <CFBasicHash <*> [0x7fff7abc1440]>{type = mutable dict, count = 1,",410
+39189f14,FA||Url||taskID[2019353239] dealloc,532
+dff6d2b2,FA||Url||taskID[2019353240] dealloc,2679
+016decae,FA||Url||taskID[2019353241] dealloc,1064
+6995a7cd,FA||Url||taskID[2019353242] dealloc,589
+0d7e00fb,FA||Url||taskID[2019353243] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353244] dealloc,7711
+0d7e00fb,wake time set <*> s,7711
+0d7e00fb,FA||Url||taskID[2019353245] dealloc,7711
+cb6d7ba7,full wake request (reason <*> <*> ms,533
+f09b7e9d,"[CardDAVPlugin-ERROR] -getPrincipalInfo:[_controller <*> Error Domain=NSURLErrorDomain Code=-1001 ""The request timed out."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1001 ""The request timed out."" <*> <*> _kCFStreamErrorCodeKey=-2102, _kCFStreamErrorDomainKey=4, NSLocalizedDescription=The request timed out.}}, <*> <*> _kCFStreamErrorDomainKey=4, _kCFStreamErrorCodeKey=-2102, NSLocalizedDescription=The request timed out.}",414
+8b905e1d,FA||Url||taskID[2019353249] dealloc,483
+df7d7c2a,FA||Url||taskID[2019353248] dealloc,715
+5657cd9b,"newHeight=5421.000000,oldHeight=5421.000000",181
+f09b7e9d,FA||Url||taskID[2019353247] dealloc,414
+b58d6d06,FA||Url||taskID[2019353246] dealloc,362
+de1b8e5e,FA||Url||taskID[2019353250] dealloc,757
+3a8476ad,Configuration Notice:,1118
+86f9b3d4,FA||Url||taskID[2019353251] dealloc,1510
+b7a2d271,"<*> scheduler returned false; however, this job is 1 seconds overdue. Running anyway.",600
+92be8ff4,FA||Url||taskID[2019353252] dealloc,434
+1ca51907,vm_compressor_record_warmup (581519 - 591525),503
+8274cb77,"mDNSOffloadUserClient: GetKeepaliveData: tcp.info sysctl failed, err=2. <*> -> <*>",179
+209c69a9,ARPT: <*> wl0: wl_update_tcpkeep_seq: mDNSOffloadUserClient::GetKeepaliveData failed,746
+7437a69c,"hibernate_teardown: mark_as_unneeded_pages 4096, 56162, 34667",448
+f5d08b65,Wake reason: ARPT (Network),445
+246a8684,FA||Url||taskID[2019353253] dealloc,243
+0581bc42,FA||Url||taskID[2019353254] dealloc,157
+9a054d77,FA||Url||taskID[2019353255] dealloc,769
+47bc472f,FA||Url||taskID[2019353256] dealloc,185
+6a6d7984,FA||Url||taskID[2019353257] dealloc,1070
+92121a91,FA||Url||taskID[2019353258] dealloc,521
+cace4a18,FA||Url||taskID[2019353259] dealloc,181
+d704a1a5,FA||Url||taskID[2019353260] dealloc,140
+699a9e89,FA||Url||taskID[2019353262] dealloc,181
+7a2c8a00,FA||Url||taskID[2019353261] dealloc,179
+91eeaa24,"newHeight=990.000000,oldHeight=5452.000000",356
+b58d6d06,FA||Url||taskID[2019353263] dealloc,362
+92be8ff4,FA||Url||taskID[2019353264] dealloc,434
+1ca51907,FA||Url||taskID[2019353265] dealloc,503
+f8136d9f,FA||Url||taskID[2019353266] dealloc,135
+7674dda1,FA||Url||taskID[2019353267] dealloc,364
+31dee761,FA||Url||taskID[2019353268] dealloc,23
+5d3b8c8e,FA||Url||taskID[2019353269] dealloc,701
+42e9195d,FA||Url||taskID[2019353270] dealloc,343
+0d7e00fb,FA||Url||taskID[2019353271] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353272] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353273] dealloc,7711
+94f032f5,FA||Url||taskID[2019353274] dealloc,265
+2abe8c59,FA||Url||taskID[2019353275] dealloc,1
+0d7e00fb,FA||Url||taskID[2019353276] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353277] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353278] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353279] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353280] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353281] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353282] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353283] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353285] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353284] dealloc,7711
+a12012c8,FA||Url||taskID[2019353286] dealloc,658
+a12012c8,FA||Url||taskID[2019353287] dealloc,658
+0d7e00fb,FA||Url||taskID[2019353288] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353289] dealloc,1859
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, 56082, 34635",7711
+0d7e00fb,FA||Url||taskID[2019353290] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353291] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353292] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353293] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353294] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353295] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353296] dealloc,7711
+6a6d7984,FA||Url||taskID[2019353297] dealloc,1070
+7c9ca2b5,2017-07-03 <*> <*> [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction running KSServerUpdateRequest: <*>,535
+8f5dffe0,2017-07-03 <*> <*> [lvl=2] -[KSUpdateCheckAction(KSServerUpdateRequestDelegate) serverRequest:fetchedWithResponse:] KSUpdateCheckAction received KSServerUpdateResponse: <*>,150
+3a8476ad,FA||Url||taskID[2019353298] dealloc,1118
+86f9b3d4,FA||Url||taskID[2019353299] dealloc,1510
+b7a2d271,FA||Url||taskID[2019353300] dealloc,600
+209c69a9,FA||Url||taskID[2019353301] dealloc,746
+6a6d7984,FA||Url||taskID[2019353302] dealloc,1070
+92121a91,FA||Url||taskID[2019353303] dealloc,521
+fddcfc77,FA||Url||taskID[2019353304] dealloc,388
+209c69a9,FA||Url||taskID[2019353305] dealloc,746
+0d7e00fb,FA||Url||taskID[2019353306] dealloc,7711
+a0672ef8,FA||Url||taskID[2019353307] dealloc,445
+504860c9,FA||Url||taskID[2019353308] dealloc,445
+a91f5e42,process <*> caught causing excessive wakeups. Observed wakeups rate (per sec): <*> Maximum permitted wakeups rate (per sec): 150; Observation period: 300 seconds; Task lifetime number of wakeups: <*>,445
+efbe60c3,Invoking spindump for <*> <*> <*> because of excessive wakeups,445
+c838ef28,Saved wakeups_resource.diag report for <*> version <*> <*> to /Library/Logs/DiagnosticReports/,445
+55561498,FA||Url||taskID[2019353309] dealloc,1325
+55561498,FA||Url||taskID[2019353310] dealloc,1325
+55561498,FA||Url||taskID[2019353311] dealloc,1325
+8d0bbd5d,FA||Url||taskID[2019353312] dealloc,445
+70e478c0,FA||Url||taskID[2019353313] dealloc,629
+e61842f1,FA||Url||taskID[2019353314] dealloc,532
+f713d2b6,FA||Url||taskID[2019353315] dealloc,475
+dff6d2b2,FA||Url||taskID[2019353316] dealloc,2679
+04f0e432,FA||Url||taskID[2019353317] dealloc,1019
+a5714044,FA||Url||taskID[2019353318] dealloc,1019
+c86dfdd9,AppleCameraGetProperties: SetPropertyNotificationPort status=0xffffffff,532
+005b6de9,device_generate_desktop_screenshot: authw <*> shield 0x7fa82d4cdc00(2001),532
+c24299f2,FA||Url||taskID[2019353319] dealloc,442
+0753c14d,"PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1005 ""The network connection was lost."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1005 ""The network connection was lost."" <*> <*> _kCFStreamErrorCodeKey=57, _kCFStreamErrorDomainKey=1, NSLocalizedDescription=The network connection was lost.}}, <*> <*> _kCFStreamErrorDomainKey=1, _kCFStreamErrorCodeKey=57, NSLocalizedDescription=The network connection was lost.}",440
+22950b1c,failed to copy buffer for AID: <*> PID: <*>,532
+46365224,en0 STOP,531
+8f8ef862,FA||Url||taskID[2019353320] dealloc,531
+fea8a7f7,FA||Url||taskID[2019353321] dealloc,1764
+fea8a7f7,Service only ran for <*> seconds. Pushing respawn out by <*> seconds.,1764
+dff6d2b2,"ARPT: <*> wl0: Beacon Loss Event, last <*>",2679
+31fcada6,setsockopt - IP_ADD_MEMBERSHIP error -1 errno 49 (Can't assign requested address) group  on ,532
+e3b61a44,en0: DAD complete for <*> - duplicate found.,532
+53faf4a2,en0: manual intervention required!,213
+dff6d2b2,network changed: v4(en0:) <*> DNS Proxy SMB,2679
+016decae,FA||Url||taskID[2019353322] dealloc,1064
+c5de5950,FA||Url||taskID[2019353323] dealloc,252
+9061729d,<*> <<<< FigPlayerSurrogate >>>> surrogatePlayer_respondToLoadingOfItemAssetTypeInternal: Avoiding unexpected additional FigPlayerAddToPlayQueue!,532
+04f0e432,FA||Url||taskID[2019353324] dealloc,1019
+df7d7c2a,Wake reason: EC.LidOpen (User),715
+a5714044,FA||Url||taskID[2019353325] dealloc,1019
+c405e5b2,FA||Url||taskID[2019353326] dealloc,224
+fea8a7f7,FA||Url||taskID[2019353327] dealloc,1764
+fea8a7f7,"device_generate_desktop_screenshot: authw 0x7fa82d042c00(2000), shield 0x7fa82417dc00(2001)",1764
+44545874,tcp_connection_destination_perform_socket_connect <*> connectx to <*> failed: [49] Can't assign requested address,532
+a65ff77f,"<*> <*> 30311, <*> [CountryConfiguration]: Could not determine current country code: Error Domain=NSURLErrorDomain Code=-1009 ""The Internet connection appears to be offline."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""The Internet connection appears to be offline."" UserInfo={NSErrorFailingURLStringKey=https:///pep/gcc, NSErrorFailingURLKey=https:///pep/gcc, <*> <*> NSLocalizedDescription=The Internet connection appears to be offline.}}, NSErrorFailingURLStringKey=https:///pep/gcc, NSErrorFailingURLKey=https:///pep/gcc, <*> <*> NSLocalizedDescription=The Internet connection appears to be offline.}",353
+86f9b3d4,"en0: possible hardware address duplication detected, disabling IPv6 for interface.",1510
+98cfb00f,[] [Failed to refresh <CalManagedSubscriptionInfo: <*> (entity: SubscriptionInfo; id: 0x401eeb <x-coredata://DB05755C-483D-44B7-B93B-ED06E57FF420/SubscriptionInfo/p1> ; data: {,410
+a65ff77f,FA||Url||taskID[2019353328] dealloc,353
+6c59fc08,FA||Url||taskID[2019353329] dealloc,225
+86f9b3d4,FA||Url||taskID[2019353330] dealloc,1510
+b7a2d271,FA||Url||taskID[2019353331] dealloc,600
+209c69a9,FA||Url||taskID[2019353332] dealloc,746
+de1b8e5e,FA||Url||taskID[2019353333] dealloc,757
+7437a69c,FA||Url||taskID[2019353334] dealloc,448
+f5d08b65,tcp_connection_destination_perform_socket_connect <*> connectx to <*> failed: [65] No route to host,445
+91eeaa24,[] [Coalescing failed operation [<CalDAVAccountRefreshQueueableOperation: <*> Sequence: 0>]],356
+fddcfc77,FA||Url||taskID[2019353335] dealloc,388
+7674dda1,FA||Url||taskID[2019353336] dealloc,364
+1bf3d457,"[CardDAVPlugin-ERROR] -getPrincipalInfo:[_controller <*> Error Domain=NSURLErrorDomain Code=-1009 ""The Internet connection appears to be offline."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""The Internet connection appears to be offline."" <*> <*> <*> <*> NSLocalizedDescription=The Internet connection appears to be offline.}}, <*> <*> <*> <*> NSLocalizedDescription=The Internet connection appears to be offline.}",532
+b4bf6097,FA||Url||taskID[2019353337] dealloc,528
+1e62c609,"[CardDAVPlugin-ERROR] -getPrincipalInfo:[_controller <*> Error Domain=NSURLErrorDomain Code=-1003 ""A server with the specified hostname could not be found."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1003 ""A server with the specified hostname could not be found."" <*> <*> _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=A server with the specified hostname could not be found.}}, <*> <*> _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=A server with the specified hostname could not be found.}",150
+b4bf6097,network changed,528
+a65ff77f,"2017-07-03 16:25:51.742, 30311, 35422b00, [CountryConfiguration]: Could not determine current country code: Error Domain=NSURLErrorDomain Code=-1003 ""A server with the specified hostname could not be found."" UserInfo={NSUnderlyingError=0x7fe135304730 {Error Domain=kCFErrorDomainCFNetwork Code=-1003 ""A server with the specified hostname could not be found."" UserInfo={NSErrorFailingURLStringKey=https:///pep/gcc, NSErrorFailingURLKey=https:///pep/gcc, _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=A server with the specified hostname could not be found.}}, NSErrorFailingURLStringKey=https:///pep/gcc, NSErrorFailingURLKey=https:///pep/gcc, _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=A server with the specified hostname could not be found.}",353
+6a6d7984,*** -[NSRecursiveLock unlock]: lock (<NSRecursiveLock: <*> '/private/var/folders/nt/fvzdv1fn7n1d5bpgqb_wcfxh0000gn/T/.AddressBookLocks/_Users_xpc_Library_Application ') unlocked when not locked,1070
+7c9ca2b5,*** Break on _NSLockError() to debug.,535
+cb6d7ba7,FA||Url||taskID[2019353338] dealloc,533
+98cfb00f,FA||Url||taskID[2019353339] dealloc,410
+39189f14,FA||Url||taskID[2019353340] dealloc,532
+dff6d2b2,FA||Url||taskID[2019353341] dealloc,2679
+016decae,FA||Url||taskID[2019353342] dealloc,1064
+6995a7cd,FA||Url||taskID[2019353343] dealloc,589
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, 55849, 34622",7711
+0d7e00fb,"RTC: Maintenance 2017/7/4 00:10:08, sleep 2017/7/3 23:57:06",7711
+0d7e00fb,FA||Url||taskID[2019353344] dealloc,7711
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, 55820, 34617",7711
+df7d7c2a,RTC: Maintenance 2017/7/4 <*> sleep 2017/7/4 <*>,715
+f09b7e9d,"hibernate_teardown: mark_as_unneeded_pages 4096, 55833, 34616",414
+b58d6d06,FA||Url||taskID[2019353345] dealloc,362
+5657cd9b,"hibernate_teardown: mark_as_unneeded_pages 4096, <*> 34618",181
+8b905e1d,FA||Url||taskID[2019353346] dealloc,483
+086cf4fa,FA||Url||taskID[2019353347] dealloc,449
+92be8ff4,FA||Url||taskID[2019353348] dealloc,434
+1ca51907,FA||Url||taskID[2019353349] dealloc,503
+8274cb77,FA||Url||taskID[2019353350] dealloc,179
+f09b7e9d,FA||Url||taskID[2019353352] dealloc,414
+0581bc42,FA||Url||taskID[2019353351] dealloc,157
+9a054d77,FA||Url||taskID[2019353353] dealloc,769
+47bc472f,FA||Url||taskID[2019353354] dealloc,185
+1ca51907,"hibernate_teardown: mark_as_unneeded_pages 4096, 55803, 34611",503
+9a054d77,"hibernate_teardown: mark_as_unneeded_pages 4096, 55801, 34612",769
+5d3b8c8e,FA||Url||taskID[2019353355] dealloc,701
+de1b8e5e,FA||Url||taskID[2019353356] dealloc,757
+3a8476ad,FA||Url||taskID[2019353357] dealloc,1118
+86f9b3d4,FA||Url||taskID[2019353358] dealloc,1510
+b7a2d271,"hibernate_teardown: mark_as_unneeded_pages 4096, 55826, 34609",600
+7437a69c,FA||Url||taskID[2019353359] dealloc,448
+f5d08b65,FA||Url||taskID[2019353360] dealloc,445
+246a8684,FA||Url||taskID[2019353362] dealloc,243
+d704a1a5,FA||Url||taskID[2019353361] dealloc,140
+cace4a18,Surface testing disallowed updates for 10 sequential attempts...,181
+699a9e89,Surface test allowed updates after <*> attempts <*> ms),181
+7a2c8a00,FA||Url||taskID[2019353363] dealloc,179
+7674dda1,FA||Url||taskID[2019353364] dealloc,364
+209c69a9,FA||Url||taskID[2019353365] dealloc,746
+91eeaa24,<*> ERROR: >aq> 3177: AQBuffer * <*> has enqueue count of 1,356
+6a6d7984,Removing excessive log: file:///Library/Logs/DiagnosticReports/,1070
+92121a91,Running daily periodic task.,521
+b58d6d06,FA||Url||taskID[2019353366] dealloc,362
+92be8ff4,"[] [Account refresh failed with error: Error Domain=CoreDAVHTTPStatusErrorDomain <*> ""(null)"" UserInfo={AccountName=163, CalDAVErrFromRefresh=YES, CoreDAVHTTPHeaders=<CFBasicHash <*> [0x7fff7abc1440]>{type = immutable dict, count = 5,",434
+1ca51907,FA||Url||taskID[2019353367] dealloc,503
+5d3b8c8e,FA||Url||taskID[2019353368] dealloc,701
+f8136d9f,FA||Url||taskID[2019353369] dealloc,135
+42e9195d,FA||Url||taskID[2019353370] dealloc,343
+0d7e00fb,FA||Url||taskID[2019353371] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353372] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353373] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353374] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353375] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353376] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353378] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353377] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353379] dealloc,7711
+9bc226e2,FA||Url||taskID[2019353380] dealloc,1
+0d7e00fb,Warning: I could not find the column named <*>,7711
+0d7e00fb,FA||Url||taskID[2019353381] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353382] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353383] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353384] dealloc,1859
+0d7e00fb,Sandbox: (9854) Sandbox: deny(com1) .apple.WfileebK-read-data /private/etc/hosts,7711
+0d7e00fb,it(9854) deny(1) file-read-data /private/etc/hosts,7711
+0d7e00fb,FA||Url||taskID[2019353385] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353386] dealloc,1859
+0d7e00fb,SSaandbox:ndb ox: (bKit(99858454) ) ddeennyy((11))  fifleile-re-raedad--ddaattaa  /p/pririvavatte/ee/ettcc/h/hostosts,7711
+0d7e00fb,FA||Url||taskID[2019353387] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353388] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353389] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353390] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353391] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353392] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353393] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353394] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353395] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353396] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353397] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353398] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353399] dealloc,7711
+6a6d7984,FA||Url||taskID[2019353400] dealloc,1070
+7c9ca2b5,time set +0.410769 s,535
+0d7e00fb,FA||Url||taskID[2019353401] dealloc,7711
+8f5dffe0,FA||Url||taskID[2019353402] dealloc,150
+3a8476ad,FA||Url||taskID[2019353403] dealloc,1118
+86f9b3d4,FA||Url||taskID[2019353404] dealloc,1510
+b7a2d271,FA||Url||taskID[2019353405] dealloc,600
+209c69a9,FA||Url||taskID[2019353406] dealloc,746
+6a6d7984,FA||Url||taskID[2019353407] dealloc,1070
+92121a91,FA||Url||taskID[2019353408] dealloc,521
+fddcfc77,FA||Url||taskID[2019353409] dealloc,388
+209c69a9,FA||Url||taskID[2019353410] dealloc,746
+a65ff77f,FA||Url||taskID[2019353411] dealloc,353
+a65ff77f,FA||Url||taskID[2019353412] dealloc,353
+a0672ef8,FA||Url||taskID[2019353413] dealloc,445
+504860c9,<*> FigFileForkOpenMainByCFURL signalled err=35 (errno) (open failed) at /Library/Caches//Sources/CoreMedia_frameworks//Sources/Platform/Darwin/DarwinFile.c line 456,445
+a91f5e42,<*> <<<< FigFile >>>> FigFileForkOpenMainByCFURL: opening url <*> path <*> options 0x00000480 failed errno 35 Resource temporarily unavailable,445
+efbe60c3,FA||Url||taskID[2019353414] dealloc,445
+c838ef28,Sandbox: : WebKit(co98m.ap54) plede.WebKny(1)i file-reat(d-data98 /priv54) ate/etc/hosts,445
+55561498,deny(1) file-read-data /private/etc/hosts,1325
+55561498,FA||Url||taskID[2019353415] dealloc,1325
+55561498,FA||Url||taskID[2019353416] dealloc,1325
+8d0bbd5d,MessageTracer: load_domain_prefix_whitelist:115: Opening whitelist file: /Library/Application Support/CrashReporter/SubmitDiagInfo.domains,445
+1e62c609,"device_generate_desktop_screenshot: authw 0x7fa823abdc00(2000), shield 0x7fa82466e400(2001)",150
+1e62c609,tcp_connection_tls_session_error_callback_imp 2210 tcp_connection_tls_session_handle_read_error.790 error 60,150
+70e478c0,"tcp_connection_get_statistics called with null connection, dumping backtrace:",629
+e61842f1,FA||Url||taskID[2019353417] dealloc,532
+f713d2b6,FA||Url||taskID[2019353418] dealloc,475
+dff6d2b2,FA||Url||taskID[2019353419] dealloc,2679
+04f0e432,FA||Url||taskID[2019353420] dealloc,1019
+a5714044,FA||Url||taskID[2019353421] dealloc,1019
+c86dfdd9,FA||Url||taskID[2019353422] dealloc,532
+005b6de9,FA||Url||taskID[2019353423] dealloc,532
+c24299f2,FA||Url||taskID[2019353424] dealloc,442
+0753c14d,FA||Url||taskID[2019353425] dealloc,440
+22950b1c,FA||Url||taskID[2019353426] dealloc,532
+46365224,FA||Url||taskID[2019353427] dealloc,531
+8f8ef862,FA||Url||taskID[2019353428] dealloc,531
+fea8a7f7,FA||Url||taskID[2019353429] dealloc,1764
+fea8a7f7,FA||Url||taskID[2019353430] dealloc,1764
+dff6d2b2,FA||Url||taskID[2019353431] dealloc,2679
+31fcada6,FA||Url||taskID[2019353432] dealloc,532
+e3b61a44,FA||Url||taskID[2019353433] dealloc,532
+53faf4a2,FA||Url||taskID[2019353434] dealloc,213
+dff6d2b2,FA||Url||taskID[2019353435] dealloc,2679
+016decae,FA||Url||taskID[2019353436] dealloc,1064
+c5de5950,FA||Url||taskID[2019353437] dealloc,252
+9061729d,FA||Url||taskID[2019353438] dealloc,532
+04f0e432,network changed: Proxy,1019
+df7d7c2a,FA||Url||taskID[2019353439] dealloc,715
+a5714044,FA||Url||taskID[2019353440] dealloc,1019
+fea8a7f7,FA||Url||taskID[2019353441] dealloc,1764
+fea8a7f7,FA||Url||taskID[2019353442] dealloc,1764
+44545874,FA||Url||taskID[2019353443] dealloc,532
+a65ff77f,FA||Url||taskID[2019353444] dealloc,353
+a65ff77f,FA||Url||taskID[2019353445] dealloc,353
+86f9b3d4,2017-07-04 <*> <*> [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction running KSServerUpdateRequest: <*>,1510
+98cfb00f,2017-07-04 <*> <*> [lvl=2] -[KSUpdateCheckAction(KSServerUpdateRequestDelegate) serverRequest:fetchedWithResponse:] KSUpdateCheckAction received KSServerUpdateResponse: <*>,410
+6c59fc08,FA||Url||taskID[2019353446] dealloc,225
+86f9b3d4,FA||Url||taskID[2019353447] dealloc,1510
+b7a2d271,FA||Url||taskID[2019353448] dealloc,600
+209c69a9,FA||Url||taskID[2019353449] dealloc,746
+de1b8e5e,FA||Url||taskID[2019353450] dealloc,757
+7437a69c,FA||Url||taskID[2019353451] dealloc,448
+f5d08b65,FA||Url||taskID[2019353452] dealloc,445
+fddcfc77,FA||Url||taskID[2019353453] dealloc,388
+91eeaa24,FA||Url||taskID[2019353454] dealloc,356
+7674dda1,FA||Url||taskID[2019353455] dealloc,364
+a65ff77f,FA||Url||taskID[2019353456] dealloc,353
+b4bf6097,FA||Url||taskID[2019353457] dealloc,528
+1bf3d457,FA||Url||taskID[2019353458] dealloc,532
+98cfb00f,ImageIO: CGImageDestinationFinalize image destination does not have enough images,410
+39189f14,FA||Url||taskID[2019353459] dealloc,532
+dff6d2b2,FA||Url||taskID[2019353460] dealloc,2679
+016decae,extension -> <*>,1064
+6995a7cd,FA||Url||taskID[2019353461] dealloc,589
+df7d7c2a,PM response took <*> ms <*> <*>,715
+f09b7e9d,"device_generate_desktop_screenshot: authw 0x7fa82423ba00(2000), shield 0x7fa824026800(2001)",414
+0d7e00fb,FA||Url||taskID[2019353462] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353463] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353464] dealloc,7711
+cb6d7ba7,FA||Url||taskID[2019353465] dealloc,533
+5657cd9b,FA||Url||taskID[2019353466] dealloc,181
+6a6d7984,FA||Url||taskID[2019353467] dealloc,1070
+7c9ca2b5,FA||Url||taskID[2019353468] dealloc,535
+1e62c609,FA||Url||taskID[2019353469] dealloc,150
+b58d6d06,FA||Url||taskID[2019353470] dealloc,362
+8b905e1d,FA||Url||taskID[2019353471] dealloc,483
+086cf4fa,FA||Url||taskID[2019353472] dealloc,449
+92be8ff4,FA||Url||taskID[2019353473] dealloc,434
+8274cb77,FA||Url||taskID[2019353474] dealloc,179
+1ca51907,FA||Url||taskID[2019353475] dealloc,503
+f09b7e9d,FA||Url||taskID[2019353476] dealloc,414
+1ca51907,FA||Url||taskID[2019353477] dealloc,503
+0581bc42,FA||Url||taskID[2019353478] dealloc,157
+70e478c0,FA||Url||taskID[2019353479] dealloc,629
+e6a97ae4,FA||Url||taskID[2019353480] dealloc,11
+9a054d77,FA||Url||taskID[2019353481] dealloc,769
+47bc472f,FA||Url||taskID[2019353482] dealloc,185
+0d7e00fb,FA||Url||taskID[2019353483] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353484] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353485] dealloc,7711
+9a054d77,FA||Url||taskID[2019353486] dealloc,769
+5d3b8c8e,FA||Url||taskID[2019353487] dealloc,701
+de1b8e5e,FA||Url||taskID[2019353488] dealloc,757
+3a8476ad,FA||Url||taskID[2019353489] dealloc,1118
+86f9b3d4,[15:45:00.924] figHttpRequestDidReceiveResponseCallback signalled err=-12660 (kFigHTTPError_Forbidden) (403 Forbidden) at /Library/Caches//Sources/CoreMedia//Prototypes/FigHTTP/FigHTTPRequestCFURLConnection.c line 2110,1510
+b7a2d271,[15:45:00.924] HTTPRequest figHTTPRequestCreateErrorComment: encountered an error: HTTP 403: Forbidden,600
+209c69a9,<*> HTTPRequest figHttpRequestDidReceiveResponseCallback: received http response <*> (error <*> for <*>,746
+7437a69c,"[15:45:00.925] HTTPRequest figHTTPDumpFinalURLAndRemoteAddress: address 2607:f8b0:401d::8 final url https:///videoplayback?id=2e514773f43464a1&itag=22&source=picasa&requiressl=yes&ttl=transient&mm=30&mn=sn-n4v7sn7l&ms=nxu&mv=m&pl=32&ei=bRpcWciBEceg_APrnY7IBg&driveid=1gnwLnyKP9R-fC9jxSRZZwrozP28F1J5SDg&mime=video/mp4&lmt=1491688542449626&mt=1499208228&ip=2607:f140:6000:8:51cf:994c:36cb:1c56&ipbits=0&expire=1499222701&cp=QVJOQUNfUVdOQlhNOnlwZFotQjE0cHB4&sparams=ip,ipbits,expire,id,itag,source,requiressl,ttl,mm,mn,ms,mv,pl,ei,driveid,mime,lmt,cp&signature=4A681A1F0098A72657CBEA27CB92E1FA4E53698F.6756F013E02C3C0B007A44B04BBEB1013346BB50&key=ck2&app=explorer&cpn=Vt8eqXHZv-rwrYSf&c=WEB&cver=1.20170627",448
+f5d08b65,[15:45:00.958] clientHandledCustomURLCancel signalled err=-12663 (kFigHTTPError_ParamErr) (No matching request found) at /Library/Caches//Sources/CoreMedia//Prototypes/FigHTTP/FigClientHandledCustomURLProvider.c line 380,445
+246a8684,*** -[AVAssetResourceLoadingRequest finishLoading] was sent to an instance of AVAssetResourceLoadingRequest that was already finished. Ignoring.,243
+d704a1a5,FA||Url||taskID[2019353490] dealloc,140
+cace4a18,FA||Url||taskID[2019353491] dealloc,181
+699a9e89,FA||Url||taskID[2019353492] dealloc,181
+7a2c8a00,FA||Url||taskID[2019353493] dealloc,179
+b58d6d06,"device_generate_desktop_screenshot: authw 0x7fa824145a00(2000), shield 0x7fa825dafc00(2001)",362
+92be8ff4,FA||Url||taskID[2019353494] dealloc,434
+f09b7e9d,<*> ERROR: 177: timed out after 15.000s (0 0); mMajorChangePending=0,414
+1ca51907,FA||Url||taskID[2019353495] dealloc,503
+8b905e1d,FA||Url||taskID[2019353496] dealloc,483
+fddcfc77,FA||Url||taskID[2019353497] dealloc,388
+6a6d7984,RTC: Maintenance 2017/7/5 <*> sleep 2017/7/5 <*>,1070
+92121a91,FA||Url||taskID[2019353498] dealloc,521
+f8136d9f,FA||Url||taskID[2019353499] dealloc,135
+8b905e1d,FA||Url||taskID[2019353500] dealloc,483
+5d3b8c8e,FA||Url||taskID[2019353501] dealloc,701
+1ca51907,FA||Url||taskID[2019353502] dealloc,503
+f6b506b5,FA||Url||taskID[2019353503] dealloc,57
+7674dda1,FA||Url||taskID[2019353504] dealloc,364
+086cf4fa,FA||Url||taskID[2019353505] dealloc,449
+086cf4fa,FA||Url||taskID[2019353506] dealloc,449
+54c05f44,FA||Url||taskID[2019353507] dealloc,888
+54c05f44,FA||Url||taskID[2019353508] dealloc,888
+8b905e1d,FA||Url||taskID[2019353509] dealloc,483
+086cf4fa,Sandbox: Finder(4133) System Policy: deny(1) file-write-create /Volumes/Recovery HD/.Trashes/501,449
+91eeaa24,FA||Url||taskID[2019353510] dealloc,356
+92be8ff4,FA||Url||taskID[2019353511] dealloc,434
+f09b7e9d,FA||Url||taskID[2019353512] dealloc,414
+1ca51907,FA||Url||taskID[2019353513] dealloc,503
+92be8ff4,FA||Url||taskID[2019353514] dealloc,434
+0d7e00fb,FA||Url||taskID[2019353515] dealloc,7711
+0d7e00fb,PM response took <*> ms <*> netbiosd),7711
+0d7e00fb,PM response took 103 ms <*> <*>,7711
+0d7e00fb,"PM response took 101 ms (35297, cupsd)",7711
+0d7e00fb,PM response took <*> ms <*> ),7711
+0d7e00fb,PM response took <*> ms <*> LookupViewServic),7711
+42e9195d,"PM response took <*> ms (24144, WeChat)",343
+0d7e00fb,PM response took 110 ms <*> <*>,7711
+0d7e00fb,notify name <*> has been registered <*> times - this may be a leak,7711
+0d7e00fb,#3f4ddf17 [I:AssetCacheLocatorService.queue] found no caching servers,7711
+0d7e00fb,LaunchServices: Could not store lsd-identifiers file at /private/var/db/lsd/,7711
+b7aaf5db,FA||Url||taskID[2019353516] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353517] dealloc,7711
+0d7e00fb,Cocoa scripting error for <*> four character codes must be four characters long.,7711
+0d7e00fb,.sdef warning for argument 'FileType' of command 'save' in suite 'Standard Suite': 'saveable file format' is not a valid type name.,7711
+b7aaf5db,.sdef warning for <*> <*> of <*> <*> <*> in suite <*> <*> Suite': <*> is not a valid type name.,1859
+0d7e00fb,.sdef warning for argument '' of command <*> <*> <*> in suite <*> <*> Suite': <*> is not a valid type name.,7711
+0d7e00fb,.sdef warning for argument '' of command <*> <*> <*> <*> <*> in suite <*> <*> Suite': <*> is not a valid type name.,7711
+0d7e00fb,.sdef warning for argument '' of command <*> <*> <*> <*> in suite <*> <*> Suite': <*> is not a valid type name.,7711
+0d7e00fb,.sdef warning for argument 'textEncoding' of command 'save as' in suite 'Microsoft Word Suite': 'unsigned integer' is not a valid type name.,7711
+f04e2659,.sdef warning for <*> <*> of <*> <*> <*> in suite <*> Suite': <*> is not a valid type name.,1
+0d7e00fb,.sdef warning for argument '' of command <*> in suite <*> Suite': <*> is not a valid type name.,7711
+b7aaf5db,FA||Url||taskID[2019353518] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353519] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353520] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353521] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353522] dealloc,1859
+0d7e00fb,Using your own bundle identifier as an NSUserDefaults suite name does not make sense and will not work. Break on _NSUserDefaults_Log_Nonsensical_Suites to find this,7711
+0d7e00fb,FA||Url||taskID[2019353523] dealloc,7711
+0d7e00fb,<*> FigAtomStreamAdvanceToNextAtomWithType signalled err=-12894 (kFigAtomStream_BadLengthInAtom) (Atom had a bogus length) at /Library/Caches//Sources/CoreMedia_frameworks//Sources/Utilities/FigAtomStream.c line 703,7711
+0d7e00fb,"<*> <<< FFR_Common >>> FigFormatReaderCreateForStreamReturningMatchingContainerLabelType: *** Could not find format reader for URL <*> path ""/Users/xpc/Desktop/[Kamigami] Sword Art Online [BDrip 1920x1080 x264 FLAC MKV Sub(Chs,Jap)]/[Kamigami] Sword Art Online - <*> [BDrip 1920x1080 x264 FLAC].mkv"" extension ""mkv"" FileType '' MIMETYPE ""(null)"" SuggFileName ""(null)"" SuggNameExtension ""(null)""",7711
+0d7e00fb,<*> FigFormatReaderCreateForStreamReturningMatchingContainerLabelType signalled err=-12847 (kFigFormatReaderError_FileNotRecognized) (Unrecognized content) at /Library/Caches//Sources/CoreMedia//Prototypes/FormatHandlers/FigFormatReader_Common.c line 2158,7711
+6a6d7984,Got xpc error message in libspindump client connection: Connection invalid,1070
+7c9ca2b5,Service exited due to signal: <*> <*> <*>,535
+6a6d7984,"BUG in libdispatch client: kevent[EVFILT_MEMORYSTATUS] add: ""Operation not supported"" - 0x2d",1070
+92121a91,<*> Class <*> is implemented in both /Library/QuickLook/iWork.qlgenerator/Contents/MacOS/iWork and /System/Library/PrivateFrameworks/OfficeImport.framework/Versions/A/OfficeImport. One of the two will be used. Which one is undefined.,521
+a0672ef8,Saved crash report for Finder[4133] version  () to /Users/xpc/Library/Logs/DiagnosticReports/Finder_2017-07-04-235059_authorMacBook-Pro.crash,445
+504860c9,FA||Url||taskID[2019353524] dealloc,445
+a91f5e42,[QL] No sandbox token for <*> request <*> <*> it will probably fail,445
+efbe60c3,QLStephen: Could not determine attribtues of file <*>,445
+c838ef28,QuickLookUIHelpe(35508) deny file-read-data /private/var/vm/sleepimage,445
+55561498,FA||Url||taskID[2019353525] dealloc,1325
+55561498,<*> : Hash <011bcf00 00000000 0000> exists in contacts,1325
+55561498,00:03:06.378 : AirDrop server enabled on port 8770,1325
+8d0bbd5d,ARPT: <*> AWDL Sync Enabled <*> data path state[1],445
+1e62c609,00:03:06.390 : Bonjour advertise 7207214ed3e7 started,150
+70e478c0,"IO80211AWDLMulticastPeer::transmitSuccess():  Alert.  Expecting to receive tx status for sequence 9659, got 19443",629
+e61842f1,00:04:54.147 : AirDrop server <*> <*>,532
+f713d2b6,00:04:54.559 : Terminate AirDrop P2P link,475
+dff6d2b2,FA||Url||taskID[2019353526] dealloc,2679
+04f0e432,IO80211AWDLPeerManager::monitorAWDLState Disabling AWDL due to no services and no active sockets,1019
+a5714044,FA||Url||taskID[2019353527] dealloc,1019
+c86dfdd9,FA||Url||taskID[2019353528] dealloc,532
+005b6de9,"<*> HTTPRequest figHttpRequestDidFailCallback: Network error: domain=kCFErrorDomainCFNetwork, code=-1009, Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""?????????????"" <*> <*> <*> _kCFStreamErrorDomainKey=1, NSLocalizedDescription=?????????????} for <*>",532
+c24299f2,"<*> <<< CFByteFlume >>> FigCFHTTPReadResponse: <*> New network problem detected, error = Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""?????????????"" <*> <*> <*> _kCFStreamErrorDomainKey=1, NSLocalizedDescription=?????????????}",442
+0753c14d,<*> (Fig) signalled err=-12935,440
+22950b1c,<*> <<<< CRABS >>>> crabsDoJump: [0x7f9e9b5cfe30] thread <*> crabsMoveFirehose failed for block <*>,532
+46365224,[00:18:01.904] <<< CFByteFlume >>> fbf_TCPConnEventHandler: [0x7f9e9b634e00] tcp_connection failed during reconnection attempt: error = 50,531
+8f8ef862,FA||Url||taskID[2019353529] dealloc,531
+fea8a7f7,<*> <<< CFByteFlume >>> fbf_TCPConnEventHandler: <*> tcp_connection succeeded in reconnection attempt. Network problem appears to be resolved.,1764
+fea8a7f7,<*> <<< CFByteFlume >>> fbf_ResumeRetryAttempt: [0x7f9e9b634e00] Reconnection attempt already in progress. Leave it alone. (Unexpected race condition?),1764
+dff6d2b2,SIO_CRABS siocrabsFinishUnlocked: abandoned stream; cancelling remaining requests,2679
+31fcada6,<*> <<<< CRABS >>>> crabsWaitForLoad: <*> Wait time out - -1001 (msRequestTimeout -1),532
+e3b61a44,<*> (Fig) signalled err=-1001,532
+53faf4a2,FA||Url||taskID[2019353530] dealloc,213
+dff6d2b2,"Google Chrome[35628] triggered unnest of range 0x7fff93c00000->0x7fff93e00000 of DYLD shared region in VM map 0x77c91145437b816b. While not abnormal for debuggers, this increases system memory footprint until the target exits.",2679
+016decae,2017-07-05 <*> ksinstall[35632/0xa4388000] [lvl=2] -[KeystoneInstallTool main] Google Software Update installer <*> <*>,1064
+c5de5950,2017-07-05 00:21:00.253 ksinstall[35632/0xa4388000] [lvl=2] -[KeystoneInstallBackend install] Google Software Update attempting to install.,252
+9061729d,"Google Chrome <*> triggered unnest of range 0x7fff93c00000->0x7fff93e00000 of DYLD shared region in VM map <*> While not abnormal for debuggers, this increases system memory footprint until the target exits.",532
+04f0e432,NSWindow warning: adding an unknown subview: <FullSizeContentView: 0x7f8ee9f37410>. Break on NSLog to debug.,1019
+df7d7c2a,Call stack:,715
+a5714044,2017-07-05 00:21:00.548 ksinstall[35632/0xa4388000] [lvl=2] -[KeystoneInstallBackend shouldInstallWithVersion:error:] Google Software Update found version that is the same or newer: .,1019
+a65ff77f,Using ticket store: <KSPersistentTicketStore:0x102806df0 store=<KSKeyedPersistentStore:0x102a007d0,353
+a65ff77f,Creating a new ticket...,353
+fea8a7f7,Created ticket <KSTicket:0x102913040,1764
+44545874,Using ticket store: <KSPersistentTicketStore:0x1006118a0 store=<KSKeyedPersistentStore:0x100611e50,532
+fea8a7f7,KSKeyedPersistentStore store directory does not exist. [:501 - '/Library/Google/GoogleSoftwareUpdate/TicketStore' - 'KSKeyedPersistentStore.m:372'],1764
+86f9b3d4,KSPersistentTicketStore failed to load tickets. (productID: ) [:1051 - '/Library/Google/GoogleSoftwareUpdate/TicketStore/Keystone.ticketstore'] (KSKeyedPersistentStore store directory does not exist. - '/Library/Google/GoogleSoftwareUpdate/TicketStore' [:501]),1510
+98cfb00f,ksadmin cannot access the ticket store:<KSUpdateError:0x100615b50,410
+6c59fc08,Errors logged by ksadmin: KSKeyedPersistentStore store directory does not exist. [:501 - '/Library/Google/GoogleSoftwareUpdate/TicketStore' - 'KSKeyedPersistentStore.m:372'],225
+86f9b3d4,Using ticket store: <KSPersistentTicketStore:0x10030d4f0 store=<KSKeyedPersistentStore:0x10030dab0,1510
+b7a2d271,[ChromeExistion Version:],600
+209c69a9,ChromeExistion main linkUrl = (null),746
+de1b8e5e,ChromeExistion main <*> = 1,757
+7437a69c,the url = <*>,448
+f5d08b65,after trim url = <*>,445
+fddcfc77,url host = <*>,388
+91eeaa24,ChromeExistion main isUndetectWebsite = 0,356
+7674dda1,"ChromeExistion main strSendMsg = {""websitekey"":false,""commandkey"":true,""browserkey"":true}",364
+b4bf6097,Caching encoded userInfo to use until we are marked dirty again (UAUserActivity.m #1567),528
+1bf3d457,Returning cached encoded userInfo (UAUserActivity.m #1508),532
+98cfb00f,FA||Url||taskID[2019353531] dealloc,410
+39189f14,<*> <<< CFByteFlume >>> FigCFHTTPCopyBandwidthInfo: [0x7fbc7841ab60] dead connection? returning 0.0 for bandwidth and clearing history,532
+dff6d2b2,"[00:29:25.873] <<< FFR_Common >>> FigFormatReaderCreateForStreamReturningMatchingContainerLabelType: *** Could not create format reader for URL http:////stream/5wPghFxoaDQBdZdgIHMvgaFw2huL8GeX.mp4?yx=&refer=weibo_app&Expires=1499243237&ssig=34o4iEpRBW&KID=unistore,video FileType '????' MIMETYPE video/mp4 SuggFileName (null) instantiationError = -12935",2679
+016decae,[00:29:25.873] FigFormatReaderCreateForStreamReturningMatchingContainerLabelType signalled err=-12935 (instantiationError) (Error creating FormatReader) at /Library/Caches//Sources/CoreMedia//Prototypes/FormatHandlers/FigFormatReader_Common.c line 2157,1064
+6995a7cd,Skipping STATUS for <*> because CHECK failed with error: (null),589
+0d7e00fb,Skipping STATUS for <*> <*> because CHECK failed with error: (null),7711
+0d7e00fb,FA||Url||taskID[2019353532] dealloc,7711
+0d7e00fb,"LSCopyApplicationURLsForBundleIdentifier error:Error Domain=NSOSStatusErrorDomain Code=-10814 ""kLSApplicationNotFoundErr: E.g. no application claims the file""",7711
+a65ff77f,[00:30:04.543] FigDCP_GetCacheFileVersion signalled err=-12540 (kFigDiskCacheProviderError_InvalidCacheFile) (unsupported file version) at /Library/Caches//Sources/CoreMedia//Prototypes/FigByteStreamPrototypes/FigLimitedDiskCacheProvider.c line 384,353
+cb6d7ba7,FA||Url||taskID[2019353533] dealloc,533
+df7d7c2a,"tcp_connection_destination_write_setup_notsent_lowat <*> disabling low latency, setsockopt TCP_NOTSENT_LOWAT to 16384 on fd <*> failed: [22] Invalid argument, dumping backtrace:",715
+5657cd9b,[00:31:36.951] figHttpRequestDidReceiveResponseCallback signalled err=-12938 (kFigHTTPError_FileNotFound) (404 File Not Found) at /Library/Caches//Sources/CoreMedia//Prototypes/FigHTTP/FigHTTPRequestCFURLConnection.c line 2115,181
+b58d6d06,[00:31:36.952] HTTPRequest figHTTPRequestCreateErrorComment: encountered an error: HTTP 404: File Not Found,362
+92be8ff4,"[00:31:36.952] HTTPRequest figHTTPDumpFinalURLAndRemoteAddress: address  final url http:////stream/5wPghFxoaDQBdZdgIHMvgaFw2huL8GeX.mp4?yx=&refer=weibo_app&Expires=1499243237&ssig=34o4iEpRBW&KID=unistore,video",434
+1ca51907,FA||Url||taskID[2019353534] dealloc,503
+1e62c609,FA||Url||taskID[2019353535] dealloc,150
+8274cb77,FA||Url||taskID[2019353536] dealloc,179
+6a6d7984,FA||Url||taskID[2019353537] dealloc,1070
+7c9ca2b5,FA||Url||taskID[2019353538] dealloc,535
+9cf261a8,"device_generate_desktop_screenshot: authw 0x7fa82407ea00(2000), shield 0x7fa82435f400(2001)",418
+91ae3b89,FA||Url||taskID[2019353539] dealloc,416
+76911d51,FA||Url||taskID[2019353540] dealloc,418
+ec92d509,FA||Url||taskID[2019353541] dealloc,418
+0581bc42,"hibernate_teardown: mark_as_unneeded_pages 4096, 55909, 34641",157
+fa8cbcc5,"hibernate_teardown: mark_as_unneeded_pages 4096, 55906, 34627",54
+baac63ed,FA||Url||taskID[2019353542] dealloc,54
+ee8ee29b,FA||Url||taskID[2019353543] dealloc,54
+9a054d77,FA||Url||taskID[2019353544] dealloc,769
+e6a97ae4,FA||Url||taskID[2019353545] dealloc,11
+9a054d77,FA||Url||taskID[2019353546] dealloc,769
+0d7e00fb,*** WebKit discarding exception: <NSRangeException> *** -[__NSArrayM objectAtIndex:]: index 0 beyond bounds for empty array,7711
+0d7e00fb,FA||Url||taskID[2019353547] dealloc,7711
+0d7e00fb,2017-07-05 <*> <*> [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction running KSServerUpdateRequest: <*>,7711
+d1c58b08,2017-07-05 <*> <*> [lvl=2] -[KSUpdateCheckAction(KSServerUpdateRequestDelegate) serverRequest:fetchedWithResponse:] KSUpdateCheckAction received KSServerUpdateResponse: <*>,1
+47bc472f,FA||Url||taskID[2019353548] dealloc,185
+ea92f231,"PM response took <*> ms (445, softwareupdated)",472
+2fe4ad5c,"device_generate_desktop_screenshot: authw 0x7fa823b1b800(2000), shield 0x7fa82d52dc00(2001)",472
+3f143fab,handle_will_sleep_auth_and_shield_windows: Ordering out authw <*> shield <*> (lock state: 2),959
+4a019d20,disable_update_timeout: UI updates were forcibly disabled by application <*> for over 1.00 seconds. Server has re-enabled them.,968
+60a574ff,common_reenable_update: UI updates were finally reenabled by application <*> after <*> seconds <*> (server forcibly re-enabled them after 1.00 seconds [1.00fps]),969
+b8b74f3f,"device_generate_desktop_screenshot: authw 0x7fa826076a00(2000), shield 0x7fa824178400(2001)",1283
+f1885a0f,FA||Url||taskID[2019353549] dealloc,1254
+2d0d617f,FA||Url||taskID[2019353550] dealloc,1242
+3f143fab,FA||Url||taskID[2019353551] dealloc,959
+4a019d20,FA||Url||taskID[2019353552] dealloc,968
+60a574ff,FA||Url||taskID[2019353553] dealloc,969
+ea92f231,FA||Url||taskID[2019353554] dealloc,472
+2fe4ad5c,FA||Url||taskID[2019353555] dealloc,472
+b8b74f3f,No items found in keychain,1283
+f1885a0f,"device_generate_desktop_screenshot: authw 0x7fa82700f600(2000), shield 0x7fa827802a00(2001)",1254
+2d0d617f,Reverting sleep with relative wake,1242
+3f143fab,"RTC: Alarm 2017/7/5 19:00:29, sleep 2017/7/5 19:00:28",959
+4a019d20,FA||Url||taskID[2019353556] dealloc,968
+60a574ff,FA||Url||taskID[2019353557] dealloc,969
+b8b74f3f,"NSFileSandboxingRequestRelatedItemExtension: an error was received from pboxd instead of a token. Domain: NSPOSIXErrorDomain, code: 1",1283
+b8b74f3f,"+[NSFileCoordinator addFilePresenter:] could not get a sandbox extension. primaryPresentedItemURL: file:////Users/xpc/Library/Group%20Containers/UBF8T346G9.Office/msoclip1/01/clip.htm, presentedItemURL: file:////Users/xpc/Library/Group%20Containers/UBF8T346G9.Office/msoclip1/01/clip",1283
+f1885a0f,FA||Url||taskID[2019353558] dealloc,1254
+2d0d617f,FA||Url||taskID[2019353559] dealloc,1242
+8dc94ec9,FA||Url||taskID[2019353560] dealloc,419
+0d7e00fb,"device_generate_desktop_screenshot: authw 0x7fa82d2a9600(2000), shield 0x7fa82700f600(2001)",7711
+9a054d77,FA||Url||taskID[2019353561] dealloc,769
+5d3b8c8e,FA||Url||taskID[2019353562] dealloc,701
+9cf261a8,FA||Url||taskID[2019353563] dealloc,418
+91ae3b89,FA||Url||taskID[2019353564] dealloc,416
+76911d51,FA||Url||taskID[2019353565] dealloc,418
+ec92d509,FA||Url||taskID[2019353566] dealloc,418
+3f143fab,FA||Url||taskID[2019353567] dealloc,959
+4a019d20,vm_compressor_record_warmup (644622 - 653755),968
+60a574ff,"hibernate_teardown: mark_as_unneeded_pages 4096, 55378, 34551",969
+ea92f231,"hibernate_teardown: mark_as_unneeded_pages 4096, 55401, 34538",472
+b8b74f3f,"hibernate_teardown: mark_as_unneeded_pages 4096, <*> <*>",1283
+2fe4ad5c,FA||Url||taskID[2019353568] dealloc,472
+f1885a0f,ARPT: <*> framerdy <*> bmccmd 0 framecnt <*>,1254
+de1b8e5e,"hibernate_teardown: mark_as_unneeded_pages 4096, 55305, 34520",757
+b8b74f3f,"service_resolve_router_complete en0: ARP failed, arp_client_transmit(en0) failed, Network is down (50)",1283
+3a8476ad,en0: DAD complete for 2607:f140:6000:8:c6b3:1ff:fecd:467f - duplicate found.,1118
+86f9b3d4,FA||Url||taskID[2019353569] dealloc,1510
+b7a2d271,Unrecognized XSSimpleTypeDefinition: OneOff,600
+2d0d617f,childFrame with no value: <_SOAPParserFrame: <*> EWSMailboxTypeTypeDefinition:__NSCFString (Inlined Arrays: (null)),1242
+f1885a0f,FA||Url||taskID[2019353570] dealloc,1254
+2d0d617f,FA||Url||taskID[2019353571] dealloc,1242
+7437a69c,FA||Url||taskID[2019353572] dealloc,448
+f5d08b65,FA||Url||taskID[2019353573] dealloc,445
+3f143fab,FA||Url||taskID[2019353574] dealloc,959
+4a019d20,FA||Url||taskID[2019353575] dealloc,968
+60a574ff,FA||Url||taskID[2019353576] dealloc,969
+246a8684,FA||Url||taskID[2019353577] dealloc,243
+b8b74f3f,FA||Url||taskID[2019353578] dealloc,1283
+f1885a0f,FA||Url||taskID[2019353579] dealloc,1254
+2d0d617f,"device_generate_desktop_screenshot: authw 0x7fa82502bc00(2000), shield 0x7fa823930c00(2001)",1242
+209c69a9,FA||Url||taskID[2019353580] dealloc,746
+5d3b8c8e,FA||Url||taskID[2019353581] dealloc,701
+8dc94ec9,"device_generate_desktop_screenshot: authw 0x7fa825cb6a00(2000), shield 0x7fa823af0400(2001)",419
+6a6d7984,"device_generate_desktop_screenshot: authw 0x7fa82d159800(2000), shield 0x7fa82d56a400(2001)",1070
+92121a91,RTC: Maintenance 2017/7/6 <*> sleep 2017/7/6 <*>,521
+cace4a18,FA||Url||taskID[2019353582] dealloc,181
+d704a1a5,FA||Url||taskID[2019353583] dealloc,140
+699a9e89,network changed: v4(en0!:) v6(en0!:2607:f140:6000:8:c6b3:1ff:fecd:467f) DNS+ Proxy+ SMB,181
+7a2c8a00,FA||Url||taskID[2019353584] dealloc,179
+91eeaa24,FA||Url||taskID[2019353585] dealloc,356
+b58d6d06,ERROR: send_all(59) wrote -1 of 4 errno 32 (Broken pipe),362
+92be8ff4,(DiskStore.Normal:2382) 4001 1.014334,434
+1ca51907,FA||Url||taskID[2019353586] dealloc,503
+f8136d9f,FA||Url||taskID[2019353587] dealloc,135
+0d7e00fb,FA||Url||taskID[2019353588] dealloc,7711
+0d7e00fb,vm_compressor_record_warmup (663413 - 672025),7711
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, <*> 34530",7711
+0d7e00fb,FA||Url||taskID[2019353589] dealloc,7711
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, 55386, <*>",7711
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, <*> 34531",7711
+0d7e00fb,[HID] [MT] MTSimpleHIDManager::deviceDidBootload device bootloaded,7711
+0d7e00fb,FA||Url||taskID[2019353590] dealloc,7711
+0d7e00fb,storeaccountd(345) deny file-write-create /Users/xpc/Library/Caches/,7711
+0d7e00fb,FA||Url||taskID[2019353591] dealloc,7711
+b7aaf5db,"select(29, #########--------------------, 0L, 0L, &0.0) error: Bad file descriptor",1859
+0d7e00fb,setup(?:obsolete) failed rcode=1,7711
+0d7e00fb,FA||Url||taskID[2019353592] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353593] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353594] dealloc,1859
+0d7e00fb,"2017-07-06 <*> <*> [lvl=2] -[FetchDelegate fetcher:failedWithError:] Fetcher generated error: Error Domain=NSURLErrorDomain Code=-1009 ""The Internet connection appears to be offline."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""The Internet connection appears to be offline."" <*> <*> _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=The Internet connection appears to be offline.}}, <*> <*> _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=The Internet connection appears to be offline.}",7711
+0d7e00fb,2017-07-06 <*> GoogleSoftwareUpdateAgent[36436/0x7000002a0000] [lvl=3] -[KSOutOfProcessFetcher(PrivateMethods) helperDidTerminate:] The Internet connection appears to be offline. [NSURLErrorDomain:-1009] (The Internet connection appears to be offline. [kCFErrorDomainCFNetwork:-1009]),7711
+0d7e00fb,2017-07-06 <*> GoogleSoftwareUpdateAgent[36436/0x7000002a0000] [lvl=3] -[KSServerUpdateRequest(PrivateMethods) fetcher:failedWithError:] KSServerUpdateRequest fetch failed. (productID: ) [:702 - <*> (The Internet connection appears to be offline. [NSURLErrorDomain:-1009]),7711
+0d7e00fb,2017-07-06 <*> GoogleSoftwareUpdateAgent[36436/0x7000002a0000] [lvl=2] -[KSUpdateCheckAction(KSServerUpdateRequestDelegate) startFallBackForRequest:] KSUpdateCheckAction running fallback KSServerUpdateRequest: <*>,7711
+0d7e00fb,2017-07-06 <*> <*> [lvl=2] -[KSAgentApp(KeystoneDelegate) updateEngineFinishedWithErrors:] Keystone finished: <*>,7711
+0d7e00fb,2017-07-06 <*> <*> [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction running KSServerUpdateRequest: <*>,7711
+0d7e00fb,FA||Url||taskID[2019353595] dealloc,7711
+42e9195d,FA||Url||taskID[2019353596] dealloc,343
+5f5a5449,FA||Url||taskID[2019353597] dealloc,1
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, <*> 34529",7711
+b7aaf5db,FA||Url||taskID[2019353598] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353599] dealloc,7711
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, <*> 34528",7711
+0d7e00fb,FA||Url||taskID[2019353600] dealloc,7711
+b7aaf5db,"hibernate_teardown: mark_as_unneeded_pages 4096, 55358, 34526",1859
+0d7e00fb,FA||Url||taskID[2019353601] dealloc,7711
+0d7e00fb,"[CardDAVPlugin-ERROR] <*> Error Domain=NSURLErrorDomain Code=-1009 ""The Internet connection appears to be offline."" <*> {Error Domain=kCFErrorDomainCFNetwork Code=-1009 ""The Internet connection appears to be offline."" <*> <*> _kCFStreamErrorCodeKey=57, _kCFStreamErrorDomainKey=1, NSLocalizedDescription=The Internet connection appears to be offline.}}, <*> <*> _kCFStreamErrorDomainKey=1, _kCFStreamErrorCodeKey=57, NSLocalizedDescription=The Internet connection appears to be offline.}",7711
+0d7e00fb,FA||Url||taskID[2019353602] dealloc,7711
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, 55324, 34512",7711
+6a6d7984,FA||Url||taskID[2019353603] dealloc,1070
+7c9ca2b5,ARPT: 729787.222298: AirPort_Brcm43xx::syncPowerState: WWEN[disabled],535
+b5dd3697,"ARPT: 729788.195771: ChangeVCO => vco:960, xtalF:40, frac: 98, ndivMode: 3, ndivint: 24",643
+0d7e00fb,ARPT: 729788.195774: Data written into the PLL_CNTRL_ADDR2: 00000c31,7711
+8f5dffe0,ARPT: 729788.195795: Data written into the PLL_CNTRL_ADDR3 (Fractional): 0000100e,150
+3a8476ad,FA||Url||taskID[2019353604] dealloc,1118
+86f9b3d4,[Warning] Broadcasting no devices for account IDSDAccount: 0x7ff1b531f750 [Service: IDSDService: 0x7ff1b2d089b0 [Identifier:  Display Name: ScreenSharing Topic:    Service:    Protocol: ] Login: 13957525385@163.com UniqueID: 6D5C40F4-5E1D-4A93-8084-0A20D165E121 Account Type: Apple ID Registration: (null)  Registered: YES  Linked Accounts: (null)] even though we have some,1510
+b7a2d271,FA||Url||taskID[2019353605] dealloc,600
+6a6d7984,FA||Url||taskID[2019353606] dealloc,1070
+92121a91,FA||Url||taskID[2019353607] dealloc,521
+209c69a9,FA||Url||taskID[2019353608] dealloc,746
+fddcfc77,FA||Url||taskID[2019353609] dealloc,388
+209c69a9,Unknown class <*> in Interface Builder file at path <*> <*>,746
+7674dda1,-[PushServiceStoreDispatch getEnabledMediaTypesWithReply:],364
+0d7e00fb,NSScanner: nil string argument,7711
+0d7e00fb,-[NETPowerManager powerPolicyForTimeslot:workload:] failed to find policy for workload 6937556 timeslot 1 / 5,7711
+0d7e00fb,"code validation failed in the process of getting signing information: Error Domain=NSOSStatusErrorDomain Code=-67062 ""(null)"" UserInfo={SecCSArchitecture=ppc7400}",7711
+0d7e00fb,FA||Url||taskID[2019353610] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353611] dealloc,7711
+0d7e00fb,device_generate_desktop_screenshot: authw <*> shield 0x7fa826076a00(2001),7711
+0d7e00fb,FA||Url||taskID[2019353612] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353613] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353614] dealloc,7711
+3813df52,FA||Url||taskID[2019353615] dealloc,1382
+a12012c8,2017-07-06 <*> <*> [lvl=2] -[KSUpdateCheckAction(KSServerUpdateRequestDelegate) serverRequest:fetchedWithResponse:] KSUpdateCheckAction received KSServerUpdateResponse: <*>,658
+a0672ef8,FA||Url||taskID[2019353616] dealloc,445
+504860c9,FA||Url||taskID[2019353617] dealloc,445
+a91f5e42,"device_generate_desktop_screenshot: authw 0x7fa825038400(2000), shield 0x7fa823e7ea00(2001)",445
+efbe60c3,"PM response took 164 ms (17988, NeteaseMusic)",445
+c838ef28,FA||Url||taskID[2019353618] dealloc,445
+55561498,FA||Url||taskID[2019353619] dealloc,1325
+55561498,FA||Url||taskID[2019353620] dealloc,1325
+55561498,FA||Url||taskID[2019353621] dealloc,1325
+8d0bbd5d,FA||Url||taskID[2019353622] dealloc,445
+1e62c609,FA||Url||taskID[2019353623] dealloc,150
+70e478c0,FA||Url||taskID[2019353624] dealloc,629
+e61842f1,FA||Url||taskID[2019353625] dealloc,532
+f713d2b6,FA||Url||taskID[2019353626] dealloc,475
+dff6d2b2,FA||Url||taskID[2019353627] dealloc,2679
+04f0e432,FA||Url||taskID[2019353628] dealloc,1019
+a5714044,FA||Url||taskID[2019353629] dealloc,1019
+005b6de9,FA||Url||taskID[2019353630] dealloc,532
+c24299f2,FA||Url||taskID[2019353631] dealloc,442
+c86dfdd9,FA||Url||taskID[2019353632] dealloc,532
+0753c14d,FA||Url||taskID[2019353633] dealloc,440
+22950b1c,FA||Url||taskID[2019353634] dealloc,532
+46365224,FA||Url||taskID[2019353635] dealloc,531
+8f8ef862,FA||Url||taskID[2019353636] dealloc,531
+fea8a7f7,"device_generate_desktop_screenshot: authw 0x7fa825949a00(2000), shield 0x7fa824135a00(2001)",1764
+fea8a7f7,FA||Url||taskID[2019353637] dealloc,1764
+dff6d2b2,FA||Url||taskID[2019353638] dealloc,2679
+31fcada6,FA||Url||taskID[2019353639] dealloc,532
+e3b61a44,FA||Url||taskID[2019353640] dealloc,532
+53faf4a2,EWSGetItemResponseType returned no results; the request may have timed out.,213
+dff6d2b2,FA||Url||taskID[2019353641] dealloc,2679
+016decae,FA||Url||taskID[2019353642] dealloc,1064
+c5de5950,network changed: DNS* Proxy,252
+9061729d,FA||Url||taskID[2019353643] dealloc,532
+04f0e432,FA||Url||taskID[2019353644] dealloc,1019
+5d7e2c51,FA||Url||taskID[2019353645] dealloc,5
+df7d7c2a,FA||Url||taskID[2019353646] dealloc,715
+a5714044,FA||Url||taskID[2019353647] dealloc,1019
+fea8a7f7,vm_compressor_record_warmup (711798 - 722124),1764
+fea8a7f7,"hibernate_teardown: mark_as_unneeded_pages 4096, 55273, 34503",1764
+a65ff77f,FA||Url||taskID[2019353648] dealloc,353
+cb6d7ba7,FA||Url||taskID[2019353649] dealloc,533
+44545874,FA||Url||taskID[2019353650] dealloc,532
+86f9b3d4,FA||Url||taskID[2019353651] dealloc,1510
+a65ff77f,"device_generate_desktop_screenshot: authw 0x7fa82d16ac00(2000), shield 0x7fa823cf9800(2001)",353
+6c59fc08,FA||Url||taskID[2019353652] dealloc,225
+86f9b3d4,FA||Url||taskID[2019353653] dealloc,1510
+b7a2d271,FA||Url||taskID[2019353654] dealloc,600
+209c69a9,FA||Url||taskID[2019353655] dealloc,746
+de1b8e5e,FA||Url||taskID[2019353656] dealloc,757
+7437a69c,"RTC: Maintenance 2017/7/7 00:10:35, sleep 2017/7/6 23:57:10",448
+f5d08b65,FA||Url||taskID[2019353657] dealloc,445
+98cfb00f,FA||Url||taskID[2019353658] dealloc,410
+7674dda1,FA||Url||taskID[2019353659] dealloc,364
+91eeaa24,FA||Url||taskID[2019353660] dealloc,356
+1bf3d457,FA||Url||taskID[2019353661] dealloc,532
+b4bf6097,FA||Url||taskID[2019353662] dealloc,528
+1e62c609,FA||Url||taskID[2019353663] dealloc,150
+b4bf6097,FA||Url||taskID[2019353664] dealloc,528
+a65ff77f,FA||Url||taskID[2019353665] dealloc,353
+6a6d7984,FA||Url||taskID[2019353666] dealloc,1070
+7c9ca2b5,FA||Url||taskID[2019353667] dealloc,535
+98cfb00f,FA||Url||taskID[2019353668] dealloc,410
+39189f14,"device_generate_desktop_screenshot: authw 0x7fa82440e400(2000), shield 0x7fa8239cbc00(2001)",532
+dff6d2b2,RTC: Maintenance 2017/7/7 <*> sleep 2017/7/7 <*>,2679
+016decae,FA||Url||taskID[2019353669] dealloc,1064
+6995a7cd,FA||Url||taskID[2019353670] dealloc,589
+0d7e00fb,FA||Url||taskID[2019353671] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353672] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353673] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353674] dealloc,7711
+df7d7c2a,FA||Url||taskID[2019353675] dealloc,715
+f09b7e9d,FA||Url||taskID[2019353676] dealloc,414
+5657cd9b,FA||Url||taskID[2019353677] dealloc,181
+b58d6d06,FA||Url||taskID[2019353678] dealloc,362
+8274cb77,FA||Url||taskID[2019353679] dealloc,179
+8b905e1d,FA||Url||taskID[2019353680] dealloc,483
+086cf4fa,FA||Url||taskID[2019353681] dealloc,449
+a38de5bb,FA||Url||taskID[2019353682] dealloc,66
+92be8ff4,FA||Url||taskID[2019353683] dealloc,434
+1ca51907,FA||Url||taskID[2019353684] dealloc,503
+a38de5bb,FA||Url||taskID[2019353685] dealloc,66
+1b3b24d2,FA||Url||taskID[2019353686] dealloc,91
+f09b7e9d,FA||Url||taskID[2019353687] dealloc,414
+fddcfc77,FA||Url||taskID[2019353688] dealloc,388
+de1b8e5e,FA||Url||taskID[2019353689] dealloc,757
+3a8476ad,FA||Url||taskID[2019353690] dealloc,1118
+86f9b3d4,[] [Account xpc_ben@163.com@https:///caldav/principals/users/xpc_ben%40163.com/ timed out when executing operation: <CalDAVAccountRefreshQueueableOperation: <*> Sequence: 0>],1510
+b7a2d271,FA||Url||taskID[2019353691] dealloc,600
+209c69a9,FA||Url||taskID[2019353692] dealloc,746
+0581bc42,FA||Url||taskID[2019353693] dealloc,157
+1ca51907,"device_generate_desktop_screenshot: authw 0x7fa825d8c200(2000), shield 0x7fa825be8000(2001)",503
+9a054d77,FA||Url||taskID[2019353694] dealloc,769
+9a054d77,FA||Url||taskID[2019353695] dealloc,769
+9a054d77,FA||Url||taskID[2019353696] dealloc,769
+7437a69c,FA||Url||taskID[2019353697] dealloc,448
+f5d08b65,FA||Url||taskID[2019353698] dealloc,445
+246a8684,FA||Url||taskID[2019353699] dealloc,243
+47bc472f,FA||Url||taskID[2019353700] dealloc,185
+fddcfc77,FA||Url||taskID[2019353701] dealloc,388
+3813df52,FA||Url||taskID[2019353702] dealloc,1382
+d704a1a5,FA||Url||taskID[2019353703] dealloc,140
+cace4a18,FA||Url||taskID[2019353704] dealloc,181
+6a6d7984,FA||Url||taskID[2019353705] dealloc,1070
+92121a91,FA||Url||taskID[2019353706] dealloc,521
+699a9e89,FA||Url||taskID[2019353707] dealloc,181
+7a2c8a00,FA||Url||taskID[2019353708] dealloc,179
+209c69a9,FA||Url||taskID[2019353709] dealloc,746
+b58d6d06,FA||Url||taskID[2019353710] dealloc,362
+92be8ff4,FA||Url||taskID[2019353711] dealloc,434
+1ca51907,FA||Url||taskID[2019353712] dealloc,503
+f8136d9f,FA||Url||taskID[2019353713] dealloc,135
+7674dda1,FA||Url||taskID[2019353714] dealloc,364
+91eeaa24,FA||Url||taskID[2019353715] dealloc,356
+c374523c,FA||Url||taskID[2019353716] dealloc,9
+a2e6d24b,FA||Url||taskID[2019353717] dealloc,9
+c1b90fa2,FA||Url||taskID[2019353718] dealloc,5
+5d3b8c8e,FA||Url||taskID[2019353719] dealloc,701
+0d7e00fb,FA||Url||taskID[2019353720] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353721] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353722] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353723] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353724] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353725] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353726] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353727] dealloc,7711
+0d7e00fb,-[PVTextSearchIndexManager indexForContainer:forSearchBasis:]: elapsed time = <*>,7711
+0d7e00fb,FA||Url||taskID[2019353728] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353729] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353730] dealloc,7711
+0d7e00fb,"device_generate_desktop_screenshot: authw 0x7fa82d56a400(2000), shield 0x7fa82466b600(2001)",7711
+0d7e00fb,FA||Url||taskID[2019353731] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353732] dealloc,1859
+0d7e00fb,2017-07-07 <*> <*> [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction running KSServerUpdateRequest: <*>,7711
+0d7e00fb,2017-07-07 <*> <*> [lvl=2] -[KSUpdateCheckAction(KSServerUpdateRequestDelegate) serverRequest:fetchedWithResponse:] KSUpdateCheckAction received KSServerUpdateResponse: <*>,7711
+0d7e00fb,FA||Url||taskID[2019353733] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353734] dealloc,7711
+5722d0e3,FA||Url||taskID[2019353735] dealloc,55
+71b9734e,FA||Url||taskID[2019353736] dealloc,55
+fa5d40a3,FA||Url||taskID[2019353737] dealloc,110
+f13d0d44,FA||Url||taskID[2019353738] dealloc,165
+f13d0d44,FA||Url||taskID[2019353739] dealloc,165
+f13d0d44,FA||Url||taskID[2019353740] dealloc,165
+fa5d40a3,FA||Url||taskID[2019353741] dealloc,110
+a12012c8,FA||Url||taskID[2019353742] dealloc,658
+a12012c8,FA||Url||taskID[2019353743] dealloc,658
+42e9195d,FA||Url||taskID[2019353744] dealloc,343
+0d7e00fb,FA||Url||taskID[2019353745] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353746] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353747] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353748] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353749] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353750] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353751] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353752] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353753] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353754] dealloc,7711
+5fb5746c,realpath() returned NULL for /var/folders/zz/zyxvpxvq6csfxvn_n00000s0000068/C/,1
+6a6d7984,Could not get event name for stream/token: /4505: 132: Request for stale data,1070
+7c9ca2b5,FA||Url||taskID[2019353755] dealloc,535
+6a6d7984,FA||Url||taskID[2019353756] dealloc,1070
+92121a91,FA||Url||taskID[2019353757] dealloc,521
+0d7e00fb,FA||Url||taskID[2019353758] dealloc,7711
+a0672ef8,FA||Url||taskID[2019353759] dealloc,445
+504860c9,FA||Url||taskID[2019353760] dealloc,445
+a91f5e42,FA||Url||taskID[2019353761] dealloc,445
+efbe60c3,FA||Url||taskID[2019353762] dealloc,445
+c838ef28,FA||Url||taskID[2019353763] dealloc,445
+55561498,FA||Url||taskID[2019353764] dealloc,1325
+55561498,FA||Url||taskID[2019353765] dealloc,1325
+55561498,FA||Url||taskID[2019353766] dealloc,1325
+8d0bbd5d,FA||Url||taskID[2019353767] dealloc,445
+1e62c609,FA||Url||taskID[2019353768] dealloc,150
+70e478c0,FA||Url||taskID[2019353769] dealloc,629
+e61842f1,FA||Url||taskID[2019353770] dealloc,532
+f713d2b6,CoreAnimation: failed to <*> fence reply: <*>,475
+dff6d2b2,FA||Url||taskID[2019353771] dealloc,2679
+04f0e432,FA||Url||taskID[2019353772] dealloc,1019
+a5714044,FA||Url||taskID[2019353773] dealloc,1019
+005b6de9,"device_generate_desktop_screenshot: authw 0x7fa8260b3400(2000), shield 0x7fa823911c00(2001)",532
+c24299f2,FA||Url||taskID[2019353774] dealloc,442
+c86dfdd9,"device_generate_desktop_screenshot: authw 0x7fa82419cc00(2000), shield 0x7fa825a1f000(2001)",532
+0753c14d,"device_generate_desktop_screenshot: authw 0x7fa82591f400(2000), shield 0x7fa82d3dac00(2001)",440
+22950b1c,FA||Url||taskID[2019353775] dealloc,532
+46365224,FA||Url||taskID[2019353776] dealloc,531
+8f8ef862,FA||Url||taskID[2019353777] dealloc,531
+fea8a7f7,FA||Url||taskID[2019353778] dealloc,1764
+dff6d2b2,FA||Url||taskID[2019353779] dealloc,2679
+31fcada6,FA||Url||taskID[2019353780] dealloc,532
+e3b61a44,FA||Url||taskID[2019353781] dealloc,532
+53faf4a2,FA||Url||taskID[2019353782] dealloc,213
+dff6d2b2,FA||Url||taskID[2019353783] dealloc,2679
+016decae,FA||Url||taskID[2019353784] dealloc,1064
+c5de5950,FA||Url||taskID[2019353785] dealloc,252
+9061729d,FA||Url||taskID[2019353786] dealloc,532
+04f0e432,"(UID 501) Found 7 plugin types, 47 plugins",1019
+df7d7c2a,FA||Url||taskID[2019353787] dealloc,715
+a5714044,FA||Url||taskID[2019353788] dealloc,1019
+fea8a7f7,__mDNSGetRemoteMAC_block_invoke: Mach communication failed: 3 3 (os/kern) no space available,1764
+fea8a7f7,FA||Url||taskID[2019353789] dealloc,1764
+44545874,FA||Url||taskID[2019353790] dealloc,532
+86f9b3d4,FA||Url||taskID[2019353791] dealloc,1510
+98cfb00f,FA||Url||taskID[2019353792] dealloc,410
+6c59fc08,FA||Url||taskID[2019353793] dealloc,225
+86f9b3d4,FA||Url||taskID[2019353794] dealloc,1510
+b7a2d271,FA||Url||taskID[2019353795] dealloc,600
+209c69a9,FA||Url||taskID[2019353796] dealloc,746
+de1b8e5e,FA||Url||taskID[2019353797] dealloc,757
+7437a69c,FA||Url||taskID[2019353798] dealloc,448
+f5d08b65,FA||Url||taskID[2019353799] dealloc,445
+91eeaa24,"dynamic_cast error 2: One or more of the following type_info's  has hidden visibility.  They should all have public visibility.   N11OfficeSpace11IDataSourceE, N3Art30NativeExecuteActionControlUserE, 22CMsoGalleryUserDefault.",356
+fddcfc77,Sandbox: QuickLookSatelli(38418) deny(1) file-issue-extension /Users/xpc/Library/Caches/,388
+7674dda1,Failed to obtain sandbox extension for path=/Users/xpc/Library/Caches/. Errno:1,364
+1bf3d457,__net_helper_get_connection_block_invoke_3 could not connect to networkd,532
+b4bf6097,"__nw_path_evaluator_start_helper_connection_block_invoke net_helper_path_evaluation_start callback failed, dumping backtrace:",528
+b4bf6097,"nw_path_evaluator_start_helper_connection net_helper_path_evaluation_start failed, dumping backtrace:",528
+6a6d7984,FA||Url||taskID[2019353800] dealloc,1070
+7c9ca2b5,FA||Url||taskID[2019353801] dealloc,535
+98cfb00f,FA||Url||taskID[2019353802] dealloc,410
+39189f14,"device_generate_desktop_screenshot: authw 0x7fa823e73c00(2000), shield 0x7fa825949a00(2001)",532
+dff6d2b2,FA||Url||taskID[2019353803] dealloc,2679
+016decae,RTC: Maintenance 2017/7/8 <*> sleep 2017/7/8 <*>,1064
+6995a7cd,FA||Url||taskID[2019353804] dealloc,589
+0d7e00fb,FA||Url||taskID[2019353805] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353806] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353807] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353808] dealloc,7711
+cb6d7ba7,FA||Url||taskID[2019353809] dealloc,533
+df7d7c2a,FA||Url||taskID[2019353810] dealloc,715
+5657cd9b,FA||Url||taskID[2019353811] dealloc,181
+b58d6d06,FA||Url||taskID[2019353812] dealloc,362
+92be8ff4,FA||Url||taskID[2019353813] dealloc,434
+8274cb77,FA||Url||taskID[2019353814] dealloc,179
+1ca51907,FA||Url||taskID[2019353815] dealloc,503
+0581bc42,FA||Url||taskID[2019353816] dealloc,157
+9a054d77,FA||Url||taskID[2019353817] dealloc,769
+47bc472f,FA||Url||taskID[2019353818] dealloc,185
+9a054d77,FA||Url||taskID[2019353819] dealloc,769
+de1b8e5e,NSAllowAppKitWeakReferences=YES,757
+3a8476ad,ApplePersistenceIgnoreState: Existing state will not be touched. New state will be written to /var/folders/nt/fvzdv1fn7n1d5bpgqb_wcfxh0000gn/T//,1118
+86f9b3d4,FA||Url||taskID[2019353820] dealloc,1510
+b7a2d271,FA||Url||taskID[2019353821] dealloc,600
+5d3b8c8e,"*** Assertion failure in +[LUTextAccessor rangeOfTermInString:containingOffset:language:partOfSpeech:], /Library/Caches//Sources/Lookup/Lookup-168.1/Framework/Classes/LUTextAccessor.m:407",701
+cace4a18,Lookup: Unhandled exception 'NSInternalInconsistencyException' caught in -[LULookupDefinitionModule lookupAnimationControllerForString:range:options:originProvider:inView:],181
+d704a1a5,<*> 38604 ttys000,140
+209c69a9,FA||Url||taskID[2019353822] dealloc,746
+699a9e89,Metadata.framework [Error]: void _MDItemMarkAsUsedForPath(CFStringRef): was called with a NULL path,181
+7a2c8a00,FA||Url||taskID[2019353823] dealloc,179
+91eeaa24,INSTALLED: (7.55) <__NSConcreteUUID <*> <*> /Applications/Skype.app/Contents/PlugIns/,356
+7674dda1,UNINSTALLED: (7.55) <*> /Applications/Skype.app/Contents/PlugIns/,364
+7437a69c,FA||Url||taskID[2019353824] dealloc,448
+f5d08b65,"notice    USBMuxBonjourDeviceListenerCreate: LOCKDOWN_V2_BONJOUR_SERVICE_NAME is _apple-mobdev2._tcp,920a07f6",445
+246a8684,Unknown class GPUTesselationSliderCell in Interface Builder file.,243
+fddcfc77,Mac Agent inited !!!,388
+6a6d7984,enabling <*> for plug-in (1.0) <*> <*>,1070
+92121a91,schedule invalidation <DYTransport <*> error: lost transport connection (31)>,521
+b58d6d06,Uncommited CATransaction. Set CA_DEBUG_TRANSACTIONS=1 in environment to debug.,362
+92be8ff4,FA||Url||taskID[2019353825] dealloc,434
+1ca51907,-[MMCoreTextView(Drawing) batchDrawData:]@1058: Conversion error: some text may not be rendered,503
+f8136d9f,FA||Url||taskID[2019353826] dealloc,135
+5d3b8c8e,FA||Url||taskID[2019353827] dealloc,701
+0d7e00fb,"<*> <<< FFR_Common >>> FigFormatReaderCreateForStreamReturningMatchingContainerLabelType: *** Could not find format reader for URL ""file:///Users/xpc/Downloads/FIG_cropper.swf"" path ""/Users/xpc/Downloads/FIG_cropper.swf"" extension ""swf"" FileType '' MIMETYPE ""(null)"" SuggFileName ""(null)"" SuggNameExtension ""(null)""",7711
+0d7e00fb,FA||Url||taskID[2019353828] dealloc,7711
+0d7e00fb,enabling pid=38796 for plug-in (1.0) 185BAC6A-A4CF-4BF6-8E27-4B1E2D81964C /Applications/Xcode.app/Contents/PlugIns/XCDocumenterExtension.appex,7711
+0d7e00fb,FA||Url||taskID[2019353829] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353830] dealloc,7711
+0d7e00fb,SSandbandbox: ox: (le.WebKit(9854) 9854) deny(deny(1) 1fil) filee--rreaead-data /private/etd-c/hdata /osts,7711
+42e9195d,FA||Url||taskID[2019353831] dealloc,343
+0d7e00fb,FA||Url||taskID[2019353832] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353833] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353834] dealloc,7711
+a5c3dd3e,FA||Url||taskID[2019353835] dealloc,1
+0d7e00fb,FA||Url||taskID[2019353836] dealloc,7711
+b7aaf5db,FA||Url||taskID[2019353837] dealloc,1859
+0d7e00fb,"device_generate_desktop_screenshot: authw 0x7fa82d664600(2000), shield 0x7fa82780aa00(2001)",7711
+0d7e00fb,"zip importer encountered an error (-1) scanning ""/Users/xpc/Library/Containers//Data/Documents/storage/Logs/"".",7711
+0d7e00fb,FA||Url||taskID[2019353838] dealloc,7711
+b7aaf5db,Wake reason: EC.LidClose (Maintenance),1859
+0d7e00fb,FA||Url||taskID[2019353839] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353840] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353841] dealloc,7711
+0d7e00fb,FA||Url||taskID[2019353842] dealloc,7711
+92473079,FA||Url||taskID[2019353843] dealloc,446
+fe0771c3,FA||Url||taskID[2019353844] dealloc,2304
+19147422,"hibernate_teardown: mark_as_unneeded_pages 4096, 55069, 34372",1245
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, 55020, 34369",7711
+b7aaf5db,FA||Url||taskID[2019353845] dealloc,1859
+0d7e00fb,FA||Url||taskID[2019353846] dealloc,7711
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, 55051, 34379",7711
+0d7e00fb,FA||Url||taskID[2019353847] dealloc,7711
+b7aaf5db,"hibernate_teardown: mark_as_unneeded_pages 4096, <*> 34381",1859
+0d7e00fb,"Unexpected payload found for message 9, dataLen 0",7711
+0d7e00fb,FA||Url||taskID[2019353848] dealloc,7711
+0d7e00fb,"hibernate_teardown: mark_as_unneeded_pages 4096, 55072, 34382",7711
+0d7e00fb,FA||Url||taskID[2019353849] dealloc,7711
+fe0771c3,FA||Url||taskID[2019353850] dealloc,2304
+19147422,FA||Url||taskID[2019353851] dealloc,1245
+fe0771c3,"hibernate_teardown: mark_as_unneeded_pages 4096, 55049, <*>",2304
+19147422,FA||Url||taskID[2019353852] dealloc,1245
+1b7a983d,FA||Url||taskID[2019353853] dealloc,768
+fe0771c3,FA||Url||taskID[2019353854] dealloc,2304
+19147422,"hibernate_teardown: mark_as_unneeded_pages 4096, 55033, 34380",1245
+fe0771c3,FA||Url||taskID[2019353855] dealloc,2304
+19147422,FA||Url||taskID[2019353856] dealloc,1245
+fe0771c3,FA||Url||taskID[2019353857] dealloc,2304
+19147422,"2017-07-08 05:52:01.313, 30311, 35312c80, [LogMessageLogging]: [aid-types_14000] - Request to send LogMessages of count (6) failed with Error: Error Domain=NSURLErrorDomain Code=-1005 ""The network connection was lost."" UserInfo={NSUnderlyingError=0x7fe13501b4f0 {Error Domain=kCFErrorDomainCFNetwork Code=-1005 ""The network connection was lost."" UserInfo={NSErrorFailingURLStringKey=https:///a/v2/use, NSErrorFailingURLKey=https:///a/v2/use, _kCFStreamErrorCodeKey=57, _kCFStreamErrorDomainKey=1, NSLocalizedDescription=The network connection was lost.}}, NSErrorFailingURLStringKey=https:///a/v2/use, NSErrorFailingURLKey=https:///a/v2/use, _kCFStreamErrorDomainKey=1, _kCFStreamErrorCodeKey=57, NSLocalizedDescription=The network connection was lost.}",1245
+9cdbf8d2,"2017-07-08 05:52:01.917, 30311, 33401ec0, [LogMessageLogging]: [aid-types_12000] - Request to send LogMessages of count (4) failed with Error: Error Domain=NSURLErrorDomain Code=-1003 ""A server with the specified hostname could not be found."" UserInfo={NSUnderlyingError=0x7fe13345ac10 {Error Domain=kCFErrorDomainCFNetwork Code=-1003 ""A server with the specified hostname could not be found."" UserInfo={NSErrorFailingURLStringKey=https:///a/v2/use, NSErrorFailingURLKey=https:///a/v2/use, _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=A server with the specified hostname could not be found.}}, NSErrorFailingURLStringKey=https:///a/v2/use, NSErrorFailingURLKey=https:///a/v2/use, _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=A server with the specified hostname could not be found.}",1659
+1b7a983d,FA||Url||taskID[2019353858] dealloc,768
+0d7e00fb,FA||Url||taskID[2019353859] dealloc,7711
+6a6d7984,StopHardwareStream,1070
+7c9ca2b5,AppleCamIn::power_off_hardware,535
+8f5dffe0,<*> <<<< AVCaptureHALDevice >>>> -[AVCaptureHALDevice _removePropertyListeners]: Removing alive observer for device <AVCaptureHALDevice: <*> <*> failed (560947818),150
+3a8476ad,<*> <<<< AVCaptureHALDevice >>>> -[AVCaptureHALDevice _removePropertyListeners]: Removing data source observer for device <AVCaptureHALDevice: <*> <*> failed (560947818),1118
+86f9b3d4,FA||Url||taskID[2019353860] dealloc,1510
+b7a2d271,FA||Url||taskID[2019353861] dealloc,600
+209c69a9,CoreAnimation: context hosting changed while locked!,746
+6a6d7984,the url = https:///_/chrome/newtab?rlz=1C5CHFA_enHK732HK732&espv=2&ie=UTF-8,1070
+92121a91,FA||Url||taskID[2019353862] dealloc,521
+209c69a9,process WeChat[24144] caught causing excessive wakeups. EXC_RESOURCE supressed due to audio playback,746
+a65ff77f,FA||Url||taskID[2019353863] dealloc,353
+a65ff77f,FA||Url||taskID[2019353864] dealloc,353
+75353338,FA||Url||taskID[2019353865] dealloc,355
+c6c6ddc6,FA||Url||taskID[2019353866] dealloc,355
+a0672ef8,2017-07-08 <*> GoogleSoftwareUpdateAgent[39159/0x7000002a0000] [lvl=2] -[KSUpdateCheckAction performAction] KSUpdateCheckAction running KSServerUpdateRequest: <*>,445
+504860c9,2017-07-08 <*> GoogleSoftwareUpdateAgent[39159/0x7000002a0000] [lvl=2] -[KSUpdateCheckAction(KSServerUpdateRequestDelegate) serverRequest:fetchedWithResponse:] KSUpdateCheckAction received KSServerUpdateResponse: <*>,445
+a91f5e42,FA||Url||taskID[2019353867] dealloc,445
+efbe60c3,FA||Url||taskID[2019353868] dealloc,445
+c838ef28,"device_generate_desktop_screenshot: authw 0x7fa8245d5400(2000), shield 0x7fa825c1c800(2001)",445
+55561498,FA||Url||taskID[2019353869] dealloc,1325
+55561498,<MMSplitView: 0x7f9d59408230>: the delegate <MMMainViewController: 0x7f9d6f96ad10> was sent -splitView:resizeSubviewsWithOldSize: and left the arranged view frames in an inconsistent state:,1325
+55561498,"Split view bounds: {{0, 0}, {710, 877}}",1325
+8d0bbd5d,"Arranged view frame: <*> 0}, <*> 877}}",445
+1e62c609,"The outer edges of the arranged view frames are supposed to line up with the split view's bounds' edges. NSSplitView is working around the problem, perhaps at the cost of more redrawing. (This message is only logged once per NSSplitView.)",150
+70e478c0,FA||Url||taskID[2019353870] dealloc,629
+e61842f1,FA||Url||taskID[2019353871] dealloc,532
+f713d2b6,FA||Url||taskID[2019353872] dealloc,475
+dff6d2b2,FA||Url||taskID[2019353873] dealloc,2679
+04f0e432,FA||Url||taskID[2019353874] dealloc,1019
+a5714044,"device_generate_desktop_screenshot: authw 0x7fa823cfd000(2000), shield 0x7fa82387c400(2001)",1019
+005b6de9,FA||Url||taskID[2019353875] dealloc,532
+c24299f2,FA||Url||taskID[2019353876] dealloc,442
+0753c14d,FA||Url||taskID[2019353877] dealloc,440
+22950b1c,"device_generate_desktop_screenshot: authw 0x7fa82392ec00(2000), shield 0x7fa823c2a600(2001)",532
+c86dfdd9,<*> ERROR: 177: timed out after 0.012s (27042 27042); mMajorChangePending=0,532
+46365224,FA||Url||taskID[2019353878] dealloc,531
+8f8ef862,FA||Url||taskID[2019353879] dealloc,531
+fea8a7f7,FA||Url||taskID[2019353880] dealloc,1764
+fea8a7f7,FA||Url||taskID[2019353881] dealloc,1764

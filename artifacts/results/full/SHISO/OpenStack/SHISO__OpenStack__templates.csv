@@ -1,0 +1,81 @@
+EventId,EventTemplate,Occurrences
+bd2f529c,"<*> ""GET <*>HTTP<*>status: <*> len: <*> time: <*>.<*>",90475
+2b0c8abb,[instance: * Creating image,2066
+d6c03600,[instance: * VM * (Lifecycle Event),10316
+7d8b6b51,"While synchronizing instance power states, found <*> instances in the database and <*> instances on the hypervisor.",45
+e7c5c93a,"<*> ""POST <*>HTTP<*>status: <*> len: <*> time: <*>.<*>",6194
+b07a374b,"<*> ""DELETE <*>HTTP<*>status: <*> len: <*> time: <*>.<*>",2064
+f436579e,"Total usable vcpus: <*>, total allocated vcpus: <*>",2
+8970be39,image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>checking,12043
+7bc5d64e,Active base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,12035
+f96777b0,[instance: * Instance * successfully.,4130
+7fe8e1fe,[instance: * Terminating instance,2064
+d6c03600,[instance: * VM * (Lifecycle Event),14
+8bc0c289,[instance: <*>edec<*>e<*>-<*>-<*>a<*>a-a<*>b-a<*>a<*>ee<*>e<*>] VM Paused (Lifecycle Event),1
+0827e2f9,Creating event * for instance *,2034
+1e4c3e79,[instance: * Took <*>.<*> seconds to build instance.,2066
+c0195fdf,[instance: * During sync_power_state the instance has a pending task (spawning). Skip.,4049
+d7d096ad,"image <*>dd<*>-<*>c<*>-<*>fbb-<*>c<*>-<*>fbe<*>b<*> at (<*>in use: on this node <*> local, <*> on other nodes sharing this instance storage",12043
+6ac7ab57,[instance: * Took <*>.<*> seconds to * the instance on the hypervisor.,4130
+1622e0c9,[instance: * Took <*>.<*> seconds to deallocate network for instance.,3
+a7a4ff84,Unknown base file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,3059
+6a30fe6e,Removable base files: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,3059
+509a0098,[instance: * Deleting instance files *,2003
+5212071d,[instance: * Deletion of <*>complete,2064
+f5f5f70f,Removing base or swap file: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,2064
+61be7258,"[instance: * Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU",2065
+a094ae64,"[instance: * Total memory: <*> MB, used: <*>.<*> MB",2063
+982c28f3,"[instance: * memory limit: <*>.<*> MB, free: <*>.<*> MB",2063
+5615376a,"[instance: * Total disk: <*> GB, used: <*>.<*> GB",2063
+f2feb7bf,"[instance: * Total vcpu: <*> VCPU, used: <*>.<*> VCPU",2063
+f5c027b5,Error during ComputeManager._run_image_cache_manager_pass,8
+0827e2f9,Creating event * for instance *,25
+a7db5b32,Creating event network-vif-plugged:<*>a<*>-<*>-<*>bd<*>-af<*>-<*>bf<*>a<*>f<*>c<*> for instance <*>ae<*>a<*>-<*>b-<*>fc-<*>cc-<*>cdf<*>fa<*>d<*>,1
+d2356afa,Creating event network-vif-plugged:<*>a<*>a<*>-a<*>-<*>b<*>a-<*>-c<*>db for instance e<*>ce<*>b-f<*>-<*>c<*>-<*>fc<*>-<*>d<*>dd<*>cf<*>,1
+732653ea,Successfully synced instances from host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us'.,501
+cc7643c4,"[instance: * * limit not specified, defaulting to unlimited",4126
+8d21dba3,"[instance: <*>ffb<*>b-<*>b<*>-<*>c<*>d-a<*>e<*>-<*>bf<*>b<*>] * limit not specified, defaulting to unlimited",2
+886cb317,"[instance: <*>f<*>b<*>-<*>e<*>-<*>b<*>-<*>a-f<*>b<*>fac<*>b<*>] * limit not specified, defaulting to unlimited",2
+1622e0c9,[instance: * Took <*>.<*> seconds to deallocate network for instance.,2060
+5935193a,Final resource view: name=cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us phys_ram=<*>MB used_ram=<*>MB phys_disk=<*>GB used_disk=<*>GB total_vcpus=<*> used_vcpus=<*> pci_stats=[],1739
+41c623ba,The instance sync for host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us' did not match. Re-created its InstanceList.,364
+535d418b,Running instance usage audit for host cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us from <*>-<*>-<*> <*>:<*>:<*> to <*>-<*>-<*> <*>:<*>:<*>. <*> instances.,30
+c28159fd,Unable to validate token: Failed to fetch token data from identity server,2
+63068543,couldn't obtain the vcpu count from domain id: * exception: Requested operation is not valid: cpu affinity is not supported,12
+66acd71e,HTTP exception thrown: No instances found for any event,2064
+46e906c1,Creating event network-vif-plugged:<*>fc<*>e<*>-<*>-<*>f-b<*>-b<*>bee<*>adc<*> for instance <*>ffb<*>b-<*>b<*>-<*>c<*>d-a<*>e<*>-<*>bf<*>b<*>,1
+732653ea,Successfully synced instances from host 'cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us'.,1
+304a219c,Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us,1
+3a90d658,Creating event network-vif-plugged:ddf<*>ddc<*>-bd<*>-<*>bf-af<*>-eb<*>eefcf for instance d<*>-<*>abe-<*>-<*>-<*>d<*>e<*>c<*>d<*>,1
+9d6775a4,Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us,1738
+304a219c,Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us,1
+9d6775a4,Compute_service record updated for cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us:cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us,1
+92f1e7a8,Creating event network-vif-plugged:<*>f<*>dac-b<*>d<*>-<*>f<*>f-aa<*>-f<*>beb<*>b for instance <*>d<*>fa-<*>f<*>f-<*>ce-<*>c<*>a-<*>ae<*>a<*>da<*>,1
+f50ecfaa,[instance: * Claim successful,2033
+7d8119ed,"[instance: <*>ffb<*>b-<*>b<*>-<*>c<*>d-a<*>e<*>-<*>bf<*>b<*>] Total memory: <*> MB, used: <*>.<*> MB",1
+f50ecfaa,[instance: * Claim successful,23
+ad2082fd,"[instance: <*>f<*>b<*>-<*>e<*>-<*>b<*>-<*>a-f<*>b<*>fac<*>b<*>] Total memory: <*> MB, used: <*>.<*> MB",1
+9897051e,"[instance: <*>ffb<*>b-<*>b<*>-<*>c<*>d-a<*>e<*>-<*>bf<*>b<*>] memory limit: <*>.<*> MB, free: <*>.<*> MB",1
+a57d7994,"[instance: <*>f<*>b<*>-<*>e<*>-<*>b<*>-<*>a-f<*>b<*>fac<*>b<*>] memory limit: <*>.<*> MB, free: <*>.<*> MB",1
+f93963f7,"[instance: <*>ffb<*>b-<*>b<*>-<*>c<*>d-a<*>e<*>-<*>bf<*>b<*>] Total disk: <*> GB, used: <*>.<*> GB",1
+bbed5804,"[instance: <*>f<*>b<*>-<*>e<*>-<*>b<*>-<*>a-f<*>b<*>fac<*>b<*>] Total disk: <*> GB, used: <*>.<*> GB",1
+af517a24,"[instance: <*>ffb<*>b-<*>b<*>-<*>c<*>d-a<*>e<*>-<*>bf<*>b<*>] Total vcpu: <*> VCPU, used: <*>.<*> VCPU",1
+41719592,"[instance: <*>f<*>b<*>-<*>e<*>-<*>b<*>-<*>a-f<*>b<*>fac<*>b<*>] Total vcpu: <*> VCPU, used: <*>.<*> VCPU",1
+304a219c,Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us,1719
+509a0098,[instance: * Deleting instance files *,57
+fff609fd,[instance: d<*>dcb<*>-d<*>df-<*>d-<*>acf-bea<*>de<*>e<*>cf] Deleting instance files /var/lib/nova/instances/d<*>dcb<*>-d<*>df-<*>d-<*>acf-bea<*>de<*>e<*>cf_del,1
+4d0ac978,[instance: f<*>a<*>ca-<*>e-<*>a-adfd-<*>f<*>] Deleting instance files /var/lib/nova/instances/f<*>a<*>ca-<*>e-<*>a-adfd-<*>f<*>_del,1
+304a219c,Auditing locally available compute resources for node cp-<*>.slowvm<*>.tcloud-pg<*>.utah.cloudlab.us,18
+f436579e,"Total usable vcpus: <*>, total allocated vcpus: <*>",2
+13866240,Base or swap file too young to remove: /var/lib/nova/instances/_base/a<*>c<*>f<*>c<*>da<*>b<*>c<*>bb<*>ac<*>e<*>,995
+2cd0d514,[instance: <*>ae<*>a<*>-<*>b-<*>fc-<*>cc-<*>cdf<*>fa<*>d<*>] Took <*>.<*> seconds to deallocate network for instance.,1
+a71acc03,[instance: e<*>ce<*>b-f<*>-<*>c<*>-<*>fc<*>-<*>d<*>dd<*>cf<*>] Took <*>.<*> seconds to deallocate network for instance.,1
+f436579e,"Total usable vcpus: <*>, total allocated vcpus: <*>",1735
+62b4d730,Creating event network-vif-plugged:ffa<*>b<*>ea-d<*>-<*>e<*>f-bbdd-ace<*>df<*>cd for instance c<*>d<*>e<*>c<*>-e<*>b<*>-<*>-<*>f<*>-<*>d<*>,1
+5a3e70d0,[instance: <*>ae<*>a<*>-<*>b-<*>fc-<*>cc-<*>cdf<*>fa<*>d<*>] Claim successful,1
+f50ecfaa,[instance: * Claim successful,3
+f50ecfaa,[instance: * Claim successful,5
+78fdb8c1,[instance: <*>da-f<*>c-<*>aea-<*>dab-e<*>b] Deleting instance files /var/lib/nova/instances/<*>da-f<*>c-<*>aea-<*>dab-e<*>b_del,1
+7ca28619,Bad response code while validating token: <*>,2
+e8fe07dd,"Identity response: <!DOCTYPE HTML PUBLIC ""-<*>HTML <*>.<*>//EN"">",2
+2d9d966c,[instance: cf<*>c-f<*>cd-<*>ce-b<*>-<*>b<*>bcd] Deleting instance files /var/lib/nova/instances/cf<*>c-f<*>cd-<*>ce-b<*>-<*>b<*>bcd_del,1

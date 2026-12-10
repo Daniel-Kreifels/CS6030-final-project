@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+OpenStack,0.72,28,43,0.867,0.076,0.732,0.250,0.163,0.197

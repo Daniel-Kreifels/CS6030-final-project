@@ -1,0 +1,555 @@
+,EventTemplate,Count
+6f97e9d4c1c0aaf0ed913cef1580fcf6,restart.,42
+91fea51ad4376625cb2ea35fa1340012,syslogd startup succeeded,9
+abd14c953765fa8c6d51e955ebbea8d0,klogd startup succeeded,9
+a91d41d1946e5885d429c25dd50972e9,"klogd <*>, log source = <*> started.",9
+9838cadcc38e8f4f5e0d7e3412e1e5c7,Linux version <*> (<*>) (gcc version <*> (Red Hat Linux <*>)) <*>,8
+8c5379904cf6df995b24826d58eb479a,BIOS-provided physical RAM map:,8
+809a0654b341ae303485efb20dd3e9ee,BIOS-<*>: <*> (usable),8
+bfade55eac8cdd2afbc3a212342d0a96,BIOS-<*>: <*> - <*> (reserved),8
+b38a4cd10f9b481b4cf0c859c1696a1d,BIOS-<*>: <*> (<*>),8
+6bf45fd83eaf9fedfaa691be0948f562,BIOS-<*>: <*> (reserved),16
+31ab1d0f842ad8584e15774ad9693397,<*> LOWMEM available.,8
+42e1da557e230d19159ff1952e896579,zapping low mappings.,8
+a72284357dc61a8844de0d7d3691a2ba,On node <*> totalpages: <*>,8
+532896b6115c35382fbcd9ba02639d12,"DMA zone: <*> pages, LIFO batch:<*>",8
+f875a45be5f56bd2ace1d0a05b5641e1,"Normal zone: <*> pages, LIFO batch:<*>",8
+91d02319836d09413668f50be43cf5c4,"HighMem zone: <*> pages, LIFO batch:<*>",8
+5f45a05e9cb500e1d6bf2129e4858e8b,DMI <*> present.,8
+45e5ce079bcad9a4341cca8ea46a8dbc,ACPI disabled because your bios is from <*> and too old,8
+29249ae3fa38c1b6fe832e90fea7b4e3,You can enable it with acpi=force,8
+de6cd9cfa27b25c8a017a0017252b760,Built 1 zonelists,8
+d7763055dd9a68b4f9ff8e9e13172e8b,irqbalance startup succeeded,8
+5905836a321e0ea6e7daaa2addb10d95,Kernel command line: ro root=<*> rhgb quiet,7
+5faf43a5ead9538a38d5d691a3185630,mapped 4G/<*>G trampoline to f<*>.,8
+9a67e7e955bb410dbcd7f1958d4b88b3,Initializing CPU<*>,8
+7d73b4c5e9e430a3066ed86a24e2aea1,portmap startup succeeded,8
+3776b2f4cee9df2f4ca8c170f7f2ec18,"CPU <*> irqstacks, hard=<*> soft=<*>",8
+56dbac5bffc8894b212a667b5ddd6b7e,PID hash table entries: <*> (order <*>: <*> bytes),8
+481e7ae7fbbe74593bd70dea2a4eb19a,Detected <*> MHz processor.,8
+8595935363553dc5863500ff906e16f7,Using tsc for high-res timesource,8
+4b3abeccb4e9aa9e8d33949bcb87b8f9,Console: colour VGA+ <*>,8
+d16df446508fefbfa168f0d93bfbc20a,"Memory: <*> available (<*> kernel code, <*>, <*>, <*>, <*>mem)",8
+4e8c467f53414f5fa4a860585c146615,Calibrating delay loop... <*> BogoMIPS,8
+6a50d1ca1cb991dddf8b97b18952b3ee,Security Scaffold <*> initialized,8
+158c34d8dd657761c18125bbbe6195ab,SELinux: Initializing.,8
+426f668c94971a824f14ed739f7204d2,SELinux: Starting in permissive mode,8
+e0661b3cabaa2558cfd49f8b7f32e607,"There is already a security framework initialized, register_security failed.",8
+a31006da5fb128531b476b3c0208b2a2,Failure registering capabilities with the kernel,8
+41ffccb11772f617cf69eda96702c51e,selinux_register_security: Registering secondary module capability,8
+48a493b0843377d8924fe9e9808b5224,Capability LSM initialized,8
+12a0a01e1e62184ff0f28945669a9a3a,"Dentry cache hash table entries: <*> (order: <*>, <*> bytes)",8
+644c35982d2882e7484e8da8a8d0408d,"Inode-cache hash table entries: <*> (order: <*>, <*> bytes)",8
+a4ab81e49aa19bcab7d83c1831bb599b,"Mount-cache hash table entries: <*> (order: <*>, <*> bytes)",8
+268e6e9a60647669e4960febf2f31733,Version <*> Starting,8
+514ae20a0dcfdacc401c38880582c35c,rpc.<*>d startup succeeded,8
+7150a066abf456679aeb8021e50c5f36,"CPU: L1 I cache: <*>, L1 D cache: <*>",8
+24b81aded2010de5a16695bb49bb8a7e,CPU: L2 cache: <*>,8
+53650236761ec8daf4346f976fb24a15,Intel machine check architecture supported.,8
+b47e70f394cf51555499c88b9ee0037c,CPU: Intel Pentium III (Coppermine) stepping <*>,8
+1d8fe60af079315ac40046c0f7cbe1e1,Enabling fast FPU save and restore... done.,8
+5de744eef07781c6f01c305810da1415,Enabling unmasked SIMD FPU exception support... done.,8
+fd9ac07ac7c8a4edd4fcbfcc366c02ce,Checking <*> instruction... OK.,8
+60696e472c060aaa446f106c1edb24db,POSIX conformance testing by UNIFIX,8
+4af88f8f1f9bbf4077995d40789e87e7,NET: Registered protocol family <*>,48
+aed97b675ec92152266be8ab2bd8e720,"PCI: PCI BIOS revision <*> entry at <*>, last bus=<*>",8
+0f556ff9d36b5446a5dbb935be704b55,PCI: Using configuration type <*>,8
+1ee2f7d856ac5eadc4b28c4ad88d23e9,ACPI: Subsystem revision <*>,8
+cf3833579e586d681e09fbbf4ffcd6b1,ACPI: Interpreter disabled.,8
+7ecf330b61d4c9ab894cd9ad1eb88278,Linux Plug and Play Support <*> (c) Adam <*>,8
+b311803e99b7d04fcfc2cb9797a6b0fa,usbcore: registered new driver usbfs,8
+f1205e3cc7d2d69ffa8e5cca178fa398,usbcore: registered new driver <*>,16
+d26ac0a0f99f82f641812d2835471301,rpc<*>idmapd startup succeeded,8
+cafc1bbdb057ae0286b7befbf718917c,ACPI: ACPI tables contain no PCI IRQ routing entries,8
+ea8a8d97b886f4d336718b1d3e1fcf37,PCI: Invalid ACPI-PCI IRQ routing table,8
+80734f262dea7d9f8d6af6ad0236bf20,Initializing random number generator: succeeded,8
+1f72ed8d85e6f6e8769bc4870a25ce2f,PCI: Probing PCI hardware,8
+af4344c8e8c4e8f89bcf3f6992d46c43,PCI: Probing PCI hardware (bus <*>),8
+967c953402fc5170f3c7e1ea482ce514,Transparent bridge - <*>,8
+5981dc5d75b65600e55d73cef78be069,PCI: Using IRQ router PIIX/ICH [<*>] at <*>,8
+cd76517cd19e8efecd11ec20d61db1a0,apm: BIOS version <*> Flags <*> (Driver version <*>),8
+4b7e6959f37a3bc82ff398d50068b7f1,audit: initializing netlink socket (disabled),7
+cf41c1e62c25f08f426ffe73ee70addb,audit(<*>): initialized,8
+0906cb488ac6923e929256fd38fa75c4,"Total HugeTLB memory allocated, <*>",8
+ee129c71ceb8d56c8314b2ccf7995176,Starting pcmcia: succeeded,8
+bd5b4ee3825118552965f3f9a710e8ab,VFS: Disk quotas <*>,8
+b0ab04b32c53afcfbc2dee6e081763d6,"Dquot-cache hash table entries: <*> (order <*>, <*> bytes)",8
+6999d396679c7488b7f0f06a833d08b8,SELinux: Registering netfilter hooks,8
+2b566107fbfd7e109e9a2a77b48677df,Initializing Cryptographic API,8
+66c5c678eca5d4d169839e9507298408,pci_hotplug: PCI Hot Plug PCI Core version: <*>,8
+2bf1954b71c21e79fb9d1b710cbf4910,isapnp: Scanning for PnP cards...,8
+2e3d6c0c15233bb632d3b18cfbe04b3e,isapnp: No Plug & Play device found,8
+bb8d827669a79c7cdb683acd04b02b2b,Real Time Clock Driver <*>,8
+635ba3242f07e16ca99b79b5b391b97a,Linux agpgart interface <*> (c) Dave Jones,8
+956b4e3d4feaaf959e250a5ccb147c4a,agpgart: Detected an Intel i<*> E Chipset.,8
+9c5d642f85f9ab337348697d9e5c8455,agpgart: Maximum main memory to use for agp memory: <*>,8
+dbae53927c31b05847cfe3edc636f6c7,hcid startup succeeded,8
+dffed7d84aea20b1d9df15d0508cbf28,agpgart: detected <*> dedicated video ram.,8
+9ce4b16f776828ea3ad97e94c91474a7,HCI daemon <*> started,8
+a9d64ca20676d75b8b2aa6d3884e5a70,Setting network parameters: succeeded,7
+3307aa8a0db0a1e6363ada8ef1abec1e,sdpd startup succeeded,8
+5cb724072b07097f3c269ffa8cff5990,agpgart: AGP aperture is <*> @ <*>,8
+f3b4bfdabda3ae47910e350bd87cb4ab,Bringing up loopback interface: succeeded,7
+5d6ed0c83d35200eb0c71e1f928ee1fe,"Serial: <*> driver $Revision: <*> ports, IRQ sharing enabled",8
+3cf7bb552a1a522a6bb9f915f80737b3,RAMDISK driver initialized: 16 RAM disks of <*> size <*> blocksize,8
+978bb080404d5e7f6eb26921514fff09,Uniform Multi-Platform E-IDE driver Revision: <*>,8
+ed9bf2ac6b7af20c395a5d601cc626d8,Mounting other filesystems: succeeded,8
+f944c7da581e14dc1c0e169cad12646b,ide: Assuming <*>MHz system bus speed for PIO modes; override with idebus=<*>,8
+64b9ef3c0a5ff85be907765aa83a3e0e,ICH: IDE controller at PCI slot <*>,8
+78966d2a0b4c9503686795ad877b43be,"Version <*> (APM BIOS <*>, Linux driver <*>)",8
+9425257390f5f1591b1be44960ec6e78,apmd startup succeeded,8
+6ff50219895dde8b184fc47aab47e761,ICH: chipset revision <*>,8
+5626852df8f30ee3390ec605dce9da2f,"ide0: <*>-DMA at <*>, BIOS settings: hda:<*>MA, hdb:<*>",8
+b4a880b3340db42d0039ce613f5ad245,automount startup succeeded,8
+3675ac13c2de534435b1c64baf2154fb,"ide1: BM-DMA at <*>, BIOS settings: h<*>:<*>MA, h<*>:<*>",8
+a3bd2f17c751c4b45d07edb1e7c7cb05,Using cfq io scheduler,8
+c42588b89d930c97e158e351a6d511e1,Home page is http<*>ools<*>,8
+63803fb31fce0c663f3b11a0869567ee,ide0 at <*>,8
+2202280ce302d1b924ab6c305b0cd219,Opened configuration file <*>,8
+bbac277812ba4217c9033620cc7870ad,Configuration file <*> parsed.,8
+d832e64549a61f86e0c262da2b2e5a34,"Device: <*>, opened",8
+6bbca6450af4c04d089807cf4e01a5d7,ide1 at <*>,8
+e9530d274f063220f7b6dbcb27f4258f,Charge: * * * (-<*> unknown),8
+eaf80148437444cb76132d296eb81211,"Device: <*>, found in smartd database.",8
+3b03fe112386cc7abcb571705cef57bd,hda: max request size: <*>i<*>,8
+633b14263ebd0b96978315756d3f80fc,"Device: <*>, is SMART capable. Adding to <*>monitor"" list.",8
+b796bc4b93eb0a1f16aa7dcc382b60a6,"hda: <*> sectors (<*>) <*>B <*>, CHS=<*>, UDMA(<*>)",8
+b155ae846bc667425d06f89541711c7f,Monitoring 1 ATA and <*> SCSI devices,8
+bfcc4c57f856fbbf678a4979cf76a2bf,smartd has fork()ed into background mode. New PID=<*>.,8
+326536b4480c46bfa010b97947942d08,smartd startup succeeded,8
+bce51eab2c9d7901cdd60e13be159736,Uniform CD-ROM driver Revision: <*>,8
+75bf9ff587ed8fb1470da5c54ff15d77,ide-floppy driver <*>,8
+4e53eadc4ad80b783165d343a46d4023,usbcore: registered new driver hid,8
+28d86c57b602dd7cb7860785b26e0791,mice: PS/2 mouse device common for all mice,8
+9c9b28176e5d4c35164939d08b435caa,serio: <*> AUX port at <*>,8
+aaf7170145c1da03b1cd70bf2028ade2,input: ImPS/2 Logitech Wheel Mouse on <*>,8
+47b7c95e30002beb452afb853f5f2abe,serio: <*>D port at <*>,8
+dc0664c233389b74d30b52d0eedeb081,input: AT Translated Set <*> keyboard on is<*>,8
+5bc0b5a234af3aa6342e90c9906c8b22,"md: md driver <*>_MD_DEVS=<*>, MD_<*>_<*>=<*>",8
+ade0e7cdd480693afaed9c7db251b19d,"IP: routing cache hash table of <*> buckets, <*>bytes",8
+85b3fb74728d5be79df04aa877cb4d61,TCP: Hash tables configured (established <*> bind <*>),8
+3637fd610fa5d25c32a9f57ec4a513ba,Initializing IPsec netlink socket,8
+bba581b01a5fb494ecb49a5b3c030afa,checking if image is init<*>fs...it isn't (no cpio magic); looks like an init<*>,8
+c9bd57016a1e09e96fd81efed91584fb,Freeing initrd memory: <*> freed,8
+38fe4fa39f5fb173c7e1d61923947a3f,md: Autodetecting RAID arrays.,8
+b5e84bfb9c1e1fcd3b7c08490a54309a,md: autorun ...,8
+52da5fb23969209a93cacc34022a5cd9,RAMDISK: Compressed image found at block <*>,8
+06449f67157a84841a42ff7af706863f,Starting hpoj: succeeded,8
+8725412dfe38e650013467cd89e666cc,VFS: Mounted root (ext<*> filesystem).,8
+602f282b25a4232273cc0fdb0de15fc7,EXT3-fs: write access will be enabled during recovery.,4
+14adadc32b61f85439db5dd95cb7010c,kjournald starting. Commit interval 5 seconds,16
+ab70e7f4277f547afeb0fd0697298ca1,EXT3-fs: <*>da<*>: <*> orphan inodes deleted,1
+bdb7ce494cbff759dab1ff126612377d,EXT3-fs: recovery complete.,4
+09cd9ade360a75930abeb52b60ef1c6d,EXT3-fs: mounted filesystem with ordered data mode.,16
+d8b473c78ac0efc2d0e12cb3ed251826,Freeing unused kernel memory: <*> freed,8
+ebb6db13ef98c1f2d6d6d660b34d5d71,SELinux: Disabled at runtime.,7
+401870b405103025f8fec385c1657d0b,SELinux: Unregistering netfilter hooks,7
+746615d527a7f130508b3429c4e76eaf,Disabled Privacy Extensions on device <*>(<*>),8
+1da5319d033f3552b88538aa3e5e1110,IPv6 over IPv4 tunneling driver,8
+b874736f660f834b302aaf342f54226c,USB Universal Host Controller Interface driver <*>,8
+0add29d8542aa2d923798473698e5189,PCI: Found IRQ <*> for device <*>,8
+78513efe6d04d2d50d0de228213b3bd3,<*>ci_<*>: UHCI Host Controller,8
+de002f94f81e6ea10ddec79a63eaa6b2,"<*>ci_<*>: <*>, io base <*>",8
+0eeb3499ea4bc0f931b93107d02b3b7b,"<*>ci_<*>: new USB bus registered, assigned bus number <*>",8
+355e50d1bccc592db625b1d06c2791d5,"EXT3 FS on <*>da<*>, internal journal",8
+71245fa0b47b19b84fbff193e7f25389,cdrom: open failed.,8
+50edc9b7e55273e7c58d43365c29830e,Adding <*> swap on <*>. Priority<*> extents<*>,8
+5e2c178e5e35f20b5ff7e7cfa0cd108d,"EXT3 FS on hda<*>, internal journal",8
+6fb92cc46bc43019ad7002eae23ea937,microcode: CPU<*> already at revision <*> (current=<*>),8
+d95c6b608f36479633b8714a6e7645d6,microcode: No suitable data for cpu <*>,8
+8cf73b13ebd2503440835f97b0b4a14f,"parport<*>: PC-style at <*> (<*>) [PCSPP,TRIST<*>,<*>P]",16
+e16ec845ce17eacf42bbefc900dd3738,parport<*>: irq <*> detected,16
+cecc13aa60230176a39635f81be65398,SCSI subsystem initialized,8
+acf05552a6a028a4c239ea96b4b2821f,inserting floppy driver for <*>,8
+beea40f2f0fad34f6be7853e3a8d1bb1,Floppy drive(s): fd<*>,8
+fe43e177fdd0bc497ff0561efc1dd119,FDC <*> is a National Semiconductor PC<*>,8
+320614b16db6676e6e91418c44c407c6,PCI: Found IRQ 5 for device <*>,16
+56ec3f5b62f008fbaab72a5b3494313d,<*>: Donald Becker and others. <*>.<*>vortex<*>,16
+be91809e0fc5a1fdc36ef824eeee1bd6,ip_tables: (<*>) <*>2002 Netfilter core team,17
+f221b5ec07674f2d44385cfa9c3b52dc,process `syslogd<*> is using obsolete <*>ock<*>P<*>,8
+97d14cdb2446d827b83a919fb1e312c5,Bluetooth: Core <*>,8
+cd4e8007e6bc52ecd61c7a97720d23c8,Bluetooth: HCI device and connection manager initialized,8
+e055ef6b5db3396d8246a4ffa0d68684,Bluetooth: HCI socket layer initialized,8
+5065b07c17754c88363a57a80cdf0d11,Bluetooth: L2CAP <*>,8
+64263af191408726b989a50ff2228f1e,Bluetooth: RFCOMM <*>,8
+eea0701cde8b6fe3f0ba15be74b8d53c,Bluetooth: RFCOMM socket layer initialized,8
+e8743575f45b586b65c3ae014b805038,Bluetooth: RFCOMM TTY layer initialized,8
+adc372d21963e8661a3274abf482c25a,cupsd startup succeeded,41
+9b1751bd331d17d4f91c2c61c1d43560,succeeded,16
+09f718ce6621fc3326a19f51a108e14f,xinetd startup succeeded,8
+8db4d1ba164df8bac2977e7c77ba13ed,No such internal service: services/stream - DISABLING,8
+ad052b8d59f121236219b102afaf43ab,sendmail startup succeeded,9
+f009d75fc4166d23ec3d020638ede537,sm-client startup succeeded,9
+1cd464964a15981ee725410470991e96,bind failed (Address already in use (err<*> = <*>)). service = telnet,8
+e7d54ca87f3154a4eb29bb387a4f5740,Service telnet failed to start and is deactivated.,8
+bf5d5c78f519f7349f0cdfa33eab9f01,xinetd Version <*> started with libwrap load<*>g options compiled in.,8
+d7422524b8abd531dc331345d176ca35,Started working: 30 available services,8
+4f559c9708ef896c0ddbf6a31a38d5a2,spamd startup succeeded,8
+e9d2ace40c3bf9f6a66a79b83efe3a0a,<*> Privoxy<*>) Info: loading configuration file <*>privoxy<*>,7
+961489c4ed42a81dfb4eae420dd77595,creating device node <*>,268
+4ba235ea287b9d50d959b7ed1035f92e,privoxy startup succeeded,8
+84a7bfd09e10d77f56c2ca6431d3fe02,*** info [startup.c(<*>)]:,8
+26de28f74ccc1bbdf8709d491953941b,Started gpm successfully. Entered daemon mode.,8
+5bf2098f131dff4775dd89d81d0e4cef,*** info [mice.c(<*>)]:,15
+c80127b915c43642917995a7f4d5f2cf,imps2: Auto-detected intellimouse PS/2,15
+9c10b5e02890df34a3e11edf1a903533,gpm startup succeeded,8
+22fab53cb1e51dbc597131f22f193599,session opened for user <*> by (uid=<*>),239
+276248324cc8d5a3b1b73048c6531cec,session closed for user <*>,470
+2315719c6206b973ca388eda5f87eefa,<*> startup succeeded,8
+2de79c1babad193ea78ba5330a5e606f,started.,8
+842927999a6882908b0c52b9605f565b,crond startup succeeded,8
+8f48a2bf1644e2324cdecd888f6911bb,xfs startup succeeded,8
+a75ecd264df9cac8a02700ac4cf62e4f,anacron startup succeeded,8
+2b0da8f9921cce264f18f95d0ad0d29a,atd startup succeeded,8
+a57547aeb267dc0b501d0becc4997b53,Starting background readahead:,8
+39c1425c6f28e385bcfc12cc0cf2c285,Starting readahead: succeeded,8
+f5cd67614a01ddcecaa6d3861c429e42,messagebus startup succeeded,8
+de4d8a88386a5f03811b5ad75e18c500,httpd startup succeeded,8
+4b246f203b12972d7d07515036058a75,Squid Parent: child process <*> started,8
+0455528a133a4045f8bddd1fa115451b,starting BIND <*> named <*>root,8
+b9d1e65fec40350eca559ee16ace383c,using 1 CPU,8
+138f374c0543ee91300c3e04b02e0e3c,named startup succeeded,8
+9f96ec137f9a5a26dc541df3d930f9f7,loading configuration from <*>,8
+2dbeace12007ff81646025fcf5ec057d,"listening on IPv4 interface lo, <*>",8
+69eaad9813c5f46e9eb66657ddfd8df8,"listening on IPv4 interface eth<*>, <*>",184
+fc64191a4c189072b623afca27c2f2cc,snmpd startup succeeded,8
+3780647e8d6ef93ef71835b5f692cf6f,NET-SNMP version <*>,8
+713e618e8d0b1cf299f9470edc09ed28,ntpd startup succeeded,8
+5ba16b807958690207658d6f8e3d44a5,precision = <*> usec,8
+0226af03fda39795313745e43ef88af5,kernel time sync status <*>,8
+90778b78784277ce322de01be2682a37,frequency initialized <*> PPM from <*>,8
+8517948b431d4f00e7665ada48a3bafc,"configure: keyword ""authenticate"" unknown, line ignored",8
+be4d281f852f4e952f9e21490578f039,couldn't add command channel <*>: not found,16
+2cdea1de8784a0498afd0e411431865b,Starting MySQL: succeeded,9
+75101dcdfc88455bcafc9e53e0b06689,running,8
+0ce6ac5f257cf3c84f7cae4b467240cd,"rsyncd version <*> starting, listening on port <*>",8
+3d002f62e9e6a0dd44d516b049088411,removing device node <*>,216
+85707ec7b5c9c5ba6dd4b15e69bae355,"synchronized to LOCAL(<*>), stratum=<*>",8
+97e54efd39dd0484113831efa15c8728,kernel time sync disabled <*>,8
+b909c55d0b4ae6830ca47c4e25852f3b,kernel time sync enabled <*>,8
+0e8eb195a0921970c87d18e49f9c2bf8,file descriptor of service comsat has been closed,8
+e09949fa3e63da1046ab139d0c4b8381,select reported EBADF but no bad file descriptors were found,8
+3608c980da97eb84e5e3d5f29fe58802,ALERT exited abnormally with <*>,231
+b258ebc69e5fc06ce2c921d16c82edb2,session opened for user news by (uid=<*>),231
+8d44ea739b45ac9947f82508f46684e1,kernel.core_uses_pid = <*>,4
+b780997e36676401fe3cab7dad34f1ca,check pass; user unknown,1043
+e9ed038f43df4c9b50b184c6042ceee7,connection from <*> at <*>,1511
+3c3243b8c8aa07e182b70f7d843da769,authentication failure; logname= <*>id=<*> euid=<*> tty=<*> ruser= <*>host=<*> user=<*>,2767
+e05fcc239d6e73c3daee216aab379557,cupsd shutdown succeeded,37
+195fa369a65c8ed882a61403f4706cf0,session opened for user test by (uid=<*>),67
+91b7ca3089cd87d3031b17118a01194d,session closed for user test,69
+49a9259bb342c3f2c1566164ea6a1d65,connection from <*> (<*>) at <*>,1208
+88f5658189a9139aa85bb692ef47c89d,bad username [<*>],2
+03649f38577c7115b12d488a221ec16c,Couldn't authenticate user,10
+af7ed20fd6d7ae5ba7fac5a3691b55b3,bad username [],9
+d095ebb610e935e8f14f74f9bc464dfa,connection from <*> (host<*>) at <*>,241
+ec87c13bbceab6f35f0a3251392880e6,User unknown timed out after <*> seconds at <*>,36
+4f67b71e9ebfa9322458eb35923dfbf5,Received SNMP packet(s) from <*>,4
+f9e6e78aade08d813146c9e2d2dfca44,authentication failure; logname= <*>id=<*> euid=<*> tty=<*> ruser= <*>host=<*>.<*> user=<*>,107
+f6e13a4da2ce443e4349395d99a88564,Authentication failed from <*> (<*>): Permission denied in replay cache code,8
+dea5ca5648093a909f665f98a4bcd177,Kerberos authentication failed,25
+d9f1af4c2a33e2accb72bd851b4ae03e,Authentication failed from <*> (<*>): Software caused connection abort,17
+320cc79f4e14fd89b6bcb77815d1fb0f,connection from <*> (<*>sl<*>) at <*>,258
+09f4e03695cee517b44e436c54a76270,session opened for user root by LOGIN(uid=<*>),7
+3be46d32ec36b8c473329e67b5e52d67,session closed for user root,22
+a82d5ea671473420e05528b9cc0e47ae,notify question section contains no SOA,16
+ee259d466bde8075305685e366d11317,getpeername (ftpd): Transport endpoint is not connected,43
+9998416d1096485cf3a40c5851bb8749,warning: can't get client address: Connection reset by peer,18
+03b53b1b63c8193bec1462733f5fdfb8,Jul <*> Privoxy<*>) Info: loading configuration file <*>privoxy<*>,1
+980efd56b495c1790bfe389774248c6f,ttloop: peer died: Invalid or incomplete multibyte or wide character,112
+48f29deb9ce4f48ab8ce8b72a2f246cf,session opened for user root by (uid=<*>),15
+6ad4d49741f59cae0eb06667fb1c6a76,Stopping MySQL: succeeded,3
+f88f8e55f37fc7f2876f4db27a541953,*** info [client.c(<*>)]:,3
+a66fb5c97b2e10499dde441a67f59a41,Connecting at fd <*>,1
+5cec81bf8dfb3f4b1cdbc5f4c4b69849,bad username [ ],2
+ca082942eb671f8687b2fb4eef326069,"FAILED LOGIN <*> FROM (<*>) <*> , Authentication failure",2
+5eecc2cb50f99193908b1d5b46d1059f,"FAILED LOGIN <*> FROM (null) <*> , Authentication failure",2
+156fe57caed2e4f751cca71a85050101,service(sshd) ignoring max retries; <*> > <*>,11
+b52b9c715b92b87a0f49f510beca9075,ttloop: read: Connection reset by peer,10
+9df1b519ff1f61a675bfbb9b47f6ae2d,authentication failure; logname=<*> uid=<*> euid=<*> tty=<*> ruser= <*>host= user=<*>,1
+9df88b0d6a30da8db621e3b22a49f833,tty2: invalid character <*> in login name,1
+7640e57104b1a01a225785298a7593dd,connection from <*> (mail<*>) at <*>,69
+3c0a0cb1cb2c12cc25ae283ffe948933,sendmail shutdown failed,5
+c71d06a13b9e6beb867b1b49dc62281e,sm-client shutdown succeeded,3
+4a5fdb5285bacde96a63048f3627a8f8,shutting down for system reboot,4
+3612d5a3af4c7c2662df9a2961182e63,Switching to runlevel: <*>,4
+41ba0884f173c688acd2505afbcb95be,messagebus -TERM succeeded,3
+f89d8b72559859fed8274c26442d2c41,atd shutdown succeeded,4
+fb8d675422e4c1d800a7933d95a9ec4c,privoxy shutdown succeeded,4
+2a70c8fd8851eaaa0859ec3fde42b9db,terminating,3
+e4980d65532963b3e25eefbdaa62afef,xfs shutdown succeeded,3
+6ca0250ce108fd52b585b982ad67d3ce,jserver shutdown succeeded,3
+fadb5ccf34c16846e8dca6d57d0db2a6,Stopping Canna server: succeeded,4
+2eb9c63e12e0307e387a58fe522303a0,gpm shutdown succeeded,4
+94c041d96e8dc92e54966e83fec8fed4,httpd shutdown succeeded,4
+f8f8ce9dceed43eecfe4bb1b1416fcc9,Stopping squid:,4
+4968c43c9282acf63a4fca36987be84d,Squid Parent: child process <*> exited with status <*>,4
+26bdbe9aba3dc90763738fcc581f1644,Stopping squid: succeeded,4
+960980ea8f713053859348d13d984410,sshd -TERM succeeded,4
+93be6440a1f4f50a6d6277577499f990,spamd shutdown succeeded,4
+59bfc37a595ae2ace41e7b1f20a644fe,smartd received signal <*>: Terminated,4
+1bc825da5b32bb2b9ed94c2c041fb5b6,smartd is exiting (exit status <*>),4
+690a57cc0c19e9bc5b704dc13f400f45,smartd shutdown succeeded,4
+68a7558d80e05ceb59f9e328c7e6870a,shutting down,2
+cb02fea9eb8ad403681147d1df0efc09,no longer listening on <*>,48
+17b54006716cf2ef44d939f5924d2bde,exiting,2
+9e97e3dab884d252f6f1806ef2bdb634,named shutdown succeeded,2
+e798643dbddeb79c338e48cd87f6d937,snmpd shutdown succeeded,4
+ae5be7430d2c43abc6fe669dda06ab7d,xinetd shutdown succeeded,4
+45337fd18a31ab66657f085ce2dd32dd,crond shutdown succeeded,4
+0657d962b72e6f1f37dda8dad3684cb8,Exiting,4
+29b1beb4417e2c0a0f8b4b74592ff97e,apmd shutdown succeeded,4
+310cc72cc3220a2ae27ce168624f367e,ntpd exiting on signal <*>,4
+9d504ffc33ee7793918c064be39d347c,ntpd shutdown succeeded,4
+e17ef8984f860f870db85a021b358ed3,<*> records in,4
+77a21ab2caa3de758cfa04b71f2552d6,<*> records out,4
+3924bf80e4259e5e76b9ec15918ee8ba,"Caught signal <*>, un-registering and exiting.",3
+6dad0d94e789e2d9a9d4089f5f24ad44,rpc.<*>d shutdown succeeded,3
+933ac45d6846bfbce916c8dccc6e871f,portmap shutdown succeeded,3
+ba41b9fb3c749b74fced9ed086545532,Kernel logging (proc) stopped.,5
+8290632a4e45e8679f9898644933dee5,Kernel log daemon terminating.,5
+859e940494ea16e5715d22d9ab54ace2,klogd shutdown succeeded,5
+694eb01399cf641db37a22edda5d4090,sm-client shutdown failed,3
+4960ded1289ff8b2ba89f0421ba2ac45,session opened for user test by root(uid=<*>),2
+80a0ac422648a76d422173956580ad82,open(<*>): No such file or directory,5
+8b80494b5e1853ea0d04a0187d311f1e,password changed for test,4
+50dd6a8cb1ea042e90c256a430c2730f,1 more authentication failure; logname= <*>id=<*> euid=<*> tty=<*> ruser= <*>host=<*> user=<*>,6
+bde0f03c030e5740cd27c369b09ff48a,authentication failure; logname=<*> uid=<*> euid=<*> tty= <*>user= <*>host= user=<*>,2
+974b9b180a727bb3674a2db62e576c46,wall: user test broadcasted <*> lines (<*> chars),1
+b54c82017fcf9e06975198ae5ac7a68d,connection from <*> (user<*>) at <*>,1
+a132837a5c82a5956e4c265d3f742f0e,Client hung up - probable port-scan,1
+7e4970eb8e1de1e9fd078d338217c568,rsync: connection unexpectedly closed (<*> bytes read so far),1
+8e9331e92ac716af08f023504dfa47eb,rsync error: error in rsync protocol data stream (code <*>) at io<*>c(<*>),1
+de4aad299dfd0aa9ea40e956db5aa96b,connect from <*>able<*>,1
+48fc2b097d1b4ad4b730f7658aff5be7,[smux_accept] accepted fd <*> from <*>,1
+6516e5aad0a9ef7b16b30230578f2b56,Unable to get command line from client!,1
+82f006b46bf59f8540cf9b9f00df325d,Connection from <*> on illegal port,2
+1fa80cbcfa846fb72cc740220d7446de,sendmail shutdown succeeded,3
+171a3148479269730a54d7125856bc1d,net<*>p_filter = <*>,2
+d7b619927a205342d515ae3eddff226d,kernel.sysrq = <*>,2
+0b37144985396cec3116bf1bbb216486,hda: dma_timer_expiry: dma status == <*>,1
+100a67fb39bfb9522a92823ed2f0543b,hda: status timeout: status=<*> { Busy },1
+4b6575abde4e9484fe1fc35e8f6a7796,Out of Memory: Killed process <*> (<*>d).,8882
+1b7a6d4d0543bf440e86f0f7881c33b2,Out of Memory: Killed process 1985 (<*>d).,1
+f881946da3647e5399ad3c6939641a28,Out of Memory: Killed process 1990 (<*>d).,2
+8898801fe6f5e4638d59a79d7749488f,Out of Memory: Killed process 1995 (<*>d).,2
+99635841909b583994b6542bdfbdfc0c,Out of Memory: Killed process 1997 (<*>d).,2
+1f2bb2e2bde3a909cc9ab617cfc959ed,Out of Memory: Killed process <*> (python).,1149
+7bf1de0ab07e4fba6ab665ef51eed089,Out of Memory: Killed process <*> (sendmail).,230
+b427ee936fbf1c658230ffb25891c53c,Out of Memory: Killed process <*> (mysqld).,25
+f61bfe3ada999605d18cb411756058b1,Out of Memory: Killed process <*> (named).,2
+8ca7074ca710ffdecdbe362dd7e2fac5,Out of Memory: Killed process <*> (<*>fs).,1
+ff2c50ba2bbb6b06b890dd7cd35ed80c,Out of Memory: Killed process <*> (<*>).,21
+64763f16be87cbd6d1a64bc0bcbc7c66,Out of Memory: Killed process <*> (<*>server).,1
+31d5f15c1b9ee98d8228f03a3628d17d,Out of Memory: Killed process <*> (crond).,1
+5b8cefb3d9fae6b3756121a6b0adf06d,Out of Memory: Killed process <*> (<*>_server).,1
+1c2653d66199fe115b64eab969512090,Out of Memory: Killed process <*> (m<*>g).,27
+82d14665912a0f8917aedf337c5eb886,Out of Memory: Killed process <*> (<*>g).,23
+3e79d64a9d332570a7cb2bf82ed8eb59,Out of Memory: Killed process <*> (rpc<*>d).,1
+8bffaf2ca4e87bc4f28bbf5e08115d38,"httpd: page allocation failure. order:<*>, mode:<*>",77
+a3075e5990e9a0dbbbd0b0e9bd139212,[<*>>] __alloc_pages<*>,90
+a547360323460b5f07d6da3d718e0e86,[<*>>] read_swap_cache_async<*>,44
+6a099bcba022d2967cbce112c7950af7,[<*>>] swapin_readahead<*>,23
+8e5622c6de1f920c6127d8fe82200ec8,[<*>>] do_swap_page<*>,41
+596a2eff7f4aa893003ee9c99c23a1c4,[<*>>] handle_<*>_fault<*>,73
+50b20f011a3372dd28a8acda050d43b5,[<*>>] do_page_fault<*>,190
+bb6c3ba7f0d38b9f3c191eb39ec402de,[<*>>] do_IRQ<*>,13
+b332b74e9f37bbf9a5b23dd0e0354960,[<*>>] schedule<*>,72
+2dc089d4b3d9d4ff8755d0b7e1a430d7,[<*>>] <*>,5
+d7191ba81a9efcf272edfe6d9409b095,VM: killing process httpd,26
+4729aff6350c550a76265fe359674aa1,[<*>>] do_page_cache_read<*>,23
+1712080666782f1c777f62edb18186c5,[<*>>] filemap_nop<*>,30
+6e5738c80cc4e4f70bdb9aeb25767247,[<*>>] do_no_page<*>,30
+96128418a4e82b67ef8f3c64478518f6,[<*>>] follow_page<*>,19
+c45e0fed9d6d8c05c3815056b57687fa,[<*>>] rw<*>,16
+b4f3296380b2bc990f4d98cbe6a03685,[<*>>] find_or_create_page<*>,14
+4ac7f5381375deb2eb7d9ec26f2bbc9b,[<*>>] grow_dev_page<*>,14
+f17f7ef8b05797783984c991efc8b308,[<*>>] <*>getblk_<*>,14
+180b8c8362268a6862994af5d1aafc56,[<*>>] <*>getbl<*>,14
+a490c874b4d7b7c24bf1bf781b951794,[<*>>] ext<*>_get_<*>ode_<*>],12
+db75e6b42b3b335a6b1d454aee4eea98,[<*>>] mempool_alloc<*>,11
+4b0af7d1d4665ae551f33c74977f58f9,[<*>>] ext<*>_reserve_<*>ode_write<*> [<*>],14
+8341fec4c6335f4f6726741665fd8516,[<*>>] ext<*>_mark_<*>ode<*> [<*>],14
+7dccacfd67bc0e7159a7da5f7ef2b17a,[<*>>] journal_start<*> [<*>],14
+def55eb3bfc34319119be88c9bdbf77a,[<*>>] ext<*>_<*>ode<*> [<*>],14
+37ca7f848ac5ebe43126a63ed27b47fb,[<*>>] __mark_inode_<*>,14
+b927f663f6ae86c11114f4239ee15c25,[<*>>] in<*>_update_time<*>,14
+a0f76c011bf47b3fbe3815fa052a2fd2,[<*>>] generic_file_<*>_<*>,15
+35fecf29dcc9435570672110b39961a9,[<*>>] <*>t_<*>_print<*>,16
+24fea08774af9aa58b51374bb32a9955,[<*>>] __print_symbol<*>,15
+b0b03b8441e3493460a26e6a737969b3,[<*>>] generic_file_<*>_write<*>,15
+3f656e5b5cde3c043667f97537a829e3,[<*>>] ext3_file_write<*> [<*>],15
+72d9ae59e90d617aad5aa6ee53257705,[<*>>] do_sync_write<*>,15
+936842a89e4a2b2fa6689cde4bc491e3,[<*>>] __call_<*>_drivers<*>,5
+5070ecf2ba3435359f222eb8397f6f98,[<*>>] print<*>,11
+d906d52ae5b1348893e9fb4b026611a1,[<*>>] show_trace<*>,11
+e71432822fe3a45df996dcaf4e9e4fd6,[<*>>] dump_stack<*>,13
+7c7f133b8a00715f7338ee3ab343d513,[<*>>] do_<*>ct_process<*>,15
+1ae655fbdd14f9f0353ce93d62bbbaf1,[<*>>] acct_process<*>,15
+a5d38ba2d591190c0e10171afc7743a5,[<*>>] do_exit<*>,15
+1a8d7e68a9691d3a4789be71c35f03a3,[<*>>] proc_doint<*>,4
+2eb348bbf239b519fd7b5c6fa31a40d8,[<*>>] do_<*>_<*>,7
+94cb1a4f26adefb0a557e262ca58ffbf,[<*>>] invalidate_inode_buffers<*>,3
+163b7889e4a7dbaa6c9dbf73fc1cca5f,[<*>>] __wake_up<*>,10
+3f32e5d32e406497c9bb0690b29d9f09,[<*>>] __wake_up_<*>,9
+1aa04c43c567a977ad36720222e5d105,[<*>>] put_user_size<*>,49
+ce9c10421cf511e42bafa2134c94f43c,[<*>>] check_free_space<*>,4
+09689ad151c68fa9abd0588da8a9fff3,[<*>>] page_cache_read<*>,10
+90031622896da4be3f54cca347422e58,[<*>>] <*>c_task_pri<*>,20
+603a2a502b515b51aefaddf18503d559,"sendmail: page allocation failure. order:<*>, mode:<*>",11
+9652905714c667c57e9992dc5dbb0e27,[<*>>] do_wp_page<*>,5
+11c67e744f0d41ab873a91ec6bc44ab5,[<*>>] <*>f<*>,2
+43bb7365c9d192ec8806ca6992b51da5,[<*>>] sys_<*>_sigaction<*>,5
+d4199640d33246b48416f323a6aeac3a,[<*>>] get_user_size<*>,6
+7a95955232ccbdd85b73a83272d41a09,VM: killing process sendmail,2
+95a1f5883ac71d36dc6974fc7da8a5f8,Out of Memory: Killed process 2008 (python).,1
+a1346efabdfc929d050930f37398ab11,Out of Memory: Killed process 2010 (<*>d).,1
+ec2640107c53c46f4a5c8e5e48ab74f0,Out of Memory: Killed process 2011 (<*>d).,1
+b9442d636f5d22f22ae7755fcba2aa0e,Out of Memory: Killed process 2015 (python).,1
+be0c0a5a43c17788550aa868bcee5325,Out of Memory: Killed process <*> (sshd).,11
+19a613c9fc9f87b85215088141bfa4be,[<*>>] module_text_address<*>,1
+b4553401b69804cca9437dccd8a6709b,[<*>>] do_<*>_page<*>,5
+ef2ea7d1d092475489f15fbb3ed5b0d4,[<*>>] d_alloc<*>,5
+173e2619910e6272b15f1836e65bff0b,[<*>>] d_instantiate<*>,5
+eb93ed239021ff16801b7246704574af,[<*>>] sys_<*>_sig<*>ask<*>,5
+f62d255c9a7fa3a94c2ba0a08ee69c3b,[<*>>] ext<*>_get_<*>ode_<*> [<*>],2
+9759a82373fa3d59cc202acdccc55c23,[<*>>] input_<*>register_device<*>,2
+625ccaa7088a0c3dc7462ebbef40fe46,Out of Memory: Killed process 2013 (<*>d).,1
+2e22092326ff8d8960247b639453177e,Out of Memory: Killed process 2002 (python).,1
+006fcb06cf71f059662cc55a9ed13932,Out of Memory: Killed process <*> (prelink).,1
+80d6795a77a1945ea9b735f032f0d76f,Out of Memory: Killed process <*> (portmap).,1
+305f690d50e540ef02f8cc2d46f6eb0c,Out of Memory: Killed process <*> (<*>q).,1
+21812ca87d4a646144716beceaef6179,Out of Memory: Killed process <*> (sort).,1
+0e321b674d63bbf560821270fd7bc210,Out of Memory: Killed process <*> (<*>daemon<*>).,1
+000b21c60c29318ddb75dce0b4fd58de,printk: <*> messages suppressed.,1
+b44991915b1af058d30e2564a8215afb,[<*>>] clear_page_tables<*>,1
+438e4f4cdeb8ded44e095db74f1a7bf8,[<*>>] free_pgtables<*>,1
+119202b4b3ceeb0be955383241b9cd34,[<*>>] unmap_region<*>,1
+2ac51980d29b7d38b0dd63869a7e22b4,[<*>>] unmap_vma_list<*>,1
+7c6df9924474dc80438438688d3b75bd,[<*>>] sys_setuid<*>,1
+82604f71995a0b637ee5892e7432a308,Out of Memory: Killed process 1965 (<*>d).,1
+7e343977d9900bc656b7587f9d918a76,Out of Memory: Killed process 2000 (<*>d).,1
+c9cb63ff94aa0ee2e9bb9ba2a15e4191,Out of Memory: Killed process 2001 (<*>d).,1
+980685179c580e030a49371cc1af2bab,Out of Memory: Killed process 2002 (<*>d).,1
+e3b5932b85f73cfadae10d228da5ef60,Out of Memory: Killed process 2004 (<*>d).,1
+08a102221aa7df6e48ba997dd8f15a22,Out of Memory: Killed process 2006 (<*>d).,1
+593e29b7ec0554e7e5793c60d4890b31,Out of Memory: Killed process 2007 (<*>d).,1
+48c8cb6d09ed04aea6289bbc003f5fe0,Out of Memory: Killed process 2008 (<*>d).,1
+68ef473e3f0093848fefe1f9faba05cf,Out of Memory: Killed process 2015 (<*>d).,1
+031f7647d8e88b0cbdb2b7baabd0c4b0,Out of Memory: Killed process 2012 (python).,1
+d0b58505264a12a510054c869e59a2c2,Out of Memory: Killed process <*> (diskcheck).,1
+de05a126e4ae99bcc2a020f056b7628e,Master rebooting...,1
+2f08a67f16045f88dda891c3987721a9,messagebus shutdown failed,1
+115bbe5f81fc6e546d2eb0f0fafc228e,xfs shutdown failed,1
+9143cfb3653ad78615bf95e2ba290185,jserver shutdown failed,1
+541eff899ae6941f06691db0dc322ab2,Stopping MySQL: failed,2
+4953264d1a9cd8b075571313455e1568,named shutdown failed,2
+8bef4afc87cb736abfef2ccee93367c7,rpc.statd shutdown failed,1
+3e85b106bd3a144feaf838df673dddb7,portmap shutdown failed,1
+c148af6ad09947d68c5a97f4e7502e6f,ttloop: read: Connection timed out,57
+f2ba62146f1cd3d9c5b4ce85c1553669,syslogd shutdown succeeded,1
+426e3511fabb602545f5538467a299a3,connection from <*> () at <*>,69
+b95e0b0eab2992295ae654d151842d15,authentication failure; logname= <*>id=<*> euid=<*> tty=<*> ruser= <*>host=<*>ativ<*> user=<*>,2
+8bd51fbe341e75dd2eaa476a63bc7638,audit: enabled (after initialization),1
+eafcf7befb30cdf01063d96b18b4b0c5,"security: 5 users, 7 roles, <*> types, 1 bools",1
+5473453b52f34d41f689a7eb68bfd132,"security: <*> classes, <*> rules",1
+799caab0b6f93bbb87d029898ab7ac7c,SELinux: Completing initialization.,1
+384ed500d033036f4d93ff925db5aac2,SELinux: Setting up existing superblocks.,1
+e3ae0a5c112ed6b76a459c15649d66c7,"SELinux: initialized (dev , type se<*>fs), uses <*>fs_contexts",1
+c926c64197eba76a0450cbb19fdfde36,"SELinux: initialized (dev , type mqueue), not configured for labeling",1
+c61831f6a213992e89ac7c8523902647,"SELinux: initialized (dev , type <*>et<*>fs), not configured for labeling",1
+b16e6f88b1fd29c3bb5b9b459162bcad,"SELinux: initialized (dev , type devpts), uses transition SIDs",1
+9bca16f7d9bc72a4304550a614899c91,"SELinux: initialized (dev , type event<*>fs), uses <*>fs_contexts",1
+c844e344f178ad0ba20a157e642e8e6b,"SELinux: initialized (dev , type pipefs), uses task SIDs",1
+8ce7bcb1d4c8e9a99a3bb9f8afa72713,"SELinux: initialized (dev , type tmpfs), uses transition SIDs",2
+1d06b38de31762a14d904fc725858957,"SELinux: initialized (dev , type <*>fs), uses <*>fs_contexts",1
+2323f2244da3448714896024da6f7e63,"SELinux: initialized (dev , type sockfs), uses task SIDs",1
+2c461cdc5bb0bbf30456c786793e7ec4,"SELinux: initialized (dev , type <*>), uses genfs_contexts",2
+18c3a5e7169e6ca3eef34643b92406b9,"SELinux: initialized (dev , type rootfs), uses <*>fs_contexts",1
+9c4e1725847545decf9ceff475f99d8b,"SELinux: initialized (dev , type sysfs), uses <*>fs_contexts",1
+be79921f614011ab7de48ababb9006f2,audit(<*>): avc: denied { read write } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+4988678812d5c4627ff4d8931908843a,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*> gid=<*> euid=<*> suid=<*> f<*>id=<*> egid=<*> sgid=<*> fsgid=<*>,25
+42ae15bb3f43c5bcd4047c33023edd95,"SELinux: initialized (dev , type ramfs), uses <*>fs_contexts",1
+b4f6c83cc22f6894ab93ba4f092f9a63,audit(<*>): avc: denied { setattr } for pid=<*> exe=/<*> name=/ <*>= <*>=<*> scontext=<*> tcontext=<*>_<*> tclass=<*>,1
+2f2bb5ba7482b7464325b8cb75a4a5eb,audit(<*>): item=<*> name=/<*> inode=<*> dev=<*>,35
+0fd44bf3cdf37fa81680d53175e11515,audit(<*>): avc: denied { search } for pid=<*> exe=/<*> name=<*>= <*> scontext=<*> tcontext=<*> tclass=<*>,2
+6965dbbbc473cf0f77e4af6c6b15b650,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> f<*>id=<*> egid=<*> sgid=<*> fsgid=<*>,19
+3ad86d12657a595338ef8c44f7220237,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*>id=<*> euid=<*> suid=<*> fsuid=<*>id=<*> sgid=<*> fsgid=<*>,2
+efe124e71043419b466f8b1de778031e,audit(<*>): avc: denied { setattr } for pid=<*> exe=/<*> name=<*> dev= <*>=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+72736782d77b9bd71667bff8404792f2,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a1=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*> gid=<*> euid=<*>id=<*> fsuid=<*>id=<*> sgid=<*> fsgid=<*>,1
+3c3a9f28480b94056f5c798b66a0e3c4,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*> gid=<*> euid=<*> suid=<*> fsuid=<*>id=<*> sgid=<*> fsgid=<*>,16
+b825a00534992919e3f1ed8648051191,audit(<*>): item=<*> name=/<*> inode=<*>=<*>,13
+294059ced53df159a768be9191555a55,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*>id=<*> euid=<*> suid=<*> f<*>id=<*>id=<*> sgid=<*> fsgid=<*>,2
+79fe601e43348cac6867f3cc04eb5a9c,audit(<*>): avc: denied { write } for pid=<*> exe=/<*> name=<*> dev= <*> scontext=<*>_<*>_<*> tcontext=<*>_<*> tclass=<*>,1
+e3aab273f088f65c3c7177a31cb52bd9,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a1=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*>id=<*> euid=<*> suid=<*> f<*>id=<*> egid=<*> sgid=<*> fsgid=<*>,1
+224a945525780d60ca4171a11a9d94bc,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a1=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*>id=<*> euid=<*> suid=<*> fsuid=<*>id=<*> sgid=<*> fsgid=<*>,1
+f54b75677b55311cf2dfa97fffbf917a,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,7
+7e6c002d72ddf6943a8de3f1bc3c9a2e,audit(<*>): avc: denied { read write } for pid=<*> exe=/<*>per name=<*>= <*>=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+6fb893b28bdf0b84537c9f07379b5645,audit(<*>): avc: denied { setattr } for pid=<*> exe=/<*>per name=<*>= <*>=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+3a192905249d608b09a8422fdfdc743a,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*>id=<*> euid=<*> suid=<*> f<*>id=<*> egid=<*> sgid=<*> fsgid=<*>,2
+df761d6e789af1b2c0ed505193662000,audit(<*>): avc: denied { write } for pid=<*> exe=/<*>gb<*> name=<*> dev= <*>=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+bf78baa64201035725cc2d97f28ba7c0,audit(<*>): avc: denied { write } for pid=<*> exe=/<*> name=<*>= <*> scontext=<*> tcontext=<*> tclass=<*>,1
+4701f5b33f4328087d16048dfb9257c0,"SELinux: initialized (dev , type usb<*>fs), uses <*>fs_contexts",1
+08d2e96320406bcecf42ddfbc96201b4,"SELinux: initialized (dev , type usbfs), uses <*>fs_contexts",1
+91178ee535f562d8ac9c5fecd98795e4,audit(<*>): avc: denied { read } for pid=<*> exe=/<*> name=<*> dev= <*>=<*> scontext=<*>_<*> tcontext=<*> tclass=<*>,1
+98f12ef62d72b3df1a59e98e39548150,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*>id=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,3
+c48dbb3985c73cc4771fb8692d11c435,audit(<*>): avc: denied { read } for pid=<*> exe=/<*> name=<*> dev= <*>=<*> scontext=<*> tcontext=system_<*> tclass=<*>,1
+73df2188d86f5791c88465b46d1198a2,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*>=<*> pid=<*>uid=-<*>id=<*> gid=<*> euid=<*> suid=<*> f<*>id=<*> egid=<*> sgid=<*> fsgid=<*>,3
+e6ab2d8d408f10385fbcbdb1d2c35567,audit(<*>): avc: denied { write } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+aee6a335a71cf06f9cfaf28ba7391dc0,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a3=<*> items=<*> pid=<*>uid=-<*>id=<*> gid=<*> euid=<*> suid=<*> f<*>id=<*> egid=<*> sgid=<*> fsgid=<*>,1
+8aca709361e40228a7a569578924230c,audit(<*>): avc: denied { unlink } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=system_<*> tcontext=<*> tclass=<*>,1
+7d9d87ffda3c2c85bc503d9d81950eb2,audit(<*>): item=<*> name=/<*>mapper<*>control inode=<*> dev=<*>,3
+985c0de3eadc823a871dad7b8cc0e0b5,audit(<*>): avc: denied { read } for pid=<*> exe=/<*> name=<*>m<*> dev= <*>=<*> scontext=<*>_<*> tcontext=<*> tclass=<*>,1
+ba2e3e22ceaf20420abfbec80e9b9b2c,audit(<*>): item=<*> name=/<*>device<*>mapper inode=<*>=<*>,1
+6cde2ba9193f1a0d7b02d342569dd235,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*> gid=<*> euid=<*>id=<*> fsuid=<*>id=<*> sgid=<*> fsgid=<*>,9
+23d9a1b7c29022dbd90b266323dcfa8a,audit(<*>): avc: denied { setattr } for pid=<*> exe=/<*> name=<*>mapper <*>=<*> ino=<*> scontext=<*> tcontext=<*>_<*> tclass=<*>,1
+14797ffcd50c1c345f64f6be085e3d79,audit(<*>): item=<*> name=/<*>device-mapper inode=<*> dev=<*>,2
+fb125014e4c2179f944985f4a5dc980d,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>,3
+8ef8cd8913fc53f84df4e98980ebb909,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*>mapper <*>=<*> ino=<*> scontext=system_<*> tcontext=<*>_t tclass=<*>,1
+9648dacf36e88ec34d1bf50f9348b95f,audit(<*>): item=<*> name=/<*>mapper<*> inode=<*> dev=<*>,1
+c05fce3b412c860b0ced1a91081991a0,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a3=<*> items=<*> pid=<*>uid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> f<*>id=<*> egid=<*> sgid=<*> fsgid=<*>,2
+39c3bd375392e756e84cdb32060ad605,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=<*>_<*> tcontext=<*> tclass=<*>,1
+88558d032d54c10918aec09e36e019ad,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*>=<*> in<*>=<*> scontext=<*>_<*> tcontext=system_<*> tclass=<*>,1
+9521378f13075c1940e11ceb86acf11e,audit(<*>): syscall=<*> exit=<*> a<*>=<*>cc a<*>=<*> a<*>=<*> a3=<*> items=<*> pid=<*>uid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> f<*>id=<*> egid=<*> sgid=<*> fsgid=<*>,1
+95498fef310d59cbcc617c426d1fca37,audit(<*>): avc: denied { write } for pid=<*> exe=/<*> name=<*> dev= <*> scontext=<*> tcontext=<*> tclass=<*>,1
+f28f25c1198b27a5c8b07f3bcbde5294,audit(<*>): avc: denied { write } for pid=<*> exe=/<*> name=<*>plug <*>= <*> scontext=<*> tcontext=<*>plug<*> tclass=<*>,1
+a44dd04231ddc0d3468496ae35dbd335,audit(<*>): avc: denied { unlink } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=<*> tcontext=<*>_<*> tclass=<*>,2
+a859711556e8cce6e48793dae20ebaf2,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a3=<*> items=<*> pid=<*>uid=-<*>id=<*> gid=<*> euid=<*> suid=<*> fsuid=<*>id=<*> sgid=<*> fsgid=<*>,2
+5a6113331812c8a2c1798f597174604b,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=<*> tcontext=<*>_<*>_<*> tclass=<*>,1
+614bcbb0d02073ae5d36fdd24195bc8c,audit(<*>): avc: denied { unlink } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=<*>_<*> tcontext=system_<*>_<*> tclass=<*>,1
+c3d71bd2ea332799577d187059c80b9d,audit(<*>): avc: denied { read } for pid=<*> exe=/<*> name=<*>= <*>=<*> scontext=<*>_<*> tcontext=<*>_<*>fs<*> tclass=<*>,1
+2b92143d0b4b2b16204de0adc51b5822,audit(<*>): avc: denied { search } for pid=<*> exe=/<*> name=<*> dev= <*> scontext=<*> tcontext=<*> tclass=<*>,1
+82b918b8aee6145b3af135a1e8de4806,audit(<*>): avc: denied { read } for pid=<*> exe=/<*> name=<*> dev= <*> scontext=<*> tcontext=<*> tclass=<*>,4
+9b88bc12434d55996476816b39b12831,audit(<*>): item=<*> name=/<*>autoprobe inode=<*>=<*>,1
+fa88443b49353c98a2042853f3c3c90f,audit(<*>): avc: denied { read } for pid=<*> exe=/<*> name=hotplug dev= <*> scontext=<*> tcontext=<*>hotplug<*> tclass=<*>,1
+46d46d983deb684e69516ca844acdf4e,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=<*>_<*> tcontext=system_<*> tclass=<*>,1
+2e514cc8befc3f8cefca21c1eaffede1,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=<*>system_<*> tcontext=system_<*>removable_device_<*> tclass=<*>,1
+e8bb0941820637305a1190f5acb7b458,audit(<*>): avc: denied { setattr } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+b584bd87a7a92937868a3de841e848aa,"SELinux: initialized (dev , type rpc_<*>fs), uses <*>fs_contexts",1
+726d296a9529c45078a023a8ddeab21f,audit(<*>): avc: denied { read } for pid=<*> exe=/<*> name=<*>= <*>=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+f4277dde04f0afb5ade729033277d0b9,audit(<*>): item=<*> name=/<*>fs<*>fs inode=<*>=<*>,1
+178071f2a8e6869b3c09fafeff3cc904,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=system_<*> tcontext=<*>_t tclass=<*>,1
+8dc0939ec6d22db5c3db738c37c8a63e,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=system_<*> tcontext=<*> tclass=<*>,1
+714986f1b3e8c80435aa6fc40b4f16da,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+bd52fa9d90a6c654ecc2ae8b1747791c,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*>id=<*> gid=<*> euid=<*> suid=<*> f<*>id=<*>id=<*> sgid=<*> fsgid=<*>,8
+0b23e8d87992625608aa68e791d26610,"pam_check_access failed, user does not have proper access: system_<*>:system_<*>:<*>_<*>",1
+2489bbe330175b07c16b6e939f89e188,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*> uid=<*>id=<*> euid=<*> suid=<*> f<*>id=<*> egid=<*> sgid=<*> fsgid=<*>,1
+c327aed129be1d2153fb42d7d11dda5c,audit(<*>): avc: denied { write } for pid=<*> exe=/<*> name=<*>= <*>=<*> scontext=<*>_<*> tcontext=<*>t tclass=<*>,1
+f2b23a122de80f9f4b6d23f1e57c0323,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,3
+ae94a429d805a279e59e0d2663c0a564,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*>=<*> pid=<*>uid=-<*> uid=<*> gid=<*> euid=<*> suid=<*> f<*>id=<*> egid=<*> sgid=<*> fsgid=<*>,1
+d556e70d2df0aad71c39479c31c1e852,audit(<*>): avc: denied { search } for pid=<*> exe=/<*> name=<*>= <*>o=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+364af5902705185a5d5c0c96a6ce6ef4,audit(<*>): avc: denied { read } for pid=<*> exe=/<*> name=<*>= <*>o=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+3c99bd3ddf5400ddd35666f496871d0a,audit(<*>): avc: denied { read } for pid=<*> exe=/<*> name=<*> dev= <*>=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+3b27f6cb894a1dc45f15cb1242786c63,audit(<*>): syscall=<*> exit=<*> a<*>=<*> a<*>=<*> a<*>=<*> a<*>=<*> items=<*> pid=<*>uid=-<*> uid=<*>id=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,3
+6233cd9756b5810a8391e4505e1fab4e,audit(<*>): avc: denied { remove_name } for pid=<*> exe=/<*> name=<*>= <*>=<*> scontext=<*>_<*> tcontext=<*> tclass=<*>,1
+0acb25361d9aad5134452076221d0bb1,audit(<*>): avc: denied { unlink } for pid=<*> exe=/<*> name=<*> dev= <*>=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+0285b50e05f52f998d67fcba17f90e2d,audit(<*>): avc: denied { unlink } for pid=<*> exe=/<*> name=<*>= <*>=<*> scontext=<*>_<*> tcontext=<*>_<*> tclass=<*>,1
+09c14b871051bfc4bf60a8cc0214e422,audit(<*>): avc: denied { getattr } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=system_<*> tcontext=<*>_<*> tclass=<*>,1
+62298170a4ca5e31ced3b89dc7b13c10,audit(<*>): avc: denied { setattr } for pid=<*> exe=/<*> name=<*>=<*> ino=<*> scontext=<*> tcontext=<*>_<*> tclass=<*>,1
+6ff8baed18f8a707a2ebc0ecc80dd7d4,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*> dev= <*>=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+bb99bac685320ecfbca097f281873e05,audit(<*>): avc: denied { rel<*> } for pid=<*> exe=/<*> name=<*>= <*>=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+0c36ef04e84c62af0a9cd3d6ba29e19c,audit(<*>): avc: denied { read write } for pid=<*> exe=/<*> name=<*> dev= <*>=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+955443ff53fdcf1901e837525f479677,audit(<*>): avc: denied { setattr } for pid=<*> exe=/<*> name=<*>= <*>=<*> scontext=<*> tcontext=<*> tclass=<*>,1
+7f028e3997d191baf75ad6fba83a17ad,"Warning! Could not relabel with system_<*>, not relabeling.",1
+4b16d05d7aa03d254ef522fee6a43e08,"ANONYMOUS FTP LOGIN FROM <*>, <*> (<*>user<*>)",8
+d867e360594280a67331d597ce00f4c9,ANONYMOUS FTP LOGIN FROM <*> (anonymous),1

@@ -1,0 +1,2 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+Proxifier,0.80,13,11,0.974,0.677,0.667,0.385,0.455,0.417

@@ -1,0 +1,53 @@
+EventId,EventTemplate,Occurrences
+f7fe7f88,reverse mapping checking getaddrinfo for <*> [<*>] failed - POSSIBLE BREAK-IN ATTEMPT!,18909
+9302fad4,Invalid user <*> from <*>,14581
+6b674ff1,input_userauth_request: invalid user <*> [preauth],14581
+0849a7d0,pam_unix(sshd:auth): check pass; user unknown,19852
+21bb6d0e,Failed password for invalid user <*> from <*> port <*> ssh2,19848
+2491ca3e,Connection closed by <*> [preauth],68958
+2817a946,Received disconnect from <*>: 11: <*> <*> <*>,46627
+066b4d3e,pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= <*> <*>,140701
+07159a74,<*> password for <*> from <*> port <*> ssh2,140950
+62b06c7d,message repeated <*> times: [ Failed password for <*> from <*> port <*> ssh2],36967
+509a487f,Disconnecting: Too many authentication failures for <*> [preauth],37298
+c4a3edc9,PAM <*> more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= <*> <*>,36966
+00a684b8,PAM service(sshd) ignoring max retries; <*> > 3,37963
+c926c7d9,Did not receive identification string from <*>,838
+3a7285d3,error: Received disconnect from <*>: 3: <*>: Auth fail [preauth],176
+e2e22af4,Received disconnect from <*>: 11: Closed due to user request. [preauth],592
+d7242a1b,error: Received disconnect from <*>: 14: No more user authentication methods available. [preauth],930
+b7a32072,pam_unix(sshd:session): session opened for user <*> by (uid=0),182
+cfe22f2e,pam_unix(sshd:session): session closed for user fztu,30
+f32f0642,fatal: Write failed: Connection reset by peer [preauth],3
+a998e480,fatal: Read from socket failed: Connection reset by peer [preauth],952
+e93b7b61,pam_unix(sshd:session): session closed for user jmzhu,21
+1a4f6a29,pam_unix(sshd:session): session closed for user curi,67
+83d1a06f,Bad packet length 1819045217. [preauth],1
+cd0e7f83,Disconnecting: Packet corrupt [preauth],1
+0c7b42d8,"Address <*> maps to <*>, but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!",475
+a625beb4,Received disconnect from <*>: 11:  [preauth],108
+60beff6e,fatal: no hostkey alg [preauth],6
+09a6aadf,pam_unix(sshd:session): session closed for user zachary,7
+bf9b6a0d,Bad protocol version identification <*> from <*> port <*>,14
+5618c9dc,Bad protocol version identification <*> <*> <*> from <*> port <*>,8
+5535ca2f,pam_unix(sshd:session): session closed for user suyuxin,11
+3a82a99b,Received disconnect from <*>: 11: Client disconnecting normally [preauth],81
+33bef9d8,error: Received disconnect from <*>: 3: <*>: timeout in waiting for rekeying process. [preauth],3
+2654f56d,Failed password for invalid user  from <*> port 2223 ssh2,1
+bdc60fd2,error: connect_to <*> port 22: failed.,6
+fa7a12eb,Failed password for invalid user  from <*> port 60796 ssh2,1
+7e8255fb,Failed password for invalid user  from <*> port 37920 ssh2,1
+142422c8,Corrupted MAC on input. [preauth],1
+5951026e,error: Received disconnect from <*>: 3: <*>: User authentication canceled by user [preauth],2
+123e2bce,"Address <*> maps to <*>.magvision.com, but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!",16
+be9efca0,Failed password for invalid user  from <*> port 36266 ssh2,1
+8bb6393b,Received disconnect from <*>: 11: disconnect [preauth],60
+2ef8896b,pam_unix(sshd:session): session closed for user yuewang,4
+974183b9,pam_unix(sshd:session): session closed for user xxchen,3
+911c831b,pam_unix(sshd:session): session closed for user hxu,38
+a53f965a,error: Received disconnect from <*>: 13: Authentication cancelled by user. [preauth],4
+c0d8eccb,"Address <*> maps to scanning.com, but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!",5
+a17c9374,Received disconnect from <*>: 11: Disconnect requested by Windows SSH Client.,3
+62784b9d,"Received disconnect from <*>: 11: Normal Shutdown, Thank you for playing [preauth]",92
+6ebe8dcc,pam_unix(sshd:session): session closed for user tzhao,1
+102069e2,"Address <*> maps to localhost, but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!",1
